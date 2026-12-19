@@ -1,0 +1,37 @@
+equipment_id,name,type,area,install_year
+EQ001,Cooling Pump 1,Cooling Pump,Blast Furnace,2006
+EQ002,Cooling Pump 2,Cooling Pump,Blast Furnace,2018
+EQ003,Cooling Pump 3,Cooling Pump,Blast Furnace,2016
+EQ004,Blower 4,Blower,Blast Furnace,2012
+EQ005,Blower 5,Blower,Blast Furnace,2012
+EQ006,Blower 6,Blower,Blast Furnace,2019
+EQ007,Stove Valve 7,Stove Valve,Blast Furnace,2006
+EQ008,Stove Valve 8,Stove Valve,Blast Furnace,2016
+EQ009,Stove Valve 9,Stove Valve,Blast Furnace,2008
+EQ010,Roller Motor 10,Roller Motor,Hot Strip Mill,2006
+EQ011,Roller Motor 11,Roller Motor,Hot Strip Mill,2013
+EQ012,Roller Motor 12,Roller Motor,Hot Strip Mill,2021
+EQ013,Gearbox 13,Gearbox,Hot Strip Mill,2017
+EQ014,Gearbox 14,Gearbox,Hot Strip Mill,2017
+EQ015,Gearbox 15,Gearbox,Hot Strip Mill,2017
+EQ016,Descaler Pump 16,Descaler Pump,Hot Strip Mill,2018
+EQ017,Descaler Pump 17,Descaler Pump,Hot Strip Mill,2013
+EQ018,Descaler Pump 18,Descaler Pump,Hot Strip Mill,2007
+EQ019,Conveyor 19,Conveyor,Sinter Plant,2019
+EQ020,Conveyor 20,Conveyor,Sinter Plant,2012
+EQ021,Conveyor 21,Conveyor,Sinter Plant,2013
+EQ022,Crusher 22,Crusher,Sinter Plant,2011
+EQ023,Crusher 23,Crusher,Sinter Plant,2008
+EQ024,Crusher 24,Crusher,Sinter Plant,2020
+EQ025,Fan 25,Fan,Sinter Plant,2018
+EQ026,Fan 26,Fan,Sinter Plant,2015
+EQ027,Fan 27,Fan,Sinter Plant,2011
+EQ028,Pusher Car 28,Pusher Car,Coke Oven,2018
+EQ029,Pusher Car 29,Pusher Car,Coke Oven,2014
+EQ030,Pusher Car 30,Pusher Car,Coke Oven,2012
+EQ031,Gas Fan 31,Gas Fan,Coke Oven,2012
+EQ032,Gas Fan 32,Gas Fan,Coke Oven,2008
+EQ033,Gas Fan 33,Gas Fan,Coke Oven,2006
+EQ034,Quench Pump 34,Quench Pump,Coke Oven,2014
+EQ035,Quench Pump 35,Quench Pump,Coke Oven,2020
+EQ036,Quench Pump 36,Quench Pump,Coke Oven,2006

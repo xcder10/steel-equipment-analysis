@@ -1,0 +1,3001 @@
+event_id,equipment_id,event_date,failure_cause,maintenance_type,downtime_hrs,repair_cost_inr
+1,EQ006,2024-01-01,Overheating,Corrective,2.6,37166.0
+2,EQ005,2024-01-01,Bearing wear,Corrective,15.5,9971.0
+3,EQ020,2024-01-01,Lubrication failure,Corrective,7.2,108619.0
+4,EQ036,2024-01-01,Lubrication failure,Preventive,1.3,30129.0
+5,EQ002,2024-01-01,Bearing wear,Corrective,11.7,30364.0
+6,EQ033,2024-01-02,Lubrication failure,Corrective,5.1,81509.0
+7,EQ016,2024-01-02,Seal leakage,Corrective,7.0,43946.0
+8,EQ001,2024-01-02,Bearing wear,Corrective,4.3,77525.0
+9,EQ027,2024-01-02,Bearing wear,Corrective,13.3,70686.0
+10,EQ030,2024-01-03,Overheating,Corrective,5.7,45755.0
+11,EQ036,2024-01-03,Misalignment,Corrective,5.3,27595.0
+12,EQ032,2024-01-03,Electrical fault,Preventive,4.9,2649.0
+13,EQ014,2024-01-03,Overheating,Preventive,1.5,12805.0
+14,EQ034,2024-01-04,Bearing wear,Corrective,7.1,111684.0
+15,EQ005,2024-01-04,Bearing wear,Corrective,13.2,79752.0
+16,EQ025,2024-01-04,Seal leakage,Corrective,17.1,38500.0
+17,EQ011,2024-01-04,Bearing wear,Preventive,0.8,4484.0
+18,EQ033,2024-01-04,Seal leakage,Corrective,18.0,120230.0
+19,EQ020,2024-01-04,Electrical fault,Corrective,4.8,64444.0
+20,EQ009,2024-01-04,Overheating,Predictive,4.7,16540.0
+21,EQ015,2024-01-05,Bearing wear,Corrective,8.5,45491.0
+22,EQ030,2024-01-05,Operator error,Corrective,5.2,131548.0
+23,EQ008,2024-01-05,Overheating,Corrective,13.9,45093.0
+24,EQ005,2024-01-05,Bearing wear,Preventive,2.2,49902.0
+25,EQ032,2024-01-06,Bearing wear,Corrective,24.2,50355.0
+26,EQ018,2024-01-06,Seal leakage,Corrective,1.7,51329.0
+27,EQ006,2024-01-06,Bearing wear,Preventive,1.3,12225.0
+28,EQ036,2024-01-06,Lubrication failure,Corrective,2.7,49373.0
+29,EQ009,2024-01-06,Lubrication failure,Preventive,2.5,2729.0
+30,EQ029,2024-01-06,Operator error,Corrective,10.5,33971.0
+31,EQ035,2024-01-07,Lubrication failure,Predictive,0.5,8861.0
+32,EQ004,2024-01-07,Overheating,Corrective,5.5,79573.0
+33,EQ016,2024-01-08,Lubrication failure,Corrective,4.8,22332.0
+34,EQ025,2024-01-08,Overheating,Corrective,1.8,31901.0
+35,EQ033,2024-01-09,Overheating,Corrective,12.5,43529.0
+36,EQ015,2024-01-09,Bearing wear,Predictive,1.0,4343.0
+37,EQ020,2024-01-09,Lubrication failure,Preventive,0.8,13597.0
+38,EQ015,2024-01-10,Overheating,Corrective,3.1,56541.0
+39,EQ029,2024-01-10,Electrical fault,Corrective,8.4,31251.0
+40,EQ009,2024-01-10,Misalignment,Predictive,4.6,16658.0
+41,EQ033,2024-01-10,Bearing wear,Corrective,24.1,57226.0
+42,EQ027,2024-01-11,Bearing wear,Predictive,1.7,14077.0
+43,EQ021,2024-01-11,Sensor fault,Corrective,6.4,61101.0
+44,EQ011,2024-01-11,Lubrication failure,Predictive,1.1,3760.0
+45,EQ010,2024-01-11,Overheating,Corrective,18.1,7343.0
+46,EQ017,2024-01-11,Electrical fault,Preventive,0.6,8340.0
+47,EQ034,2024-01-11,Lubrication failure,Preventive,1.2,17587.0
+48,EQ005,2024-01-12,Bearing wear,Preventive,3.2,15534.0
+49,EQ026,2024-01-12,Bearing wear,Preventive,2.9,24621.0
+50,EQ005,2024-01-12,Lubrication failure,Corrective,1.1,98752.0
+51,EQ007,2024-01-12,Bearing wear,Corrective,9.5,14446.0
+52,EQ008,2024-01-12,Misalignment,Corrective,4.8,32024.0
+53,EQ012,2024-01-12,Misalignment,Corrective,1.0,24462.0
+54,EQ007,2024-01-12,Bearing wear,Corrective,22.2,48704.0
+55,EQ010,2024-01-12,Overheating,Corrective,7.5,50258.0
+56,EQ033,2024-01-12,Bearing wear,Corrective,8.4,33421.0
+57,EQ036,2024-01-12,Bearing wear,Corrective,22.0,63629.0
+58,EQ009,2024-01-13,Lubrication failure,Corrective,11.5,53159.0
+59,EQ024,2024-01-14,Sensor fault,Corrective,8.8,26267.0
+60,EQ034,2024-01-14,Electrical fault,Corrective,2.5,25539.0
+61,EQ021,2024-01-14,Seal leakage,Preventive,0.5,867.0
+62,EQ017,2024-01-14,Operator error,Corrective,11.7,29643.0
+63,EQ015,2024-01-14,Bearing wear,Preventive,1.0,25066.0
+64,EQ018,2024-01-15,Bearing wear,Preventive,0.3,24918.0
+65,EQ007,2024-01-15,Bearing wear,Corrective,3.0,75909.0
+66,EQ004,2024-01-15,Lubrication failure,Preventive,1.0,2974.0
+67,EQ029,2024-01-15,Overheating,Predictive,1.5,26991.0
+68,EQ031,2024-01-15,Bearing wear,Corrective,1.1,47102.0
+69,EQ020,2024-01-15,Misalignment,Corrective,2.1,65047.0
+70,EQ003,2024-01-15,Bearing wear,Corrective,10.9,8806.0
+71,EQ018,2024-01-15,Bearing wear,Preventive,3.5,7082.0
+72,EQ005,2024-01-16,Bearing wear,Preventive,2.3,21591.0
+73,EQ026,2024-01-16,Electrical fault,Preventive,0.9,31921.0
+74,EQ004,2024-01-17,Overheating,Corrective,1.7,55142.0
+75,EQ027,2024-01-18,Misalignment,Preventive,0.6,25012.0
+76,EQ023,2024-01-18,Overheating,Corrective,13.9,17756.0
+77,EQ029,2024-01-18,Sensor fault,Corrective,18.9,25695.0
+78,EQ001,2024-01-18,Bearing wear,Corrective,5.7,120152.0
+79,EQ020,2024-01-19,Operator error,Preventive,0.7,10432.0
+80,EQ013,2024-01-19,Lubrication failure,Corrective,0.4,55084.0
+81,EQ022,2024-01-19,Electrical fault,Corrective,6.4,61477.0
+82,EQ015,2024-01-19,Overheating,Predictive,3.5,11468.0
+83,EQ005,2024-01-19,Bearing wear,Preventive,2.4,20102.0
+84,EQ012,2024-01-20,Bearing wear,Corrective,3.1,27192.0
+85,EQ005,2024-01-20,Sensor fault,Preventive,5.9,18661.0
+86,EQ031,2024-01-20,Lubrication failure,Corrective,7.1,38338.0
+87,EQ018,2024-01-20,Overheating,Preventive,3.2,26474.0
+88,EQ022,2024-01-20,Bearing wear,Corrective,8.5,16764.0
+89,EQ013,2024-01-20,Seal leakage,Corrective,5.1,75737.0
+90,EQ018,2024-01-20,Overheating,Corrective,10.5,63201.0
+91,EQ036,2024-01-20,Overheating,Corrective,1.2,80720.0
+92,EQ005,2024-01-20,Sensor fault,Corrective,8.3,68309.0
+93,EQ022,2024-01-21,Overheating,Corrective,5.0,74246.0
+94,EQ036,2024-01-21,Electrical fault,Preventive,2.0,5032.0
+95,EQ021,2024-01-21,Overheating,Corrective,7.1,46241.0
+96,EQ013,2024-01-22,Lubrication failure,Predictive,1.8,16766.0
+97,EQ005,2024-01-22,Bearing wear,Corrective,2.2,56100.0
+98,EQ030,2024-01-22,Bearing wear,Corrective,0.4,37112.0
+99,EQ023,2024-01-22,Electrical fault,Corrective,6.2,73304.0
+100,EQ028,2024-01-22,Bearing wear,Predictive,1.9,6066.0
+101,EQ011,2024-01-23,Bearing wear,Preventive,4.3,12234.0
+102,EQ030,2024-01-23,Lubrication failure,Corrective,10.9,61275.0
+103,EQ018,2024-01-23,Seal leakage,Corrective,8.9,22897.0
+104,EQ002,2024-01-23,Seal leakage,Predictive,0.5,11795.0
+105,EQ001,2024-01-23,Lubrication failure,Corrective,17.0,35912.0
+106,EQ005,2024-01-23,Bearing wear,Predictive,0.9,10258.0
+107,EQ020,2024-01-24,Seal leakage,Corrective,6.8,29327.0
+108,EQ014,2024-01-24,Electrical fault,Corrective,3.4,83020.0
+109,EQ010,2024-01-24,Lubrication failure,Preventive,2.0,16772.0
+110,EQ023,2024-01-25,Bearing wear,Preventive,1.9,22175.0
+111,EQ014,2024-01-25,Sensor fault,Corrective,9.2,75249.0
+112,EQ032,2024-01-25,Lubrication failure,Predictive,2.0,16847.0
+113,EQ017,2024-01-25,Lubrication failure,Preventive,3.7,8618.0
+114,EQ005,2024-01-25,Bearing wear,Corrective,15.0,130183.0
+115,EQ011,2024-01-26,Bearing wear,Preventive,0.2,35964.0
+116,EQ024,2024-01-26,Operator error,Corrective,3.7,76993.0
+117,EQ010,2024-01-27,Overheating,Preventive,0.9,8178.0
+118,EQ007,2024-01-27,Overheating,Corrective,3.0,85938.0
+119,EQ028,2024-01-27,Electrical fault,Corrective,5.7,16361.0
+120,EQ001,2024-01-27,Lubrication failure,Corrective,21.8,46528.0
+121,EQ027,2024-01-27,Seal leakage,Corrective,8.5,52011.0
+122,EQ005,2024-01-28,Bearing wear,Preventive,4.6,17758.0
+123,EQ023,2024-01-28,Misalignment,Predictive,0.7,3281.0
+124,EQ020,2024-01-28,Overheating,Preventive,3.3,8568.0
+125,EQ034,2024-01-28,Seal leakage,Corrective,16.6,42581.0
+126,EQ026,2024-01-28,Bearing wear,Preventive,6.5,16793.0
+127,EQ005,2024-01-29,Overheating,Corrective,9.2,27451.0
+128,EQ007,2024-01-29,Overheating,Preventive,0.5,12790.0
+129,EQ013,2024-01-29,Lubrication failure,Preventive,3.0,17668.0
+130,EQ030,2024-01-29,Lubrication failure,Preventive,0.8,22692.0
+131,EQ001,2024-01-29,Electrical fault,Corrective,2.9,58756.0
+132,EQ036,2024-01-29,Overheating,Corrective,4.7,64578.0
+133,EQ031,2024-01-30,Bearing wear,Corrective,2.7,56130.0
+134,EQ030,2024-01-30,Seal leakage,Preventive,1.7,10699.0
+135,EQ005,2024-01-30,Seal leakage,Preventive,2.6,37517.0
+136,EQ027,2024-01-30,Bearing wear,Corrective,8.4,57642.0
+137,EQ025,2024-01-30,Misalignment,Preventive,1.7,6458.0
+138,EQ032,2024-01-30,Electrical fault,Preventive,0.4,37039.0
+139,EQ018,2024-01-30,Sensor fault,Corrective,4.9,48993.0
+140,EQ034,2024-01-31,Lubrication failure,Preventive,3.0,20852.0
+141,EQ001,2024-01-31,Bearing wear,Corrective,2.2,53242.0
+142,EQ008,2024-01-31,Sensor fault,Corrective,4.7,18787.0
+143,EQ019,2024-01-31,Lubrication failure,Corrective,6.1,13719.0
+144,EQ033,2024-02-01,Electrical fault,Preventive,8.8,37541.0
+145,EQ024,2024-02-01,Overheating,Corrective,0.8,69062.0
+146,EQ013,2024-02-01,Bearing wear,Preventive,2.7,9324.0
+147,EQ012,2024-02-02,Seal leakage,Preventive,4.1,22073.0
+148,EQ027,2024-02-02,Misalignment,Corrective,10.5,25886.0
+149,EQ019,2024-02-03,Lubrication failure,Corrective,2.1,55231.0
+150,EQ031,2024-02-03,Seal leakage,Corrective,3.7,32162.0
+151,EQ031,2024-02-03,Lubrication failure,Preventive,3.2,36119.0
+152,EQ021,2024-02-04,Lubrication failure,Predictive,7.0,6756.0
+153,EQ032,2024-02-04,Bearing wear,Preventive,1.8,1398.0
+154,EQ032,2024-02-04,Lubrication failure,Corrective,6.3,79507.0
+155,EQ034,2024-02-04,Lubrication failure,Corrective,3.7,58634.0
+156,EQ023,2024-02-05,Overheating,Predictive,3.2,8651.0
+157,EQ005,2024-02-05,Bearing wear,Preventive,2.5,10774.0
+158,EQ035,2024-02-06,Overheating,Corrective,7.1,31718.0
+159,EQ007,2024-02-06,Overheating,Preventive,1.2,9244.0
+160,EQ005,2024-02-06,Bearing wear,Preventive,3.1,9186.0
+161,EQ003,2024-02-06,Lubrication failure,Corrective,0.7,28565.0
+162,EQ018,2024-02-07,Electrical fault,Corrective,5.2,36856.0
+163,EQ010,2024-02-07,Misalignment,Predictive,1.4,11783.0
+164,EQ030,2024-02-08,Lubrication failure,Corrective,3.8,96416.0
+165,EQ006,2024-02-08,Lubrication failure,Preventive,4.3,5101.0
+166,EQ021,2024-02-08,Electrical fault,Corrective,12.3,129109.0
+167,EQ026,2024-02-08,Seal leakage,Preventive,3.2,20056.0
+168,EQ005,2024-02-08,Electrical fault,Corrective,4.0,38427.0
+169,EQ005,2024-02-09,Lubrication failure,Corrective,1.9,43015.0
+170,EQ007,2024-02-09,Lubrication failure,Predictive,6.0,7171.0
+171,EQ036,2024-02-09,Lubrication failure,Predictive,1.3,12343.0
+172,EQ010,2024-02-09,Lubrication failure,Corrective,0.3,39453.0
+173,EQ020,2024-02-11,Overheating,Corrective,17.3,28895.0
+174,EQ030,2024-02-11,Lubrication failure,Preventive,3.2,18996.0
+175,EQ007,2024-02-11,Lubrication failure,Corrective,10.3,68667.0
+176,EQ005,2024-02-11,Bearing wear,Corrective,10.1,16667.0
+177,EQ005,2024-02-12,Electrical fault,Preventive,5.7,19934.0
+178,EQ013,2024-02-12,Electrical fault,Corrective,26.9,73595.0
+179,EQ028,2024-02-12,Seal leakage,Preventive,0.7,17181.0
+180,EQ020,2024-02-12,Bearing wear,Preventive,0.9,21305.0
+181,EQ005,2024-02-12,Bearing wear,Preventive,0.8,35622.0
+182,EQ006,2024-02-13,Lubrication failure,Corrective,7.4,74066.0
+183,EQ032,2024-02-13,Overheating,Preventive,0.8,43896.0
+184,EQ005,2024-02-13,Electrical fault,Corrective,6.4,134056.0
+185,EQ031,2024-02-14,Overheating,Preventive,1.3,16363.0
+186,EQ013,2024-02-14,Overheating,Corrective,11.6,55815.0
+187,EQ005,2024-02-14,Bearing wear,Preventive,3.4,13806.0
+188,EQ005,2024-02-14,Bearing wear,Corrective,10.2,78481.0
+189,EQ007,2024-02-15,Overheating,Preventive,2.2,21928.0
+190,EQ014,2024-02-15,Seal leakage,Preventive,1.2,15970.0
+191,EQ016,2024-02-15,Bearing wear,Corrective,3.8,42833.0
+192,EQ008,2024-02-15,Overheating,Corrective,13.9,87766.0
+193,EQ005,2024-02-15,Lubrication failure,Preventive,2.8,6591.0
+194,EQ022,2024-02-15,Seal leakage,Preventive,2.2,13137.0
+195,EQ003,2024-02-16,Bearing wear,Preventive,4.4,21647.0
+196,EQ036,2024-02-16,Operator error,Preventive,1.0,12863.0
+197,EQ032,2024-02-16,Overheating,Corrective,6.0,37108.0
+198,EQ001,2024-02-16,Electrical fault,Preventive,7.1,9758.0
+199,EQ032,2024-02-16,Bearing wear,Predictive,1.9,5707.0
+200,EQ011,2024-02-17,Seal leakage,Predictive,1.9,16467.0
+201,EQ005,2024-02-17,Bearing wear,Preventive,2.1,16292.0
+202,EQ030,2024-02-17,Bearing wear,Corrective,4.7,39831.0
+203,EQ015,2024-02-17,Lubrication failure,Preventive,0.3,3530.0
+204,EQ002,2024-02-17,Bearing wear,Corrective,8.8,73157.0
+205,EQ020,2024-02-17,Bearing wear,Corrective,10.6,26014.0
+206,EQ016,2024-02-18,Seal leakage,Corrective,2.7,71287.0
+207,EQ010,2024-02-18,Bearing wear,Corrective,3.5,54131.0
+208,EQ019,2024-02-18,Electrical fault,Corrective,16.4,106025.0
+209,EQ009,2024-02-19,Lubrication failure,Corrective,22.0,27290.0
+210,EQ002,2024-02-19,Lubrication failure,Corrective,5.1,71933.0
+211,EQ030,2024-02-19,Seal leakage,Corrective,2.0,51198.0
+212,EQ026,2024-02-19,Operator error,Predictive,2.4,14319.0
+213,EQ027,2024-02-19,Lubrication failure,Corrective,10.3,35605.0
+214,EQ028,2024-02-20,Overheating,Preventive,6.8,13023.0
+215,EQ017,2024-02-20,Lubrication failure,Corrective,1.6,104264.0
+216,EQ017,2024-02-20,Seal leakage,Corrective,8.9,43465.0
+217,EQ005,2024-02-20,Bearing wear,Corrective,8.8,59478.0
+218,EQ009,2024-02-20,Seal leakage,Predictive,2.6,7326.0
+219,EQ021,2024-02-20,Lubrication failure,Corrective,16.9,26384.0
+220,EQ001,2024-02-21,Bearing wear,Corrective,12.4,27744.0
+221,EQ036,2024-02-21,Electrical fault,Corrective,7.5,98966.0
+222,EQ018,2024-02-21,Electrical fault,Corrective,5.8,24698.0
+223,EQ002,2024-02-21,Lubrication failure,Corrective,8.4,91595.0
+224,EQ002,2024-02-21,Bearing wear,Corrective,12.6,60289.0
+225,EQ005,2024-02-21,Bearing wear,Predictive,0.7,6041.0
+226,EQ008,2024-02-21,Electrical fault,Preventive,1.6,9237.0
+227,EQ033,2024-02-21,Overheating,Corrective,14.5,76670.0
+228,EQ033,2024-02-21,Bearing wear,Preventive,1.3,27331.0
+229,EQ002,2024-02-21,Operator error,Corrective,1.8,26722.0
+230,EQ027,2024-02-21,Overheating,Corrective,4.6,38803.0
+231,EQ031,2024-02-22,Electrical fault,Preventive,1.7,15096.0
+232,EQ028,2024-02-22,Lubrication failure,Corrective,11.7,29900.0
+233,EQ003,2024-02-22,Bearing wear,Corrective,13.6,62500.0
+234,EQ036,2024-02-22,Bearing wear,Preventive,2.1,9143.0
+235,EQ002,2024-02-23,Lubrication failure,Corrective,5.1,55512.0
+236,EQ029,2024-02-23,Seal leakage,Predictive,1.7,6426.0
+237,EQ018,2024-02-23,Bearing wear,Corrective,0.6,66703.0
+238,EQ027,2024-02-23,Bearing wear,Corrective,6.1,26536.0
+239,EQ027,2024-02-23,Bearing wear,Corrective,1.1,56003.0
+240,EQ004,2024-02-24,Operator error,Predictive,2.8,19760.0
+241,EQ032,2024-02-24,Seal leakage,Corrective,13.8,127701.0
+242,EQ023,2024-02-24,Lubrication failure,Preventive,4.6,17533.0
+243,EQ034,2024-02-25,Overheating,Corrective,2.2,91720.0
+244,EQ005,2024-02-25,Bearing wear,Corrective,6.2,26279.0
+245,EQ005,2024-02-25,Bearing wear,Preventive,2.4,23216.0
+246,EQ021,2024-02-25,Lubrication failure,Corrective,9.0,56351.0
+247,EQ029,2024-02-25,Bearing wear,Predictive,2.8,19231.0
+248,EQ010,2024-02-25,Overheating,Corrective,10.0,7846.0
+249,EQ016,2024-02-26,Overheating,Corrective,9.7,50324.0
+250,EQ009,2024-02-26,Overheating,Corrective,5.9,77421.0
+251,EQ012,2024-02-26,Lubrication failure,Corrective,1.7,85245.0
+252,EQ001,2024-02-27,Lubrication failure,Corrective,15.3,33730.0
+253,EQ027,2024-02-27,Lubrication failure,Corrective,8.9,86490.0
+254,EQ007,2024-02-27,Lubrication failure,Corrective,3.6,80562.0
+255,EQ033,2024-02-27,Seal leakage,Preventive,1.6,24095.0
+256,EQ015,2024-02-27,Electrical fault,Corrective,4.8,37341.0
+257,EQ017,2024-02-27,Bearing wear,Corrective,2.8,33106.0
+258,EQ033,2024-02-28,Lubrication failure,Predictive,0.9,5586.0
+259,EQ005,2024-02-28,Overheating,Preventive,3.7,4959.0
+260,EQ023,2024-02-28,Misalignment,Preventive,1.1,9167.0
+261,EQ032,2024-02-28,Electrical fault,Preventive,1.1,35364.0
+262,EQ020,2024-02-28,Bearing wear,Corrective,1.2,71098.0
+263,EQ026,2024-02-29,Seal leakage,Corrective,10.3,113049.0
+264,EQ036,2024-02-29,Overheating,Predictive,1.4,3037.0
+265,EQ017,2024-03-01,Electrical fault,Corrective,4.0,29134.0
+266,EQ011,2024-03-01,Seal leakage,Preventive,1.7,5698.0
+267,EQ009,2024-03-01,Bearing wear,Preventive,2.4,28413.0
+268,EQ002,2024-03-02,Bearing wear,Corrective,5.2,65663.0
+269,EQ005,2024-03-02,Bearing wear,Preventive,5.1,21921.0
+270,EQ034,2024-03-02,Lubrication failure,Corrective,8.2,32399.0
+271,EQ011,2024-03-02,Bearing wear,Corrective,4.5,25637.0
+272,EQ018,2024-03-02,Bearing wear,Corrective,5.8,112304.0
+273,EQ020,2024-03-02,Overheating,Preventive,4.2,20979.0
+274,EQ001,2024-03-03,Electrical fault,Corrective,8.6,78323.0
+275,EQ005,2024-03-03,Bearing wear,Preventive,0.6,7732.0
+276,EQ001,2024-03-03,Overheating,Preventive,1.2,19115.0
+277,EQ012,2024-03-03,Electrical fault,Preventive,1.5,19147.0
+278,EQ005,2024-03-04,Bearing wear,Corrective,1.7,49483.0
+279,EQ029,2024-03-04,Bearing wear,Corrective,4.9,45509.0
+280,EQ036,2024-03-04,Overheating,Corrective,6.5,34017.0
+281,EQ004,2024-03-04,Seal leakage,Preventive,1.7,5216.0
+282,EQ020,2024-03-04,Seal leakage,Preventive,2.7,12305.0
+283,EQ005,2024-03-04,Bearing wear,Corrective,11.6,83999.0
+284,EQ029,2024-03-05,Overheating,Corrective,20.2,50908.0
+285,EQ015,2024-03-05,Misalignment,Corrective,9.3,87320.0
+286,EQ010,2024-03-05,Lubrication failure,Corrective,7.6,57434.0
+287,EQ018,2024-03-06,Operator error,Predictive,2.6,30414.0
+288,EQ017,2024-03-06,Bearing wear,Preventive,3.0,14061.0
+289,EQ005,2024-03-06,Bearing wear,Corrective,9.1,107645.0
+290,EQ021,2024-03-07,Overheating,Predictive,4.5,21966.0
+291,EQ009,2024-03-07,Misalignment,Corrective,3.0,53045.0
+292,EQ030,2024-03-07,Sensor fault,Corrective,3.0,36173.0
+293,EQ033,2024-03-08,Lubrication failure,Preventive,1.4,4749.0
+294,EQ027,2024-03-08,Overheating,Corrective,9.2,46077.0
+295,EQ023,2024-03-08,Bearing wear,Corrective,5.6,41083.0
+296,EQ005,2024-03-08,Bearing wear,Corrective,3.8,77932.0
+297,EQ022,2024-03-08,Bearing wear,Corrective,8.5,53010.0
+298,EQ013,2024-03-09,Sensor fault,Preventive,2.0,24650.0
+299,EQ036,2024-03-09,Electrical fault,Corrective,6.3,45477.0
+300,EQ005,2024-03-09,Bearing wear,Corrective,8.9,117513.0
+301,EQ013,2024-03-09,Electrical fault,Preventive,2.2,2692.0
+302,EQ033,2024-03-10,Lubrication failure,Preventive,1.1,21365.0
+303,EQ003,2024-03-10,Seal leakage,Corrective,4.6,130756.0
+304,EQ001,2024-03-10,Misalignment,Corrective,6.0,61296.0
+305,EQ008,2024-03-10,Bearing wear,Corrective,5.9,77829.0
+306,EQ005,2024-03-10,Bearing wear,Predictive,0.9,23167.0
+307,EQ005,2024-03-11,Bearing wear,Corrective,5.2,68422.0
+308,EQ033,2024-03-11,Bearing wear,Corrective,1.6,60614.0
+309,EQ009,2024-03-11,Bearing wear,Corrective,8.7,24995.0
+310,EQ005,2024-03-11,Bearing wear,Corrective,6.2,58422.0
+311,EQ005,2024-03-11,Bearing wear,Preventive,0.8,20991.0
+312,EQ004,2024-03-12,Seal leakage,Corrective,5.3,23638.0
+313,EQ011,2024-03-12,Overheating,Preventive,1.2,12305.0
+314,EQ032,2024-03-12,Bearing wear,Preventive,3.0,11988.0
+315,EQ029,2024-03-13,Bearing wear,Corrective,1.8,34228.0
+316,EQ019,2024-03-13,Lubrication failure,Corrective,21.3,42638.0
+317,EQ022,2024-03-13,Electrical fault,Predictive,5.3,5822.0
+318,EQ009,2024-03-14,Overheating,Corrective,12.1,76185.0
+319,EQ005,2024-03-14,Electrical fault,Corrective,7.3,39925.0
+320,EQ013,2024-03-14,Seal leakage,Preventive,2.4,9036.0
+321,EQ011,2024-03-14,Misalignment,Corrective,1.7,43598.0
+322,EQ028,2024-03-14,Bearing wear,Corrective,6.4,98500.0
+323,EQ027,2024-03-15,Bearing wear,Corrective,8.6,94426.0
+324,EQ032,2024-03-15,Bearing wear,Corrective,6.0,79692.0
+325,EQ009,2024-03-15,Seal leakage,Corrective,2.4,87625.0
+326,EQ005,2024-03-15,Electrical fault,Corrective,9.4,11936.0
+327,EQ028,2024-03-15,Bearing wear,Corrective,1.7,46819.0
+328,EQ018,2024-03-15,Bearing wear,Corrective,3.7,14292.0
+329,EQ011,2024-03-16,Lubrication failure,Corrective,7.5,8063.0
+330,EQ019,2024-03-17,Bearing wear,Corrective,8.8,6131.0
+331,EQ030,2024-03-17,Lubrication failure,Corrective,8.8,28029.0
+332,EQ028,2024-03-17,Electrical fault,Corrective,1.5,124497.0
+333,EQ031,2024-03-17,Lubrication failure,Corrective,11.3,9527.0
+334,EQ029,2024-03-18,Misalignment,Corrective,8.2,88372.0
+335,EQ002,2024-03-18,Misalignment,Preventive,0.7,27461.0
+336,EQ002,2024-03-18,Seal leakage,Preventive,5.1,4279.0
+337,EQ005,2024-03-18,Bearing wear,Preventive,3.1,24787.0
+338,EQ002,2024-03-18,Bearing wear,Preventive,3.9,27333.0
+339,EQ017,2024-03-19,Electrical fault,Corrective,9.1,65407.0
+340,EQ010,2024-03-19,Bearing wear,Corrective,13.0,93927.0
+341,EQ005,2024-03-19,Overheating,Corrective,5.1,160001.0
+342,EQ023,2024-03-20,Seal leakage,Corrective,10.3,50217.0
+343,EQ014,2024-03-20,Seal leakage,Corrective,7.4,12095.0
+344,EQ015,2024-03-21,Seal leakage,Corrective,4.3,30860.0
+345,EQ005,2024-03-21,Electrical fault,Preventive,0.7,10374.0
+346,EQ032,2024-03-21,Lubrication failure,Preventive,0.1,13024.0
+347,EQ010,2024-03-21,Bearing wear,Preventive,4.4,16191.0
+348,EQ001,2024-03-22,Seal leakage,Corrective,15.7,73362.0
+349,EQ020,2024-03-22,Electrical fault,Corrective,3.7,55919.0
+350,EQ005,2024-03-22,Overheating,Preventive,0.4,18824.0
+351,EQ005,2024-03-22,Bearing wear,Preventive,3.5,27504.0
+352,EQ032,2024-03-22,Lubrication failure,Preventive,1.8,20292.0
+353,EQ026,2024-03-22,Seal leakage,Corrective,1.5,21483.0
+354,EQ034,2024-03-23,Lubrication failure,Preventive,6.3,18880.0
+355,EQ005,2024-03-23,Bearing wear,Corrective,4.7,15965.0
+356,EQ011,2024-03-24,Electrical fault,Corrective,5.7,96724.0
+357,EQ002,2024-03-24,Misalignment,Corrective,2.2,54299.0
+358,EQ033,2024-03-24,Overheating,Preventive,1.8,17919.0
+359,EQ016,2024-03-24,Bearing wear,Corrective,11.2,17748.0
+360,EQ009,2024-03-24,Seal leakage,Corrective,3.9,60385.0
+361,EQ005,2024-03-24,Lubrication failure,Preventive,6.4,12031.0
+362,EQ007,2024-03-24,Sensor fault,Corrective,5.0,21983.0
+363,EQ033,2024-03-25,Bearing wear,Preventive,2.6,16822.0
+364,EQ009,2024-03-25,Misalignment,Predictive,0.5,3060.0
+365,EQ005,2024-03-26,Overheating,Corrective,16.6,53924.0
+366,EQ019,2024-03-27,Bearing wear,Preventive,2.7,8700.0
+367,EQ018,2024-03-27,Bearing wear,Preventive,2.3,33725.0
+368,EQ005,2024-03-27,Bearing wear,Preventive,2.3,13101.0
+369,EQ027,2024-03-27,Bearing wear,Preventive,4.5,32138.0
+370,EQ005,2024-03-27,Overheating,Corrective,1.7,55911.0
+371,EQ032,2024-03-28,Seal leakage,Corrective,3.3,31726.0
+372,EQ011,2024-03-28,Lubrication failure,Corrective,5.2,131981.0
+373,EQ020,2024-03-29,Lubrication failure,Predictive,3.4,13859.0
+374,EQ027,2024-03-30,Overheating,Preventive,4.2,12751.0
+375,EQ003,2024-03-30,Overheating,Corrective,7.3,50349.0
+376,EQ001,2024-03-31,Bearing wear,Corrective,7.7,37032.0
+377,EQ005,2024-03-31,Electrical fault,Corrective,26.7,113891.0
+378,EQ031,2024-03-31,Overheating,Corrective,5.9,55803.0
+379,EQ030,2024-03-31,Lubrication failure,Predictive,1.6,13429.0
+380,EQ005,2024-03-31,Seal leakage,Preventive,0.3,14644.0
+381,EQ033,2024-03-31,Bearing wear,Corrective,4.8,58775.0
+382,EQ005,2024-04-01,Bearing wear,Preventive,1.0,12433.0
+383,EQ036,2024-04-01,Lubrication failure,Corrective,5.4,46554.0
+384,EQ036,2024-04-01,Overheating,Preventive,1.0,21844.0
+385,EQ003,2024-04-02,Bearing wear,Corrective,12.7,15838.0
+386,EQ001,2024-04-03,Bearing wear,Preventive,0.9,30673.0
+387,EQ031,2024-04-03,Bearing wear,Preventive,1.6,28861.0
+388,EQ033,2024-04-03,Overheating,Predictive,1.4,13062.0
+389,EQ036,2024-04-03,Lubrication failure,Preventive,1.8,8049.0
+390,EQ005,2024-04-03,Bearing wear,Preventive,3.6,11692.0
+391,EQ017,2024-04-03,Overheating,Predictive,2.2,13153.0
+392,EQ006,2024-04-03,Seal leakage,Corrective,2.3,48120.0
+393,EQ011,2024-04-04,Operator error,Corrective,5.1,20614.0
+394,EQ029,2024-04-04,Bearing wear,Corrective,9.9,31701.0
+395,EQ014,2024-04-04,Electrical fault,Preventive,1.8,40687.0
+396,EQ001,2024-04-04,Overheating,Preventive,3.1,13122.0
+397,EQ008,2024-04-04,Lubrication failure,Preventive,2.3,40597.0
+398,EQ031,2024-04-04,Overheating,Corrective,1.0,79729.0
+399,EQ029,2024-04-04,Bearing wear,Corrective,3.2,58225.0
+400,EQ007,2024-04-04,Bearing wear,Predictive,3.1,7972.0
+401,EQ014,2024-04-04,Operator error,Corrective,7.3,15641.0
+402,EQ031,2024-04-05,Sensor fault,Corrective,11.4,72767.0
+403,EQ019,2024-04-05,Operator error,Corrective,3.0,117468.0
+404,EQ011,2024-04-05,Overheating,Corrective,7.4,43579.0
+405,EQ004,2024-04-06,Overheating,Preventive,0.3,24207.0
+406,EQ005,2024-04-06,Bearing wear,Corrective,25.8,45436.0
+407,EQ032,2024-04-06,Seal leakage,Predictive,2.5,31371.0
+408,EQ036,2024-04-06,Overheating,Predictive,2.7,27172.0
+409,EQ023,2024-04-06,Seal leakage,Corrective,2.6,9136.0
+410,EQ017,2024-04-06,Bearing wear,Corrective,8.9,36416.0
+411,EQ011,2024-04-06,Overheating,Preventive,3.3,11850.0
+412,EQ017,2024-04-07,Lubrication failure,Preventive,4.2,19661.0
+413,EQ019,2024-04-07,Lubrication failure,Corrective,9.4,26741.0
+414,EQ005,2024-04-07,Bearing wear,Corrective,7.7,29642.0
+415,EQ015,2024-04-07,Bearing wear,Predictive,3.5,13175.0
+416,EQ031,2024-04-08,Overheating,Corrective,16.9,21714.0
+417,EQ036,2024-04-08,Overheating,Preventive,1.1,12199.0
+418,EQ035,2024-04-08,Overheating,Preventive,0.9,11331.0
+419,EQ032,2024-04-09,Overheating,Preventive,0.1,24742.0
+420,EQ005,2024-04-09,Bearing wear,Preventive,0.8,7741.0
+421,EQ005,2024-04-09,Bearing wear,Corrective,9.8,36168.0
+422,EQ007,2024-04-09,Overheating,Corrective,9.3,94348.0
+423,EQ007,2024-04-10,Operator error,Preventive,2.5,11497.0
+424,EQ007,2024-04-10,Overheating,Predictive,1.1,2852.0
+425,EQ005,2024-04-10,Overheating,Predictive,2.3,8401.0
+426,EQ033,2024-04-10,Overheating,Preventive,1.1,42457.0
+427,EQ027,2024-04-11,Electrical fault,Corrective,0.1,140583.0
+428,EQ021,2024-04-11,Lubrication failure,Preventive,4.1,15557.0
+429,EQ017,2024-04-11,Lubrication failure,Predictive,2.5,7904.0
+430,EQ014,2024-04-11,Misalignment,Preventive,3.3,24306.0
+431,EQ029,2024-04-11,Overheating,Corrective,1.8,83294.0
+432,EQ019,2024-04-12,Overheating,Corrective,2.3,68719.0
+433,EQ010,2024-04-12,Seal leakage,Corrective,12.5,66712.0
+434,EQ036,2024-04-12,Bearing wear,Corrective,10.1,42314.0
+435,EQ026,2024-04-12,Overheating,Corrective,5.3,86757.0
+436,EQ019,2024-04-13,Misalignment,Preventive,4.4,41489.0
+437,EQ004,2024-04-13,Electrical fault,Preventive,2.3,28346.0
+438,EQ005,2024-04-13,Bearing wear,Corrective,4.5,61185.0
+439,EQ010,2024-04-13,Lubrication failure,Preventive,8.1,3780.0
+440,EQ010,2024-04-13,Overheating,Corrective,8.4,50400.0
+441,EQ008,2024-04-14,Overheating,Corrective,2.1,8775.0
+442,EQ018,2024-04-14,Bearing wear,Predictive,2.0,3159.0
+443,EQ013,2024-04-14,Lubrication failure,Preventive,1.4,14459.0
+444,EQ010,2024-04-14,Bearing wear,Corrective,16.4,18013.0
+445,EQ026,2024-04-14,Electrical fault,Corrective,0.8,95371.0
+446,EQ021,2024-04-14,Bearing wear,Preventive,5.8,13971.0
+447,EQ005,2024-04-14,Bearing wear,Corrective,5.2,47961.0
+448,EQ022,2024-04-14,Overheating,Corrective,1.4,41132.0
+449,EQ032,2024-04-14,Electrical fault,Corrective,2.5,40174.0
+450,EQ018,2024-04-14,Seal leakage,Preventive,4.1,22928.0
+451,EQ005,2024-04-14,Bearing wear,Corrective,9.2,92641.0
+452,EQ005,2024-04-15,Bearing wear,Corrective,3.6,40332.0
+453,EQ017,2024-04-15,Bearing wear,Preventive,1.9,14692.0
+454,EQ002,2024-04-15,Overheating,Preventive,0.7,16791.0
+455,EQ036,2024-04-16,Overheating,Preventive,4.5,16602.0
+456,EQ028,2024-04-16,Lubrication failure,Corrective,9.5,25106.0
+457,EQ023,2024-04-16,Lubrication failure,Corrective,4.8,21480.0
+458,EQ019,2024-04-17,Bearing wear,Preventive,1.1,32061.0
+459,EQ034,2024-04-17,Misalignment,Corrective,1.4,112033.0
+460,EQ032,2024-04-17,Bearing wear,Corrective,5.8,77992.0
+461,EQ023,2024-04-17,Misalignment,Preventive,0.8,16641.0
+462,EQ016,2024-04-17,Overheating,Corrective,3.1,78935.0
+463,EQ029,2024-04-18,Misalignment,Corrective,10.2,48404.0
+464,EQ036,2024-04-18,Bearing wear,Corrective,5.7,99127.0
+465,EQ004,2024-04-18,Misalignment,Corrective,11.1,29861.0
+466,EQ011,2024-04-18,Lubrication failure,Corrective,3.7,49520.0
+467,EQ005,2024-04-19,Bearing wear,Corrective,4.7,5587.0
+468,EQ005,2024-04-19,Overheating,Preventive,1.8,9894.0
+469,EQ010,2024-04-19,Overheating,Predictive,2.7,30668.0
+470,EQ012,2024-04-20,Lubrication failure,Corrective,5.2,42514.0
+471,EQ032,2024-04-20,Overheating,Preventive,3.2,5443.0
+472,EQ026,2024-04-20,Overheating,Corrective,4.2,31053.0
+473,EQ004,2024-04-20,Bearing wear,Preventive,3.0,25697.0
+474,EQ010,2024-04-20,Overheating,Corrective,4.9,50228.0
+475,EQ023,2024-04-20,Overheating,Corrective,0.5,48769.0
+476,EQ011,2024-04-21,Seal leakage,Predictive,3.1,21845.0
+477,EQ035,2024-04-21,Overheating,Corrective,4.6,50654.0
+478,EQ011,2024-04-21,Bearing wear,Preventive,3.4,12299.0
+479,EQ028,2024-04-21,Overheating,Corrective,9.6,36595.0
+480,EQ029,2024-04-21,Overheating,Preventive,0.6,10513.0
+481,EQ009,2024-04-21,Overheating,Corrective,5.9,47919.0
+482,EQ003,2024-04-21,Seal leakage,Corrective,4.8,51100.0
+483,EQ027,2024-04-22,Lubrication failure,Predictive,1.0,6836.0
+484,EQ025,2024-04-22,Bearing wear,Preventive,2.9,14975.0
+485,EQ011,2024-04-22,Overheating,Predictive,0.4,23979.0
+486,EQ019,2024-04-22,Electrical fault,Preventive,6.0,21176.0
+487,EQ017,2024-04-22,Bearing wear,Corrective,4.1,49997.0
+488,EQ025,2024-04-22,Misalignment,Corrective,0.5,64335.0
+489,EQ010,2024-04-23,Lubrication failure,Corrective,0.4,30882.0
+490,EQ033,2024-04-23,Lubrication failure,Corrective,9.6,61952.0
+491,EQ035,2024-04-24,Overheating,Corrective,7.8,7819.0
+492,EQ005,2024-04-24,Overheating,Predictive,1.3,13060.0
+493,EQ011,2024-04-24,Overheating,Corrective,4.1,15345.0
+494,EQ031,2024-04-24,Lubrication failure,Corrective,13.0,38203.0
+495,EQ005,2024-04-25,Bearing wear,Corrective,1.4,38683.0
+496,EQ033,2024-04-25,Overheating,Predictive,0.7,12459.0
+497,EQ033,2024-04-25,Operator error,Corrective,25.2,23592.0
+498,EQ036,2024-04-25,Electrical fault,Predictive,0.5,17210.0
+499,EQ026,2024-04-25,Bearing wear,Preventive,3.3,30266.0
+500,EQ018,2024-04-25,Bearing wear,Preventive,3.3,10858.0
+501,EQ010,2024-04-25,Overheating,Corrective,11.9,35824.0
+502,EQ009,2024-04-26,Overheating,Preventive,3.4,28834.0
+503,EQ027,2024-04-26,Bearing wear,Corrective,1.2,39743.0
+504,EQ020,2024-04-26,Sensor fault,Corrective,3.0,39132.0
+505,EQ015,2024-04-26,Bearing wear,Corrective,7.0,110971.0
+506,EQ022,2024-04-27,Misalignment,Preventive,4.5,24478.0
+507,EQ018,2024-04-27,Overheating,Corrective,9.2,62122.0
+508,EQ036,2024-04-27,Overheating,Corrective,5.2,17390.0
+509,EQ035,2024-04-28,Overheating,Corrective,8.9,19894.0
+510,EQ009,2024-04-29,Overheating,Predictive,0.7,14264.0
+511,EQ036,2024-04-29,Overheating,Corrective,8.0,68668.0
+512,EQ032,2024-04-29,Overheating,Preventive,1.5,24175.0
+513,EQ006,2024-04-29,Lubrication failure,Preventive,1.8,15623.0
+514,EQ017,2024-04-29,Electrical fault,Corrective,0.9,54989.0
+515,EQ018,2024-04-29,Bearing wear,Preventive,1.9,22304.0
+516,EQ015,2024-04-30,Electrical fault,Corrective,11.2,92112.0
+517,EQ036,2024-04-30,Overheating,Corrective,2.4,35860.0
+518,EQ033,2024-04-30,Overheating,Corrective,1.6,125153.0
+519,EQ020,2024-04-30,Operator error,Corrective,8.0,34971.0
+520,EQ004,2024-04-30,Bearing wear,Corrective,8.4,44583.0
+521,EQ023,2024-04-30,Bearing wear,Preventive,2.0,15113.0
+522,EQ005,2024-04-30,Bearing wear,Predictive,0.6,26752.0
+523,EQ036,2024-05-01,Bearing wear,Corrective,14.8,45656.0
+524,EQ027,2024-05-02,Overheating,Preventive,1.8,18136.0
+525,EQ028,2024-05-02,Bearing wear,Preventive,1.3,30934.0
+526,EQ022,2024-05-02,Lubrication failure,Corrective,6.1,36457.0
+527,EQ019,2024-05-03,Overheating,Corrective,6.0,48103.0
+528,EQ009,2024-05-03,Lubrication failure,Corrective,7.9,49062.0
+529,EQ021,2024-05-04,Misalignment,Corrective,13.2,49720.0
+530,EQ033,2024-05-04,Bearing wear,Preventive,0.6,33930.0
+531,EQ025,2024-05-05,Bearing wear,Preventive,1.9,27877.0
+532,EQ029,2024-05-05,Electrical fault,Corrective,31.9,43801.0
+533,EQ031,2024-05-05,Bearing wear,Corrective,5.7,57455.0
+534,EQ033,2024-05-05,Overheating,Preventive,4.4,8052.0
+535,EQ030,2024-05-06,Bearing wear,Preventive,3.0,25926.0
+536,EQ035,2024-05-06,Lubrication failure,Corrective,9.8,26845.0
+537,EQ005,2024-05-06,Bearing wear,Corrective,3.5,7481.0
+538,EQ004,2024-05-06,Overheating,Preventive,0.3,24440.0
+539,EQ033,2024-05-06,Operator error,Predictive,1.2,19014.0
+540,EQ027,2024-05-07,Seal leakage,Corrective,9.3,25073.0
+541,EQ018,2024-05-07,Seal leakage,Corrective,6.2,82458.0
+542,EQ005,2024-05-07,Bearing wear,Corrective,2.1,41565.0
+543,EQ006,2024-05-07,Overheating,Corrective,5.3,68970.0
+544,EQ025,2024-05-07,Bearing wear,Corrective,15.2,10954.0
+545,EQ036,2024-05-07,Electrical fault,Predictive,1.3,18459.0
+546,EQ025,2024-05-07,Bearing wear,Corrective,9.6,72757.0
+547,EQ001,2024-05-07,Overheating,Preventive,3.9,9797.0
+548,EQ023,2024-05-08,Overheating,Corrective,1.4,10880.0
+549,EQ003,2024-05-08,Seal leakage,Corrective,6.4,41040.0
+550,EQ017,2024-05-08,Electrical fault,Corrective,2.8,41166.0
+551,EQ031,2024-05-09,Overheating,Preventive,1.4,10887.0
+552,EQ014,2024-05-09,Bearing wear,Corrective,9.7,32951.0
+553,EQ027,2024-05-09,Operator error,Corrective,8.9,10582.0
+554,EQ005,2024-05-10,Bearing wear,Corrective,12.7,50402.0
+555,EQ010,2024-05-10,Bearing wear,Corrective,2.8,126957.0
+556,EQ007,2024-05-10,Bearing wear,Corrective,0.9,89201.0
+557,EQ007,2024-05-10,Overheating,Preventive,1.6,9097.0
+558,EQ005,2024-05-10,Electrical fault,Corrective,4.5,101358.0
+559,EQ027,2024-05-11,Lubrication failure,Corrective,3.8,60159.0
+560,EQ010,2024-05-11,Seal leakage,Corrective,2.9,47642.0
+561,EQ010,2024-05-11,Lubrication failure,Corrective,8.7,64867.0
+562,EQ004,2024-05-11,Overheating,Corrective,8.5,17624.0
+563,EQ001,2024-05-11,Overheating,Corrective,6.2,14519.0
+564,EQ004,2024-05-11,Lubrication failure,Preventive,1.3,21070.0
+565,EQ031,2024-05-11,Electrical fault,Corrective,9.1,25265.0
+566,EQ036,2024-05-11,Overheating,Corrective,8.5,144691.0
+567,EQ001,2024-05-12,Bearing wear,Preventive,1.5,13720.0
+568,EQ023,2024-05-12,Lubrication failure,Preventive,3.2,21931.0
+569,EQ004,2024-05-12,Overheating,Corrective,16.7,22902.0
+570,EQ026,2024-05-12,Overheating,Preventive,2.5,15051.0
+571,EQ027,2024-05-13,Electrical fault,Corrective,3.4,102860.0
+572,EQ020,2024-05-13,Lubrication failure,Corrective,12.1,13669.0
+573,EQ005,2024-05-14,Bearing wear,Predictive,0.6,13458.0
+574,EQ033,2024-05-14,Sensor fault,Corrective,20.1,79214.0
+575,EQ031,2024-05-14,Misalignment,Corrective,6.7,70538.0
+576,EQ005,2024-05-14,Bearing wear,Preventive,2.5,14565.0
+577,EQ005,2024-05-14,Overheating,Corrective,5.4,23592.0
+578,EQ005,2024-05-14,Bearing wear,Corrective,8.8,35477.0
+579,EQ003,2024-05-14,Bearing wear,Corrective,11.6,71227.0
+580,EQ032,2024-05-15,Overheating,Corrective,6.9,69841.0
+581,EQ002,2024-05-15,Overheating,Corrective,18.9,54653.0
+582,EQ018,2024-05-15,Electrical fault,Corrective,11.7,8431.0
+583,EQ008,2024-05-16,Seal leakage,Corrective,6.0,18097.0
+584,EQ017,2024-05-16,Seal leakage,Preventive,4.3,59683.0
+585,EQ009,2024-05-16,Overheating,Preventive,3.0,18162.0
+586,EQ030,2024-05-16,Bearing wear,Preventive,0.4,7515.0
+587,EQ023,2024-05-16,Lubrication failure,Corrective,3.4,84914.0
+588,EQ022,2024-05-16,Misalignment,Predictive,1.5,7794.0
+589,EQ005,2024-05-17,Bearing wear,Corrective,7.2,22537.0
+590,EQ005,2024-05-17,Bearing wear,Corrective,8.6,9444.0
+591,EQ024,2024-05-17,Overheating,Preventive,3.3,15317.0
+592,EQ005,2024-05-17,Bearing wear,Preventive,2.4,11712.0
+593,EQ021,2024-05-17,Misalignment,Corrective,3.1,56558.0
+594,EQ023,2024-05-17,Bearing wear,Corrective,1.6,35468.0
+595,EQ033,2024-05-17,Operator error,Predictive,3.6,13011.0
+596,EQ034,2024-05-17,Overheating,Corrective,3.5,41993.0
+597,EQ036,2024-05-18,Bearing wear,Preventive,1.6,38712.0
+598,EQ017,2024-05-18,Operator error,Corrective,8.4,33858.0
+599,EQ009,2024-05-18,Overheating,Preventive,2.4,7029.0
+600,EQ003,2024-05-19,Lubrication failure,Corrective,4.3,26033.0
+601,EQ005,2024-05-19,Bearing wear,Preventive,8.7,12426.0
+602,EQ012,2024-05-19,Misalignment,Corrective,1.4,39646.0
+603,EQ005,2024-05-19,Bearing wear,Preventive,0.6,18390.0
+604,EQ008,2024-05-20,Overheating,Corrective,5.2,53012.0
+605,EQ021,2024-05-20,Bearing wear,Corrective,14.4,51939.0
+606,EQ030,2024-05-20,Bearing wear,Predictive,2.9,6546.0
+607,EQ007,2024-05-20,Overheating,Corrective,3.4,68260.0
+608,EQ011,2024-05-21,Sensor fault,Corrective,0.5,55654.0
+609,EQ027,2024-05-22,Bearing wear,Corrective,1.5,30605.0
+610,EQ017,2024-05-22,Electrical fault,Corrective,23.9,43394.0
+611,EQ018,2024-05-22,Overheating,Corrective,4.7,61978.0
+612,EQ034,2024-05-22,Electrical fault,Corrective,3.8,89901.0
+613,EQ023,2024-05-22,Lubrication failure,Preventive,2.4,7524.0
+614,EQ005,2024-05-22,Bearing wear,Preventive,0.8,9352.0
+615,EQ004,2024-05-22,Seal leakage,Corrective,3.6,36990.0
+616,EQ001,2024-05-22,Overheating,Corrective,2.4,20029.0
+617,EQ014,2024-05-23,Bearing wear,Preventive,5.5,20124.0
+618,EQ027,2024-05-23,Bearing wear,Preventive,3.0,5474.0
+619,EQ010,2024-05-24,Lubrication failure,Corrective,11.3,54738.0
+620,EQ007,2024-05-25,Lubrication failure,Corrective,5.3,31673.0
+621,EQ027,2024-05-25,Bearing wear,Corrective,1.3,146955.0
+622,EQ006,2024-05-25,Electrical fault,Corrective,4.8,19346.0
+623,EQ007,2024-05-26,Overheating,Preventive,0.8,14563.0
+624,EQ017,2024-05-26,Overheating,Predictive,0.9,10968.0
+625,EQ003,2024-05-26,Overheating,Corrective,7.2,87503.0
+626,EQ009,2024-05-26,Bearing wear,Corrective,4.9,44708.0
+627,EQ001,2024-05-26,Bearing wear,Preventive,0.9,18346.0
+628,EQ007,2024-05-26,Overheating,Corrective,7.5,49781.0
+629,EQ017,2024-05-27,Electrical fault,Corrective,7.3,53127.0
+630,EQ009,2024-05-27,Bearing wear,Corrective,13.8,41018.0
+631,EQ030,2024-05-27,Overheating,Corrective,22.3,47783.0
+632,EQ009,2024-05-27,Overheating,Preventive,0.5,9753.0
+633,EQ030,2024-05-27,Overheating,Corrective,7.0,71934.0
+634,EQ002,2024-05-28,Bearing wear,Preventive,1.1,26400.0
+635,EQ020,2024-05-28,Lubrication failure,Preventive,1.1,25947.0
+636,EQ010,2024-05-28,Seal leakage,Corrective,4.3,68030.0
+637,EQ023,2024-05-28,Seal leakage,Corrective,3.7,37748.0
+638,EQ018,2024-05-28,Operator error,Corrective,6.7,59167.0
+639,EQ001,2024-05-29,Overheating,Corrective,6.0,67797.0
+640,EQ023,2024-05-29,Misalignment,Preventive,1.5,5479.0
+641,EQ032,2024-05-30,Lubrication failure,Corrective,9.3,156362.0
+642,EQ034,2024-05-30,Seal leakage,Corrective,3.6,31461.0
+643,EQ030,2024-05-30,Seal leakage,Corrective,5.8,67720.0
+644,EQ025,2024-05-30,Electrical fault,Corrective,6.4,77493.0
+645,EQ005,2024-05-31,Bearing wear,Corrective,19.3,65856.0
+646,EQ018,2024-05-31,Seal leakage,Corrective,20.8,68384.0
+647,EQ028,2024-05-31,Overheating,Preventive,1.7,19062.0
+648,EQ036,2024-05-31,Operator error,Corrective,6.1,15816.0
+649,EQ018,2024-06-01,Electrical fault,Predictive,1.9,8648.0
+650,EQ018,2024-06-01,Bearing wear,Corrective,9.0,51637.0
+651,EQ030,2024-06-02,Bearing wear,Corrective,3.1,52623.0
+652,EQ034,2024-06-02,Electrical fault,Corrective,3.6,70056.0
+653,EQ033,2024-06-02,Overheating,Preventive,1.7,20098.0
+654,EQ032,2024-06-02,Bearing wear,Corrective,11.1,104915.0
+655,EQ019,2024-06-02,Bearing wear,Corrective,7.9,63028.0
+656,EQ001,2024-06-02,Overheating,Corrective,0.7,116086.0
+657,EQ005,2024-06-03,Bearing wear,Preventive,5.4,33547.0
+658,EQ009,2024-06-03,Bearing wear,Corrective,0.9,50265.0
+659,EQ022,2024-06-03,Bearing wear,Preventive,4.5,20742.0
+660,EQ009,2024-06-03,Overheating,Corrective,6.4,42684.0
+661,EQ005,2024-06-03,Bearing wear,Corrective,5.3,63129.0
+662,EQ023,2024-06-03,Seal leakage,Corrective,16.2,13636.0
+663,EQ015,2024-06-03,Misalignment,Predictive,0.5,16813.0
+664,EQ007,2024-06-04,Overheating,Corrective,19.5,33316.0
+665,EQ036,2024-06-04,Sensor fault,Preventive,1.9,19788.0
+666,EQ010,2024-06-05,Electrical fault,Corrective,10.4,94493.0
+667,EQ028,2024-06-06,Overheating,Corrective,11.3,38116.0
+668,EQ036,2024-06-06,Overheating,Corrective,19.9,81451.0
+669,EQ007,2024-06-06,Bearing wear,Corrective,2.0,48970.0
+670,EQ030,2024-06-07,Overheating,Corrective,10.0,96279.0
+671,EQ017,2024-06-07,Seal leakage,Corrective,8.0,26304.0
+672,EQ021,2024-06-08,Bearing wear,Preventive,0.3,23266.0
+673,EQ028,2024-06-08,Overheating,Preventive,1.7,14926.0
+674,EQ034,2024-06-08,Overheating,Corrective,6.7,26011.0
+675,EQ026,2024-06-08,Lubrication failure,Corrective,3.0,60711.0
+676,EQ026,2024-06-08,Electrical fault,Preventive,4.0,13994.0
+677,EQ009,2024-06-09,Overheating,Corrective,11.3,22729.0
+678,EQ029,2024-06-09,Overheating,Predictive,3.9,11192.0
+679,EQ007,2024-06-09,Overheating,Predictive,1.1,25858.0
+680,EQ036,2024-06-09,Electrical fault,Corrective,8.1,70890.0
+681,EQ023,2024-06-09,Misalignment,Preventive,2.8,23991.0
+682,EQ027,2024-06-09,Overheating,Corrective,2.8,31264.0
+683,EQ029,2024-06-10,Sensor fault,Corrective,5.3,98812.0
+684,EQ033,2024-06-10,Overheating,Preventive,4.6,11636.0
+685,EQ006,2024-06-10,Overheating,Corrective,5.3,34732.0
+686,EQ013,2024-06-10,Lubrication failure,Preventive,3.9,16714.0
+687,EQ028,2024-06-10,Seal leakage,Corrective,7.0,69167.0
+688,EQ020,2024-06-11,Bearing wear,Preventive,5.2,28656.0
+689,EQ005,2024-06-11,Bearing wear,Preventive,2.1,14026.0
+690,EQ005,2024-06-11,Bearing wear,Preventive,2.0,22306.0
+691,EQ030,2024-06-11,Overheating,Corrective,4.7,38406.0
+692,EQ023,2024-06-12,Lubrication failure,Predictive,3.9,4226.0
+693,EQ005,2024-06-13,Bearing wear,Corrective,4.1,46227.0
+694,EQ011,2024-06-13,Misalignment,Preventive,3.1,9859.0
+695,EQ016,2024-06-13,Bearing wear,Preventive,5.5,11141.0
+696,EQ019,2024-06-13,Bearing wear,Corrective,3.3,87951.0
+697,EQ005,2024-06-14,Bearing wear,Preventive,5.1,21274.0
+698,EQ007,2024-06-14,Overheating,Corrective,19.5,150454.0
+699,EQ033,2024-06-14,Lubrication failure,Preventive,1.7,28717.0
+700,EQ004,2024-06-14,Overheating,Corrective,14.7,22003.0
+701,EQ007,2024-06-15,Electrical fault,Corrective,10.6,78957.0
+702,EQ027,2024-06-15,Lubrication failure,Preventive,5.3,7035.0
+703,EQ023,2024-06-15,Misalignment,Corrective,4.9,12140.0
+704,EQ005,2024-06-16,Bearing wear,Corrective,8.6,42268.0
+705,EQ031,2024-06-16,Bearing wear,Corrective,5.5,64409.0
+706,EQ028,2024-06-16,Bearing wear,Corrective,2.9,18624.0
+707,EQ009,2024-06-17,Overheating,Corrective,8.0,17585.0
+708,EQ035,2024-06-17,Misalignment,Corrective,3.5,47654.0
+709,EQ026,2024-06-17,Lubrication failure,Corrective,3.2,70846.0
+710,EQ021,2024-06-17,Bearing wear,Corrective,1.8,35414.0
+711,EQ034,2024-06-17,Lubrication failure,Corrective,11.4,15176.0
+712,EQ007,2024-06-17,Sensor fault,Corrective,3.6,83966.0
+713,EQ021,2024-06-18,Electrical fault,Corrective,3.2,38497.0
+714,EQ020,2024-06-18,Electrical fault,Corrective,8.6,48906.0
+715,EQ010,2024-06-18,Lubrication failure,Corrective,5.1,79865.0
+716,EQ033,2024-06-19,Overheating,Corrective,8.0,86592.0
+717,EQ017,2024-06-19,Electrical fault,Corrective,3.4,84391.0
+718,EQ021,2024-06-19,Bearing wear,Preventive,3.8,3438.0
+719,EQ031,2024-06-19,Overheating,Corrective,4.3,77032.0
+720,EQ009,2024-06-20,Operator error,Corrective,15.5,54019.0
+721,EQ001,2024-06-20,Overheating,Corrective,12.5,67184.0
+722,EQ032,2024-06-20,Lubrication failure,Corrective,3.6,163137.0
+723,EQ022,2024-06-20,Bearing wear,Corrective,2.4,75747.0
+724,EQ015,2024-06-20,Bearing wear,Corrective,3.2,60851.0
+725,EQ010,2024-06-20,Lubrication failure,Corrective,8.2,74846.0
+726,EQ013,2024-06-21,Bearing wear,Preventive,2.7,5872.0
+727,EQ023,2024-06-21,Lubrication failure,Preventive,3.8,21782.0
+728,EQ016,2024-06-21,Bearing wear,Corrective,3.0,10854.0
+729,EQ022,2024-06-21,Bearing wear,Corrective,9.0,51746.0
+730,EQ018,2024-06-21,Lubrication failure,Corrective,3.1,113141.0
+731,EQ005,2024-06-21,Overheating,Corrective,5.4,22527.0
+732,EQ002,2024-06-21,Misalignment,Preventive,0.1,15339.0
+733,EQ036,2024-06-22,Overheating,Corrective,6.7,48079.0
+734,EQ004,2024-06-22,Overheating,Corrective,17.0,61628.0
+735,EQ015,2024-06-22,Electrical fault,Corrective,4.7,109135.0
+736,EQ009,2024-06-22,Lubrication failure,Corrective,13.9,31479.0
+737,EQ007,2024-06-22,Overheating,Corrective,4.6,29367.0
+738,EQ004,2024-06-22,Overheating,Predictive,1.8,21708.0
+739,EQ030,2024-06-23,Overheating,Corrective,6.9,35235.0
+740,EQ027,2024-06-23,Misalignment,Corrective,3.5,109969.0
+741,EQ034,2024-06-23,Overheating,Corrective,3.5,30281.0
+742,EQ032,2024-06-23,Overheating,Corrective,8.3,35810.0
+743,EQ005,2024-06-24,Overheating,Predictive,1.8,6013.0
+744,EQ030,2024-06-24,Bearing wear,Corrective,4.6,17914.0
+745,EQ033,2024-06-24,Bearing wear,Predictive,1.7,17318.0
+746,EQ018,2024-06-24,Bearing wear,Corrective,0.8,29429.0
+747,EQ005,2024-06-24,Sensor fault,Predictive,2.8,15189.0
+748,EQ018,2024-06-25,Overheating,Corrective,5.2,35174.0
+749,EQ027,2024-06-25,Sensor fault,Corrective,11.1,39003.0
+750,EQ031,2024-06-25,Misalignment,Preventive,1.7,12635.0
+751,EQ036,2024-06-25,Misalignment,Corrective,0.6,125354.0
+752,EQ032,2024-06-25,Overheating,Corrective,2.8,21482.0
+753,EQ029,2024-06-26,Overheating,Corrective,3.0,8021.0
+754,EQ030,2024-06-26,Sensor fault,Corrective,3.2,120488.0
+755,EQ001,2024-06-26,Bearing wear,Corrective,7.9,33957.0
+756,EQ001,2024-06-27,Bearing wear,Corrective,9.7,77793.0
+757,EQ006,2024-06-27,Overheating,Corrective,19.0,27900.0
+758,EQ027,2024-06-27,Seal leakage,Predictive,1.2,13466.0
+759,EQ029,2024-06-27,Overheating,Corrective,2.7,42027.0
+760,EQ007,2024-06-27,Bearing wear,Corrective,15.5,54243.0
+761,EQ002,2024-06-28,Bearing wear,Predictive,2.4,35266.0
+762,EQ023,2024-06-28,Misalignment,Corrective,16.6,22592.0
+763,EQ005,2024-06-28,Bearing wear,Corrective,7.5,56463.0
+764,EQ036,2024-06-29,Overheating,Corrective,13.2,102057.0
+765,EQ031,2024-06-29,Overheating,Preventive,1.9,5854.0
+766,EQ005,2024-06-29,Bearing wear,Corrective,2.3,38350.0
+767,EQ021,2024-06-29,Bearing wear,Corrective,6.1,68182.0
+768,EQ006,2024-06-29,Overheating,Corrective,6.5,22010.0
+769,EQ011,2024-06-30,Seal leakage,Preventive,3.6,16881.0
+770,EQ018,2024-06-30,Lubrication failure,Corrective,14.1,72170.0
+771,EQ027,2024-06-30,Misalignment,Corrective,1.6,10108.0
+772,EQ005,2024-06-30,Overheating,Corrective,6.0,100253.0
+773,EQ005,2024-06-30,Bearing wear,Preventive,1.8,19319.0
+774,EQ017,2024-07-01,Bearing wear,Corrective,5.5,41596.0
+775,EQ009,2024-07-01,Misalignment,Corrective,15.2,21372.0
+776,EQ018,2024-07-01,Lubrication failure,Predictive,1.6,19521.0
+777,EQ020,2024-07-01,Electrical fault,Corrective,7.0,70625.0
+778,EQ025,2024-07-01,Bearing wear,Corrective,10.9,63487.0
+779,EQ001,2024-07-01,Electrical fault,Preventive,14.7,36592.0
+780,EQ005,2024-07-02,Bearing wear,Corrective,3.6,71907.0
+781,EQ020,2024-07-02,Seal leakage,Corrective,27.4,39517.0
+782,EQ015,2024-07-03,Electrical fault,Preventive,1.3,8527.0
+783,EQ005,2024-07-03,Bearing wear,Corrective,9.9,84708.0
+784,EQ020,2024-07-03,Overheating,Corrective,1.0,43987.0
+785,EQ005,2024-07-04,Bearing wear,Corrective,4.4,44628.0
+786,EQ015,2024-07-04,Lubrication failure,Corrective,10.4,27973.0
+787,EQ009,2024-07-04,Electrical fault,Predictive,2.8,17176.0
+788,EQ001,2024-07-04,Lubrication failure,Predictive,0.3,18946.0
+789,EQ007,2024-07-04,Bearing wear,Corrective,8.3,38349.0
+790,EQ004,2024-07-05,Electrical fault,Corrective,4.8,80456.0
+791,EQ009,2024-07-05,Lubrication failure,Corrective,3.6,56137.0
+792,EQ005,2024-07-05,Bearing wear,Corrective,4.6,46518.0
+793,EQ005,2024-07-05,Bearing wear,Corrective,20.3,16050.0
+794,EQ033,2024-07-05,Overheating,Corrective,3.5,99997.0
+795,EQ005,2024-07-05,Overheating,Corrective,6.1,56827.0
+796,EQ031,2024-07-05,Sensor fault,Corrective,27.8,74129.0
+797,EQ021,2024-07-06,Electrical fault,Predictive,1.5,15191.0
+798,EQ032,2024-07-06,Lubrication failure,Corrective,6.9,9434.0
+799,EQ005,2024-07-06,Overheating,Corrective,4.1,24302.0
+800,EQ002,2024-07-06,Lubrication failure,Corrective,6.0,95126.0
+801,EQ013,2024-07-06,Electrical fault,Corrective,0.2,128827.0
+802,EQ030,2024-07-06,Lubrication failure,Corrective,9.5,56758.0
+803,EQ005,2024-07-07,Bearing wear,Predictive,1.6,2720.0
+804,EQ014,2024-07-07,Seal leakage,Corrective,7.2,58329.0
+805,EQ027,2024-07-07,Misalignment,Predictive,0.5,10737.0
+806,EQ032,2024-07-08,Overheating,Preventive,3.8,15513.0
+807,EQ021,2024-07-08,Lubrication failure,Corrective,6.4,105258.0
+808,EQ009,2024-07-09,Sensor fault,Corrective,8.7,19242.0
+809,EQ011,2024-07-10,Overheating,Corrective,1.2,48766.0
+810,EQ022,2024-07-10,Lubrication failure,Predictive,4.5,18048.0
+811,EQ018,2024-07-10,Bearing wear,Corrective,1.2,99580.0
+812,EQ014,2024-07-11,Lubrication failure,Corrective,8.1,49568.0
+813,EQ020,2024-07-11,Misalignment,Corrective,3.4,27818.0
+814,EQ006,2024-07-11,Bearing wear,Corrective,6.9,35720.0
+815,EQ018,2024-07-11,Operator error,Corrective,4.7,47585.0
+816,EQ023,2024-07-11,Misalignment,Corrective,6.0,27953.0
+817,EQ021,2024-07-11,Bearing wear,Corrective,1.6,52788.0
+818,EQ028,2024-07-11,Lubrication failure,Preventive,0.6,13486.0
+819,EQ005,2024-07-12,Bearing wear,Preventive,0.7,20313.0
+820,EQ005,2024-07-12,Bearing wear,Corrective,2.0,58888.0
+821,EQ005,2024-07-12,Bearing wear,Corrective,9.7,76319.0
+822,EQ005,2024-07-13,Bearing wear,Predictive,1.9,19010.0
+823,EQ017,2024-07-14,Bearing wear,Predictive,2.8,12490.0
+824,EQ022,2024-07-14,Sensor fault,Preventive,3.6,25220.0
+825,EQ016,2024-07-14,Electrical fault,Preventive,3.7,10935.0
+826,EQ005,2024-07-15,Bearing wear,Corrective,7.2,51709.0
+827,EQ011,2024-07-16,Bearing wear,Corrective,5.9,46457.0
+828,EQ011,2024-07-16,Bearing wear,Preventive,1.4,8381.0
+829,EQ025,2024-07-16,Misalignment,Predictive,1.2,13046.0
+830,EQ005,2024-07-16,Bearing wear,Predictive,5.4,2630.0
+831,EQ002,2024-07-17,Electrical fault,Corrective,9.5,19492.0
+832,EQ032,2024-07-17,Electrical fault,Preventive,4.3,9800.0
+833,EQ033,2024-07-17,Lubrication failure,Corrective,9.2,73788.0
+834,EQ023,2024-07-17,Seal leakage,Corrective,20.3,11041.0
+835,EQ009,2024-07-18,Bearing wear,Corrective,9.5,24308.0
+836,EQ010,2024-07-18,Lubrication failure,Corrective,9.9,43958.0
+837,EQ021,2024-07-18,Overheating,Preventive,0.4,16539.0
+838,EQ010,2024-07-18,Bearing wear,Corrective,19.1,68699.0
+839,EQ033,2024-07-18,Bearing wear,Preventive,2.0,12954.0
+840,EQ005,2024-07-18,Bearing wear,Preventive,1.7,19328.0
+841,EQ021,2024-07-18,Bearing wear,Corrective,2.2,36201.0
+842,EQ017,2024-07-18,Overheating,Preventive,3.4,19109.0
+843,EQ032,2024-07-19,Seal leakage,Corrective,5.2,43382.0
+844,EQ034,2024-07-19,Bearing wear,Corrective,13.5,57337.0
+845,EQ005,2024-07-19,Bearing wear,Predictive,6.2,10718.0
+846,EQ034,2024-07-19,Misalignment,Preventive,1.4,17892.0
+847,EQ023,2024-07-19,Bearing wear,Preventive,0.2,31037.0
+848,EQ029,2024-07-19,Bearing wear,Corrective,5.3,10242.0
+849,EQ011,2024-07-19,Bearing wear,Corrective,6.0,47525.0
+850,EQ002,2024-07-19,Misalignment,Corrective,16.6,32344.0
+851,EQ023,2024-07-20,Electrical fault,Corrective,1.9,50429.0
+852,EQ034,2024-07-20,Operator error,Preventive,3.0,18202.0
+853,EQ004,2024-07-20,Seal leakage,Predictive,2.0,9772.0
+854,EQ015,2024-07-21,Overheating,Preventive,0.4,21504.0
+855,EQ008,2024-07-21,Bearing wear,Corrective,6.3,54181.0
+856,EQ005,2024-07-21,Electrical fault,Predictive,0.6,27073.0
+857,EQ033,2024-07-21,Misalignment,Predictive,1.7,9024.0
+858,EQ024,2024-07-22,Misalignment,Preventive,0.6,27728.0
+859,EQ021,2024-07-22,Bearing wear,Corrective,12.1,42990.0
+860,EQ010,2024-07-22,Bearing wear,Preventive,1.6,13126.0
+861,EQ022,2024-07-22,Seal leakage,Corrective,10.9,124370.0
+862,EQ005,2024-07-22,Bearing wear,Preventive,0.2,26631.0
+863,EQ006,2024-07-23,Lubrication failure,Corrective,6.7,15978.0
+864,EQ030,2024-07-23,Lubrication failure,Preventive,3.2,45762.0
+865,EQ033,2024-07-23,Overheating,Corrective,9.8,30655.0
+866,EQ006,2024-07-23,Lubrication failure,Corrective,3.8,13977.0
+867,EQ020,2024-07-23,Bearing wear,Corrective,9.6,51227.0
+868,EQ033,2024-07-23,Lubrication failure,Corrective,8.2,74448.0
+869,EQ009,2024-07-23,Seal leakage,Preventive,2.5,12812.0
+870,EQ009,2024-07-23,Overheating,Preventive,1.4,21515.0
+871,EQ033,2024-07-24,Operator error,Corrective,11.5,64852.0
+872,EQ034,2024-07-24,Bearing wear,Corrective,4.9,39849.0
+873,EQ017,2024-07-24,Lubrication failure,Corrective,15.9,52599.0
+874,EQ013,2024-07-24,Lubrication failure,Preventive,1.9,17936.0
+875,EQ028,2024-07-24,Overheating,Corrective,4.0,15054.0
+876,EQ036,2024-07-24,Lubrication failure,Corrective,1.4,26650.0
+877,EQ011,2024-07-25,Lubrication failure,Corrective,4.3,14353.0
+878,EQ031,2024-07-25,Overheating,Corrective,5.9,113332.0
+879,EQ032,2024-07-25,Overheating,Preventive,2.3,26403.0
+880,EQ008,2024-07-25,Misalignment,Corrective,12.8,39588.0
+881,EQ022,2024-07-25,Overheating,Preventive,5.1,8390.0
+882,EQ036,2024-07-25,Bearing wear,Corrective,2.3,38171.0
+883,EQ034,2024-07-25,Bearing wear,Predictive,1.0,6978.0
+884,EQ011,2024-07-26,Bearing wear,Preventive,3.1,16351.0
+885,EQ015,2024-07-26,Bearing wear,Corrective,11.4,58295.0
+886,EQ001,2024-07-26,Seal leakage,Preventive,6.7,13701.0
+887,EQ018,2024-07-26,Lubrication failure,Corrective,4.0,72120.0
+888,EQ022,2024-07-26,Seal leakage,Corrective,10.0,68759.0
+889,EQ005,2024-07-26,Bearing wear,Corrective,8.3,90902.0
+890,EQ007,2024-07-27,Seal leakage,Corrective,3.4,23464.0
+891,EQ036,2024-07-27,Lubrication failure,Corrective,22.6,57501.0
+892,EQ035,2024-07-27,Overheating,Preventive,3.9,3738.0
+893,EQ001,2024-07-28,Bearing wear,Corrective,3.9,60687.0
+894,EQ002,2024-07-28,Lubrication failure,Corrective,0.5,116503.0
+895,EQ029,2024-07-28,Overheating,Preventive,1.4,33189.0
+896,EQ005,2024-07-28,Bearing wear,Preventive,1.1,10225.0
+897,EQ033,2024-07-29,Electrical fault,Preventive,2.9,17088.0
+898,EQ005,2024-07-29,Bearing wear,Corrective,19.2,33167.0
+899,EQ008,2024-07-29,Seal leakage,Preventive,1.5,25998.0
+900,EQ003,2024-07-29,Electrical fault,Corrective,9.9,64883.0
+901,EQ013,2024-07-30,Lubrication failure,Predictive,2.0,7364.0
+902,EQ005,2024-07-30,Lubrication failure,Predictive,9.3,7208.0
+903,EQ017,2024-07-30,Misalignment,Corrective,4.8,49467.0
+904,EQ007,2024-07-30,Electrical fault,Corrective,8.6,181720.0
+905,EQ005,2024-07-31,Bearing wear,Corrective,8.7,85432.0
+906,EQ034,2024-07-31,Lubrication failure,Corrective,11.7,17392.0
+907,EQ023,2024-08-01,Seal leakage,Corrective,9.5,38751.0
+908,EQ007,2024-08-01,Sensor fault,Corrective,15.0,96581.0
+909,EQ009,2024-08-01,Lubrication failure,Corrective,13.2,37380.0
+910,EQ023,2024-08-01,Overheating,Corrective,14.2,44231.0
+911,EQ023,2024-08-01,Bearing wear,Corrective,13.4,20606.0
+912,EQ011,2024-08-01,Lubrication failure,Corrective,3.3,32342.0
+913,EQ004,2024-08-02,Bearing wear,Corrective,8.7,22412.0
+914,EQ005,2024-08-02,Bearing wear,Corrective,7.7,56595.0
+915,EQ005,2024-08-02,Bearing wear,Preventive,4.0,26442.0
+916,EQ007,2024-08-02,Bearing wear,Preventive,10.5,17079.0
+917,EQ017,2024-08-03,Electrical fault,Corrective,5.7,10097.0
+918,EQ027,2024-08-03,Lubrication failure,Corrective,2.9,60237.0
+919,EQ027,2024-08-03,Electrical fault,Corrective,9.1,56600.0
+920,EQ005,2024-08-03,Seal leakage,Corrective,5.7,26630.0
+921,EQ022,2024-08-03,Misalignment,Corrective,18.4,54266.0
+922,EQ007,2024-08-04,Overheating,Preventive,1.5,26406.0
+923,EQ002,2024-08-04,Lubrication failure,Preventive,3.3,17224.0
+924,EQ001,2024-08-04,Bearing wear,Corrective,16.4,12672.0
+925,EQ015,2024-08-04,Electrical fault,Preventive,1.6,15017.0
+926,EQ020,2024-08-04,Bearing wear,Predictive,1.2,20939.0
+927,EQ007,2024-08-05,Lubrication failure,Preventive,4.3,13213.0
+928,EQ022,2024-08-05,Misalignment,Corrective,8.0,56237.0
+929,EQ032,2024-08-05,Lubrication failure,Corrective,4.3,85084.0
+930,EQ009,2024-08-05,Seal leakage,Corrective,7.7,46363.0
+931,EQ004,2024-08-05,Electrical fault,Preventive,0.9,12097.0
+932,EQ021,2024-08-05,Overheating,Preventive,1.6,27264.0
+933,EQ009,2024-08-05,Electrical fault,Corrective,6.1,49278.0
+934,EQ005,2024-08-06,Bearing wear,Corrective,3.4,60356.0
+935,EQ001,2024-08-06,Bearing wear,Corrective,8.4,37167.0
+936,EQ017,2024-08-06,Overheating,Corrective,4.2,73820.0
+937,EQ001,2024-08-06,Seal leakage,Corrective,13.8,36202.0
+938,EQ004,2024-08-06,Lubrication failure,Corrective,19.5,52850.0
+939,EQ005,2024-08-06,Bearing wear,Corrective,7.3,78143.0
+940,EQ005,2024-08-07,Operator error,Preventive,0.6,26510.0
+941,EQ002,2024-08-07,Lubrication failure,Preventive,2.7,10004.0
+942,EQ005,2024-08-07,Bearing wear,Predictive,2.9,14115.0
+943,EQ004,2024-08-07,Bearing wear,Corrective,11.0,63404.0
+944,EQ025,2024-08-07,Electrical fault,Corrective,1.6,32194.0
+945,EQ005,2024-08-08,Bearing wear,Preventive,1.5,26541.0
+946,EQ018,2024-08-08,Seal leakage,Corrective,4.6,59906.0
+947,EQ011,2024-08-08,Misalignment,Corrective,2.3,35205.0
+948,EQ014,2024-08-08,Lubrication failure,Corrective,7.1,28598.0
+949,EQ005,2024-08-08,Bearing wear,Preventive,0.5,22819.0
+950,EQ005,2024-08-09,Bearing wear,Corrective,7.0,25403.0
+951,EQ021,2024-08-09,Lubrication failure,Corrective,22.2,32407.0
+952,EQ030,2024-08-09,Bearing wear,Corrective,6.2,81897.0
+953,EQ035,2024-08-10,Operator error,Corrective,6.1,117185.0
+954,EQ005,2024-08-10,Seal leakage,Preventive,1.0,16271.0
+955,EQ005,2024-08-10,Bearing wear,Corrective,11.5,88018.0
+956,EQ005,2024-08-11,Bearing wear,Preventive,1.0,11057.0
+957,EQ034,2024-08-11,Lubrication failure,Corrective,5.0,41964.0
+958,EQ029,2024-08-11,Bearing wear,Predictive,1.7,13371.0
+959,EQ006,2024-08-12,Bearing wear,Predictive,3.7,14890.0
+960,EQ024,2024-08-12,Seal leakage,Predictive,2.9,4349.0
+961,EQ033,2024-08-12,Lubrication failure,Corrective,4.9,82844.0
+962,EQ022,2024-08-13,Sensor fault,Predictive,1.8,15813.0
+963,EQ022,2024-08-13,Lubrication failure,Corrective,14.3,25094.0
+964,EQ016,2024-08-13,Electrical fault,Preventive,0.8,8740.0
+965,EQ027,2024-08-13,Bearing wear,Preventive,2.4,3907.0
+966,EQ009,2024-08-13,Seal leakage,Preventive,2.3,15165.0
+967,EQ001,2024-08-14,Bearing wear,Corrective,8.6,37400.0
+968,EQ010,2024-08-14,Misalignment,Corrective,18.5,52385.0
+969,EQ004,2024-08-14,Lubrication failure,Corrective,3.3,62736.0
+970,EQ029,2024-08-14,Bearing wear,Corrective,6.6,62096.0
+971,EQ019,2024-08-14,Lubrication failure,Corrective,13.5,38445.0
+972,EQ005,2024-08-15,Bearing wear,Preventive,6.0,20797.0
+973,EQ017,2024-08-15,Lubrication failure,Corrective,11.6,39067.0
+974,EQ005,2024-08-15,Bearing wear,Preventive,6.0,21469.0
+975,EQ005,2024-08-15,Bearing wear,Preventive,7.9,21055.0
+976,EQ018,2024-08-15,Electrical fault,Corrective,1.4,34706.0
+977,EQ005,2024-08-16,Lubrication failure,Corrective,9.9,47594.0
+978,EQ005,2024-08-16,Bearing wear,Preventive,1.5,7969.0
+979,EQ005,2024-08-16,Bearing wear,Corrective,25.0,39088.0
+980,EQ016,2024-08-16,Lubrication failure,Corrective,8.9,41639.0
+981,EQ019,2024-08-16,Bearing wear,Preventive,4.0,11947.0
+982,EQ001,2024-08-17,Misalignment,Preventive,4.5,15309.0
+983,EQ014,2024-08-17,Overheating,Corrective,6.3,48679.0
+984,EQ033,2024-08-17,Sensor fault,Predictive,1.2,10288.0
+985,EQ008,2024-08-17,Seal leakage,Predictive,0.9,15688.0
+986,EQ005,2024-08-17,Bearing wear,Corrective,4.8,44449.0
+987,EQ023,2024-08-17,Bearing wear,Predictive,0.2,14020.0
+988,EQ036,2024-08-17,Lubrication failure,Corrective,4.3,91961.0
+989,EQ010,2024-08-17,Bearing wear,Corrective,8.3,28444.0
+990,EQ005,2024-08-18,Bearing wear,Corrective,3.5,49318.0
+991,EQ019,2024-08-18,Bearing wear,Corrective,9.1,60835.0
+992,EQ029,2024-08-18,Bearing wear,Corrective,7.8,15686.0
+993,EQ023,2024-08-19,Electrical fault,Preventive,5.4,25806.0
+994,EQ021,2024-08-19,Lubrication failure,Corrective,9.3,35625.0
+995,EQ020,2024-08-19,Lubrication failure,Predictive,1.9,12009.0
+996,EQ004,2024-08-19,Electrical fault,Corrective,5.5,78258.0
+997,EQ032,2024-08-20,Lubrication failure,Preventive,3.7,13720.0
+998,EQ032,2024-08-20,Lubrication failure,Corrective,3.9,96272.0
+999,EQ022,2024-08-20,Lubrication failure,Preventive,1.0,37794.0
+1000,EQ014,2024-08-20,Bearing wear,Corrective,9.9,36588.0
+1001,EQ009,2024-08-20,Lubrication failure,Corrective,12.5,48099.0
+1002,EQ015,2024-08-21,Misalignment,Preventive,1.4,31051.0
+1003,EQ005,2024-08-21,Bearing wear,Predictive,2.8,8063.0
+1004,EQ029,2024-08-21,Sensor fault,Preventive,0.9,19093.0
+1005,EQ021,2024-08-22,Electrical fault,Corrective,2.1,63213.0
+1006,EQ003,2024-08-22,Bearing wear,Corrective,0.9,56499.0
+1007,EQ016,2024-08-22,Overheating,Corrective,17.0,47104.0
+1008,EQ022,2024-08-22,Lubrication failure,Preventive,1.2,20882.0
+1009,EQ005,2024-08-22,Bearing wear,Corrective,4.0,31847.0
+1010,EQ013,2024-08-22,Bearing wear,Corrective,16.0,67425.0
+1011,EQ005,2024-08-23,Bearing wear,Corrective,9.5,70221.0
+1012,EQ027,2024-08-23,Lubrication failure,Corrective,4.9,51045.0
+1013,EQ018,2024-08-23,Bearing wear,Corrective,2.4,6739.0
+1014,EQ018,2024-08-23,Lubrication failure,Corrective,14.3,62764.0
+1015,EQ033,2024-08-23,Lubrication failure,Corrective,4.8,39401.0
+1016,EQ032,2024-08-23,Lubrication failure,Corrective,2.1,109459.0
+1017,EQ005,2024-08-23,Bearing wear,Corrective,4.7,47246.0
+1018,EQ032,2024-08-23,Bearing wear,Corrective,13.6,137923.0
+1019,EQ023,2024-08-24,Operator error,Predictive,0.6,1582.0
+1020,EQ032,2024-08-24,Overheating,Corrective,16.4,27661.0
+1021,EQ017,2024-08-24,Misalignment,Corrective,4.1,50450.0
+1022,EQ031,2024-08-24,Seal leakage,Preventive,6.0,37031.0
+1023,EQ018,2024-08-24,Overheating,Preventive,2.5,11515.0
+1024,EQ015,2024-08-25,Misalignment,Preventive,2.0,21120.0
+1025,EQ032,2024-08-25,Misalignment,Corrective,4.5,38935.0
+1026,EQ018,2024-08-26,Operator error,Corrective,7.4,106900.0
+1027,EQ022,2024-08-26,Bearing wear,Corrective,4.6,29338.0
+1028,EQ017,2024-08-26,Overheating,Preventive,2.6,8672.0
+1029,EQ036,2024-08-26,Lubrication failure,Preventive,3.9,10956.0
+1030,EQ003,2024-08-26,Overheating,Preventive,0.3,21674.0
+1031,EQ033,2024-08-27,Bearing wear,Preventive,4.3,3540.0
+1032,EQ032,2024-08-27,Electrical fault,Preventive,1.1,27933.0
+1033,EQ020,2024-08-27,Seal leakage,Corrective,14.1,92101.0
+1034,EQ002,2024-08-27,Lubrication failure,Corrective,23.2,67618.0
+1035,EQ020,2024-08-28,Lubrication failure,Preventive,1.3,27553.0
+1036,EQ015,2024-08-28,Misalignment,Preventive,0.7,5085.0
+1037,EQ033,2024-08-28,Lubrication failure,Corrective,8.1,34295.0
+1038,EQ018,2024-08-28,Overheating,Preventive,2.2,23878.0
+1039,EQ021,2024-08-28,Bearing wear,Predictive,3.2,16417.0
+1040,EQ005,2024-08-28,Bearing wear,Preventive,0.4,18008.0
+1041,EQ003,2024-08-28,Electrical fault,Corrective,17.9,22445.0
+1042,EQ001,2024-08-29,Bearing wear,Corrective,10.7,38746.0
+1043,EQ033,2024-08-29,Misalignment,Preventive,0.5,11169.0
+1044,EQ005,2024-08-29,Bearing wear,Corrective,6.9,44384.0
+1045,EQ005,2024-08-29,Bearing wear,Corrective,2.8,102650.0
+1046,EQ019,2024-08-29,Bearing wear,Corrective,8.9,20591.0
+1047,EQ033,2024-08-30,Lubrication failure,Corrective,0.8,53099.0
+1048,EQ004,2024-08-30,Operator error,Corrective,3.7,54748.0
+1049,EQ032,2024-08-31,Bearing wear,Preventive,1.7,5732.0
+1050,EQ007,2024-08-31,Bearing wear,Corrective,10.4,60398.0
+1051,EQ020,2024-08-31,Lubrication failure,Preventive,3.3,15335.0
+1052,EQ007,2024-08-31,Overheating,Corrective,6.3,46599.0
+1053,EQ021,2024-09-01,Electrical fault,Corrective,7.5,46022.0
+1054,EQ008,2024-09-01,Overheating,Preventive,2.8,16670.0
+1055,EQ008,2024-09-01,Operator error,Corrective,6.1,24711.0
+1056,EQ009,2024-09-01,Bearing wear,Corrective,3.5,39099.0
+1057,EQ025,2024-09-01,Misalignment,Corrective,4.2,46948.0
+1058,EQ008,2024-09-01,Lubrication failure,Corrective,7.1,34131.0
+1059,EQ010,2024-09-02,Overheating,Corrective,2.2,5434.0
+1060,EQ005,2024-09-02,Bearing wear,Corrective,6.0,38520.0
+1061,EQ033,2024-09-02,Lubrication failure,Corrective,10.3,24724.0
+1062,EQ005,2024-09-03,Lubrication failure,Corrective,2.5,51923.0
+1063,EQ035,2024-09-03,Seal leakage,Corrective,7.4,19614.0
+1064,EQ001,2024-09-03,Bearing wear,Corrective,9.0,76341.0
+1065,EQ032,2024-09-04,Bearing wear,Corrective,9.8,28274.0
+1066,EQ005,2024-09-04,Bearing wear,Preventive,4.2,7256.0
+1067,EQ001,2024-09-04,Overheating,Predictive,2.5,8722.0
+1068,EQ036,2024-09-04,Bearing wear,Preventive,3.2,6233.0
+1069,EQ031,2024-09-04,Overheating,Preventive,0.8,21987.0
+1070,EQ004,2024-09-05,Lubrication failure,Corrective,10.3,123253.0
+1071,EQ014,2024-09-05,Operator error,Preventive,0.2,11104.0
+1072,EQ009,2024-09-05,Seal leakage,Corrective,9.9,59728.0
+1073,EQ018,2024-09-05,Overheating,Corrective,5.5,15423.0
+1074,EQ025,2024-09-06,Electrical fault,Corrective,7.0,15398.0
+1075,EQ001,2024-09-06,Bearing wear,Corrective,6.1,20423.0
+1076,EQ007,2024-09-06,Bearing wear,Preventive,1.0,42843.0
+1077,EQ005,2024-09-06,Bearing wear,Corrective,1.0,19816.0
+1078,EQ036,2024-09-06,Lubrication failure,Corrective,5.1,45744.0
+1079,EQ007,2024-09-07,Seal leakage,Preventive,1.8,32787.0
+1080,EQ036,2024-09-07,Overheating,Corrective,5.0,26426.0
+1081,EQ029,2024-09-07,Misalignment,Corrective,16.8,52690.0
+1082,EQ011,2024-09-07,Electrical fault,Preventive,6.0,10652.0
+1083,EQ001,2024-09-08,Overheating,Corrective,1.1,45568.0
+1084,EQ011,2024-09-08,Lubrication failure,Predictive,0.2,3491.0
+1085,EQ010,2024-09-08,Seal leakage,Corrective,6.6,30210.0
+1086,EQ005,2024-09-08,Bearing wear,Corrective,5.6,36055.0
+1087,EQ028,2024-09-08,Lubrication failure,Corrective,12.1,18298.0
+1088,EQ021,2024-09-09,Seal leakage,Corrective,12.6,163424.0
+1089,EQ005,2024-09-09,Seal leakage,Predictive,1.5,30364.0
+1090,EQ020,2024-09-09,Bearing wear,Corrective,11.5,83043.0
+1091,EQ008,2024-09-09,Lubrication failure,Preventive,1.6,38703.0
+1092,EQ016,2024-09-09,Overheating,Corrective,16.1,55006.0
+1093,EQ013,2024-09-09,Lubrication failure,Preventive,1.6,12117.0
+1094,EQ032,2024-09-09,Misalignment,Corrective,7.2,129637.0
+1095,EQ004,2024-09-10,Bearing wear,Corrective,3.6,8456.0
+1096,EQ011,2024-09-10,Lubrication failure,Preventive,0.7,13486.0
+1097,EQ001,2024-09-11,Seal leakage,Corrective,6.8,59094.0
+1098,EQ017,2024-09-11,Lubrication failure,Corrective,16.0,49683.0
+1099,EQ032,2024-09-11,Misalignment,Preventive,0.8,7367.0
+1100,EQ029,2024-09-12,Electrical fault,Corrective,12.6,71749.0
+1101,EQ011,2024-09-12,Lubrication failure,Corrective,9.8,80735.0
+1102,EQ023,2024-09-12,Overheating,Corrective,6.9,21648.0
+1103,EQ009,2024-09-12,Bearing wear,Corrective,5.1,104054.0
+1104,EQ005,2024-09-13,Bearing wear,Preventive,1.1,13284.0
+1105,EQ005,2024-09-13,Bearing wear,Preventive,0.9,11637.0
+1106,EQ009,2024-09-14,Seal leakage,Corrective,8.4,41368.0
+1107,EQ011,2024-09-14,Bearing wear,Corrective,6.3,76646.0
+1108,EQ022,2024-09-14,Bearing wear,Preventive,3.0,4391.0
+1109,EQ005,2024-09-15,Bearing wear,Corrective,4.2,56306.0
+1110,EQ010,2024-09-15,Electrical fault,Preventive,1.8,25223.0
+1111,EQ005,2024-09-15,Electrical fault,Corrective,7.4,23624.0
+1112,EQ019,2024-09-16,Bearing wear,Corrective,7.0,40477.0
+1113,EQ006,2024-09-16,Seal leakage,Predictive,2.0,20437.0
+1114,EQ002,2024-09-16,Seal leakage,Corrective,2.8,41574.0
+1115,EQ022,2024-09-16,Electrical fault,Predictive,1.2,9426.0
+1116,EQ010,2024-09-16,Operator error,Corrective,4.6,33780.0
+1117,EQ006,2024-09-17,Seal leakage,Preventive,2.9,22461.0
+1118,EQ031,2024-09-17,Bearing wear,Corrective,3.5,8870.0
+1119,EQ005,2024-09-17,Bearing wear,Corrective,12.2,15171.0
+1120,EQ009,2024-09-17,Electrical fault,Predictive,0.7,18060.0
+1121,EQ034,2024-09-17,Misalignment,Corrective,5.0,118096.0
+1122,EQ001,2024-09-17,Bearing wear,Corrective,6.8,117961.0
+1123,EQ029,2024-09-17,Lubrication failure,Preventive,1.0,8669.0
+1124,EQ036,2024-09-18,Operator error,Preventive,3.1,12263.0
+1125,EQ034,2024-09-18,Lubrication failure,Preventive,0.8,27720.0
+1126,EQ036,2024-09-19,Overheating,Preventive,2.6,18492.0
+1127,EQ030,2024-09-19,Misalignment,Preventive,0.1,26925.0
+1128,EQ029,2024-09-19,Bearing wear,Preventive,0.7,18945.0
+1129,EQ006,2024-09-20,Bearing wear,Corrective,28.5,49412.0
+1130,EQ009,2024-09-22,Seal leakage,Corrective,24.1,50665.0
+1131,EQ005,2024-09-22,Bearing wear,Corrective,7.7,33573.0
+1132,EQ027,2024-09-23,Bearing wear,Preventive,0.7,21742.0
+1133,EQ018,2024-09-23,Bearing wear,Corrective,0.3,48309.0
+1134,EQ017,2024-09-24,Bearing wear,Preventive,0.4,7630.0
+1135,EQ001,2024-09-24,Operator error,Corrective,1.7,78081.0
+1136,EQ002,2024-09-24,Electrical fault,Corrective,12.6,47303.0
+1137,EQ033,2024-09-24,Bearing wear,Corrective,4.4,26712.0
+1138,EQ022,2024-09-25,Electrical fault,Corrective,8.1,51053.0
+1139,EQ001,2024-09-26,Sensor fault,Preventive,0.5,17953.0
+1140,EQ007,2024-09-26,Electrical fault,Corrective,8.7,27825.0
+1141,EQ023,2024-09-26,Bearing wear,Corrective,1.4,43469.0
+1142,EQ030,2024-09-26,Lubrication failure,Corrective,9.3,82166.0
+1143,EQ020,2024-09-27,Bearing wear,Preventive,4.1,6802.0
+1144,EQ026,2024-09-27,Seal leakage,Preventive,3.0,12516.0
+1145,EQ018,2024-09-27,Overheating,Preventive,1.7,9408.0
+1146,EQ032,2024-09-27,Sensor fault,Predictive,3.2,8090.0
+1147,EQ001,2024-09-28,Lubrication failure,Corrective,7.7,38306.0
+1148,EQ021,2024-09-28,Lubrication failure,Corrective,15.3,85215.0
+1149,EQ023,2024-09-28,Misalignment,Corrective,6.6,22337.0
+1150,EQ011,2024-09-28,Seal leakage,Preventive,1.5,32652.0
+1151,EQ018,2024-09-28,Bearing wear,Corrective,10.0,42136.0
+1152,EQ010,2024-09-28,Sensor fault,Corrective,20.2,98708.0
+1153,EQ010,2024-09-28,Bearing wear,Preventive,2.2,12686.0
+1154,EQ005,2024-09-29,Bearing wear,Preventive,1.9,9034.0
+1155,EQ023,2024-09-29,Operator error,Corrective,23.6,103474.0
+1156,EQ036,2024-09-29,Overheating,Corrective,12.2,66927.0
+1157,EQ030,2024-09-30,Lubrication failure,Preventive,6.4,22478.0
+1158,EQ008,2024-09-30,Misalignment,Preventive,3.2,5061.0
+1159,EQ029,2024-09-30,Lubrication failure,Predictive,4.3,7169.0
+1160,EQ008,2024-09-30,Lubrication failure,Corrective,8.0,100522.0
+1161,EQ031,2024-10-01,Overheating,Predictive,3.4,14579.0
+1162,EQ010,2024-10-01,Bearing wear,Corrective,19.1,45054.0
+1163,EQ005,2024-10-01,Bearing wear,Corrective,2.7,79921.0
+1164,EQ031,2024-10-02,Bearing wear,Corrective,11.6,4478.0
+1165,EQ031,2024-10-02,Lubrication failure,Corrective,14.4,40024.0
+1166,EQ031,2024-10-02,Electrical fault,Corrective,22.0,85153.0
+1167,EQ023,2024-10-03,Bearing wear,Corrective,16.1,59399.0
+1168,EQ002,2024-10-03,Bearing wear,Preventive,1.0,8543.0
+1169,EQ014,2024-10-03,Lubrication failure,Corrective,9.7,47684.0
+1170,EQ031,2024-10-03,Electrical fault,Corrective,8.5,28147.0
+1171,EQ032,2024-10-04,Lubrication failure,Preventive,1.7,9998.0
+1172,EQ028,2024-10-04,Seal leakage,Corrective,1.3,43952.0
+1173,EQ011,2024-10-05,Seal leakage,Corrective,16.1,34622.0
+1174,EQ010,2024-10-05,Bearing wear,Corrective,4.1,65445.0
+1175,EQ005,2024-10-05,Bearing wear,Corrective,13.4,37480.0
+1176,EQ005,2024-10-05,Bearing wear,Preventive,2.3,11227.0
+1177,EQ024,2024-10-06,Electrical fault,Corrective,3.7,33936.0
+1178,EQ032,2024-10-06,Lubrication failure,Corrective,12.2,63119.0
+1179,EQ023,2024-10-07,Electrical fault,Corrective,1.7,44162.0
+1180,EQ036,2024-10-07,Electrical fault,Preventive,2.0,19929.0
+1181,EQ018,2024-10-07,Lubrication failure,Corrective,0.7,33315.0
+1182,EQ032,2024-10-08,Seal leakage,Preventive,1.3,13393.0
+1183,EQ009,2024-10-08,Misalignment,Predictive,3.8,11867.0
+1184,EQ023,2024-10-08,Overheating,Predictive,2.9,14336.0
+1185,EQ027,2024-10-09,Bearing wear,Preventive,3.6,41547.0
+1186,EQ017,2024-10-09,Overheating,Preventive,5.5,26478.0
+1187,EQ004,2024-10-09,Electrical fault,Preventive,0.2,10854.0
+1188,EQ007,2024-10-09,Bearing wear,Preventive,0.7,35817.0
+1189,EQ009,2024-10-10,Overheating,Corrective,9.3,75983.0
+1190,EQ001,2024-10-10,Lubrication failure,Corrective,8.6,64952.0
+1191,EQ015,2024-10-11,Overheating,Corrective,8.7,27119.0
+1192,EQ005,2024-10-11,Bearing wear,Preventive,2.7,11993.0
+1193,EQ010,2024-10-11,Operator error,Corrective,2.7,57219.0
+1194,EQ009,2024-10-11,Misalignment,Preventive,4.3,4493.0
+1195,EQ022,2024-10-11,Misalignment,Corrective,10.3,53852.0
+1196,EQ005,2024-10-11,Bearing wear,Preventive,2.7,13606.0
+1197,EQ003,2024-10-11,Bearing wear,Predictive,0.3,14746.0
+1198,EQ036,2024-10-11,Bearing wear,Predictive,2.2,16539.0
+1199,EQ005,2024-10-12,Bearing wear,Preventive,0.7,21468.0
+1200,EQ004,2024-10-12,Electrical fault,Corrective,4.6,92160.0
+1201,EQ011,2024-10-12,Overheating,Preventive,3.3,41757.0
+1202,EQ008,2024-10-12,Electrical fault,Preventive,2.0,3213.0
+1203,EQ003,2024-10-12,Bearing wear,Corrective,6.0,38442.0
+1204,EQ031,2024-10-13,Bearing wear,Corrective,11.9,52038.0
+1205,EQ005,2024-10-13,Lubrication failure,Preventive,1.6,16830.0
+1206,EQ005,2024-10-13,Bearing wear,Preventive,4.3,8756.0
+1207,EQ011,2024-10-13,Overheating,Preventive,1.6,28615.0
+1208,EQ005,2024-10-13,Bearing wear,Preventive,6.9,12258.0
+1209,EQ033,2024-10-14,Misalignment,Corrective,21.0,34721.0
+1210,EQ005,2024-10-15,Bearing wear,Corrective,7.1,6865.0
+1211,EQ014,2024-10-16,Seal leakage,Corrective,6.4,95502.0
+1212,EQ033,2024-10-16,Seal leakage,Preventive,1.9,30749.0
+1213,EQ031,2024-10-16,Overheating,Preventive,3.5,46148.0
+1214,EQ001,2024-10-16,Bearing wear,Preventive,3.8,9279.0
+1215,EQ033,2024-10-16,Lubrication failure,Preventive,4.6,12961.0
+1216,EQ036,2024-10-16,Bearing wear,Corrective,1.9,157253.0
+1217,EQ036,2024-10-17,Seal leakage,Corrective,25.9,44806.0
+1218,EQ020,2024-10-17,Electrical fault,Preventive,1.1,25362.0
+1219,EQ023,2024-10-17,Lubrication failure,Corrective,3.3,18713.0
+1220,EQ018,2024-10-17,Bearing wear,Corrective,4.7,36656.0
+1221,EQ001,2024-10-18,Overheating,Corrective,9.1,32580.0
+1222,EQ017,2024-10-18,Bearing wear,Corrective,2.3,32995.0
+1223,EQ005,2024-10-18,Bearing wear,Corrective,8.9,62750.0
+1224,EQ005,2024-10-18,Bearing wear,Corrective,8.0,90279.0
+1225,EQ014,2024-10-19,Electrical fault,Corrective,17.9,42795.0
+1226,EQ010,2024-10-19,Bearing wear,Preventive,2.8,19839.0
+1227,EQ007,2024-10-20,Lubrication failure,Corrective,10.1,11482.0
+1228,EQ030,2024-10-20,Bearing wear,Corrective,2.7,29744.0
+1229,EQ031,2024-10-21,Overheating,Preventive,4.8,20236.0
+1230,EQ010,2024-10-21,Bearing wear,Preventive,3.0,10433.0
+1231,EQ031,2024-10-21,Electrical fault,Corrective,6.6,16779.0
+1232,EQ005,2024-10-21,Bearing wear,Corrective,5.4,41885.0
+1233,EQ027,2024-10-21,Electrical fault,Corrective,15.9,24093.0
+1234,EQ001,2024-10-22,Seal leakage,Preventive,3.7,18740.0
+1235,EQ006,2024-10-22,Overheating,Preventive,3.0,53132.0
+1236,EQ020,2024-10-22,Overheating,Predictive,2.8,23690.0
+1237,EQ028,2024-10-22,Bearing wear,Corrective,8.4,45564.0
+1238,EQ002,2024-10-23,Bearing wear,Corrective,1.8,41509.0
+1239,EQ034,2024-10-23,Overheating,Corrective,1.7,64964.0
+1240,EQ029,2024-10-23,Bearing wear,Preventive,2.7,16694.0
+1241,EQ005,2024-10-23,Bearing wear,Corrective,6.5,17341.0
+1242,EQ027,2024-10-25,Overheating,Corrective,9.2,64250.0
+1243,EQ031,2024-10-25,Lubrication failure,Predictive,1.4,5524.0
+1244,EQ036,2024-10-26,Electrical fault,Predictive,3.7,22201.0
+1245,EQ032,2024-10-26,Lubrication failure,Preventive,2.4,5962.0
+1246,EQ008,2024-10-26,Electrical fault,Corrective,5.9,68034.0
+1247,EQ027,2024-10-26,Lubrication failure,Corrective,12.3,22790.0
+1248,EQ018,2024-10-26,Seal leakage,Corrective,5.7,43171.0
+1249,EQ023,2024-10-27,Overheating,Corrective,7.6,53791.0
+1250,EQ016,2024-10-27,Electrical fault,Preventive,0.6,8045.0
+1251,EQ007,2024-10-27,Bearing wear,Predictive,2.7,17027.0
+1252,EQ001,2024-10-27,Seal leakage,Preventive,1.6,24351.0
+1253,EQ036,2024-10-28,Bearing wear,Predictive,6.3,14015.0
+1254,EQ016,2024-10-28,Electrical fault,Predictive,2.1,32524.0
+1255,EQ015,2024-10-29,Lubrication failure,Corrective,7.6,51333.0
+1256,EQ023,2024-10-29,Bearing wear,Corrective,0.5,49030.0
+1257,EQ009,2024-10-29,Electrical fault,Corrective,5.7,36192.0
+1258,EQ030,2024-10-29,Lubrication failure,Corrective,3.2,49108.0
+1259,EQ036,2024-10-30,Bearing wear,Corrective,11.9,46269.0
+1260,EQ018,2024-10-30,Misalignment,Corrective,5.9,74589.0
+1261,EQ034,2024-10-30,Operator error,Corrective,5.7,49182.0
+1262,EQ030,2024-10-30,Lubrication failure,Corrective,7.9,62923.0
+1263,EQ005,2024-10-30,Bearing wear,Corrective,1.1,14293.0
+1264,EQ032,2024-10-30,Misalignment,Corrective,3.8,12855.0
+1265,EQ005,2024-10-31,Bearing wear,Preventive,1.2,18540.0
+1266,EQ011,2024-10-31,Bearing wear,Preventive,5.2,19236.0
+1267,EQ024,2024-10-31,Bearing wear,Corrective,11.8,65263.0
+1268,EQ005,2024-11-01,Bearing wear,Corrective,14.9,43397.0
+1269,EQ009,2024-11-01,Bearing wear,Predictive,1.0,12745.0
+1270,EQ009,2024-11-02,Overheating,Corrective,3.1,38432.0
+1271,EQ001,2024-11-02,Electrical fault,Predictive,1.4,13426.0
+1272,EQ026,2024-11-03,Bearing wear,Corrective,9.2,82277.0
+1273,EQ026,2024-11-03,Bearing wear,Predictive,1.3,13206.0
+1274,EQ032,2024-11-03,Lubrication failure,Predictive,1.0,12379.0
+1275,EQ036,2024-11-03,Overheating,Corrective,8.2,37050.0
+1276,EQ009,2024-11-03,Misalignment,Predictive,0.7,25425.0
+1277,EQ017,2024-11-03,Overheating,Corrective,9.9,32101.0
+1278,EQ031,2024-11-04,Operator error,Corrective,6.2,50602.0
+1279,EQ015,2024-11-04,Bearing wear,Corrective,4.0,29316.0
+1280,EQ009,2024-11-04,Seal leakage,Corrective,6.4,55076.0
+1281,EQ004,2024-11-04,Misalignment,Corrective,4.8,60644.0
+1282,EQ005,2024-11-04,Overheating,Corrective,7.3,72737.0
+1283,EQ005,2024-11-05,Bearing wear,Preventive,4.4,24742.0
+1284,EQ036,2024-11-05,Misalignment,Corrective,1.4,23688.0
+1285,EQ007,2024-11-05,Electrical fault,Predictive,3.6,26339.0
+1286,EQ030,2024-11-05,Bearing wear,Preventive,4.3,7612.0
+1287,EQ027,2024-11-05,Bearing wear,Corrective,7.4,84575.0
+1288,EQ018,2024-11-05,Overheating,Preventive,2.9,26126.0
+1289,EQ010,2024-11-05,Lubrication failure,Preventive,2.0,13847.0
+1290,EQ010,2024-11-06,Bearing wear,Corrective,0.7,73237.0
+1291,EQ002,2024-11-06,Seal leakage,Corrective,5.2,86377.0
+1292,EQ022,2024-11-06,Bearing wear,Preventive,4.1,5785.0
+1293,EQ007,2024-11-06,Overheating,Preventive,0.9,10213.0
+1294,EQ027,2024-11-06,Seal leakage,Predictive,0.8,15221.0
+1295,EQ018,2024-11-07,Lubrication failure,Predictive,2.1,17538.0
+1296,EQ027,2024-11-07,Lubrication failure,Preventive,1.8,21216.0
+1297,EQ022,2024-11-08,Overheating,Preventive,1.6,14870.0
+1298,EQ001,2024-11-08,Overheating,Corrective,8.0,53475.0
+1299,EQ001,2024-11-08,Lubrication failure,Corrective,16.6,7667.0
+1300,EQ005,2024-11-08,Bearing wear,Preventive,4.8,11012.0
+1301,EQ034,2024-11-09,Seal leakage,Corrective,10.8,48116.0
+1302,EQ001,2024-11-09,Bearing wear,Predictive,2.9,23553.0
+1303,EQ022,2024-11-09,Operator error,Corrective,1.6,78951.0
+1304,EQ007,2024-11-09,Lubrication failure,Corrective,15.6,38094.0
+1305,EQ014,2024-11-10,Bearing wear,Corrective,7.3,24592.0
+1306,EQ029,2024-11-10,Lubrication failure,Corrective,3.7,49780.0
+1307,EQ010,2024-11-10,Sensor fault,Corrective,17.3,87212.0
+1308,EQ017,2024-11-10,Lubrication failure,Corrective,13.3,26716.0
+1309,EQ026,2024-11-10,Overheating,Corrective,5.6,26187.0
+1310,EQ028,2024-11-11,Lubrication failure,Preventive,2.2,29840.0
+1311,EQ035,2024-11-11,Electrical fault,Predictive,0.8,10132.0
+1312,EQ030,2024-11-11,Bearing wear,Preventive,3.7,1396.0
+1313,EQ033,2024-11-11,Lubrication failure,Predictive,0.9,17262.0
+1314,EQ006,2024-11-12,Bearing wear,Corrective,11.4,45114.0
+1315,EQ011,2024-11-12,Bearing wear,Corrective,7.8,142274.0
+1316,EQ005,2024-11-13,Bearing wear,Corrective,6.0,46821.0
+1317,EQ033,2024-11-13,Overheating,Corrective,4.7,29421.0
+1318,EQ004,2024-11-13,Lubrication failure,Predictive,0.6,27158.0
+1319,EQ034,2024-11-13,Seal leakage,Corrective,2.9,48027.0
+1320,EQ033,2024-11-13,Electrical fault,Corrective,0.6,45229.0
+1321,EQ009,2024-11-13,Bearing wear,Corrective,12.3,158549.0
+1322,EQ023,2024-11-13,Electrical fault,Preventive,2.2,24694.0
+1323,EQ009,2024-11-14,Bearing wear,Predictive,4.8,23302.0
+1324,EQ028,2024-11-14,Bearing wear,Corrective,3.4,28801.0
+1325,EQ005,2024-11-14,Bearing wear,Corrective,3.7,79033.0
+1326,EQ019,2024-11-14,Bearing wear,Corrective,7.9,90540.0
+1327,EQ017,2024-11-15,Seal leakage,Preventive,0.5,15713.0
+1328,EQ005,2024-11-15,Bearing wear,Preventive,1.6,51717.0
+1329,EQ028,2024-11-15,Electrical fault,Corrective,14.6,35361.0
+1330,EQ030,2024-11-15,Bearing wear,Corrective,3.6,13388.0
+1331,EQ018,2024-11-16,Bearing wear,Predictive,1.6,2092.0
+1332,EQ001,2024-11-16,Bearing wear,Corrective,2.9,55393.0
+1333,EQ011,2024-11-16,Bearing wear,Corrective,7.4,31846.0
+1334,EQ030,2024-11-16,Operator error,Preventive,0.6,6181.0
+1335,EQ005,2024-11-16,Sensor fault,Corrective,8.9,33964.0
+1336,EQ002,2024-11-16,Bearing wear,Corrective,6.0,44370.0
+1337,EQ036,2024-11-16,Seal leakage,Corrective,0.7,33372.0
+1338,EQ015,2024-11-16,Bearing wear,Corrective,15.2,23240.0
+1339,EQ005,2024-11-16,Overheating,Corrective,3.4,134886.0
+1340,EQ023,2024-11-17,Electrical fault,Corrective,13.3,50075.0
+1341,EQ031,2024-11-17,Overheating,Predictive,3.5,8377.0
+1342,EQ013,2024-11-17,Overheating,Preventive,0.5,7206.0
+1343,EQ010,2024-11-17,Lubrication failure,Preventive,0.9,12259.0
+1344,EQ007,2024-11-17,Bearing wear,Corrective,5.8,19213.0
+1345,EQ005,2024-11-17,Bearing wear,Predictive,5.2,2954.0
+1346,EQ033,2024-11-17,Bearing wear,Corrective,8.3,8321.0
+1347,EQ030,2024-11-17,Seal leakage,Corrective,8.2,18350.0
+1348,EQ014,2024-11-17,Overheating,Corrective,1.2,39649.0
+1349,EQ023,2024-11-18,Lubrication failure,Preventive,0.7,10259.0
+1350,EQ004,2024-11-18,Operator error,Preventive,1.7,4372.0
+1351,EQ018,2024-11-18,Bearing wear,Corrective,8.7,47013.0
+1352,EQ011,2024-11-18,Electrical fault,Corrective,21.8,67983.0
+1353,EQ026,2024-11-18,Lubrication failure,Predictive,1.8,7042.0
+1354,EQ007,2024-11-19,Seal leakage,Corrective,10.4,33960.0
+1355,EQ027,2024-11-19,Overheating,Preventive,4.5,16560.0
+1356,EQ029,2024-11-19,Seal leakage,Corrective,4.4,69169.0
+1357,EQ030,2024-11-19,Bearing wear,Preventive,8.0,9975.0
+1358,EQ001,2024-11-20,Overheating,Predictive,3.8,15567.0
+1359,EQ022,2024-11-20,Lubrication failure,Preventive,2.4,7201.0
+1360,EQ017,2024-11-20,Electrical fault,Corrective,10.5,14900.0
+1361,EQ020,2024-11-21,Lubrication failure,Corrective,3.5,31072.0
+1362,EQ023,2024-11-21,Bearing wear,Corrective,10.2,37373.0
+1363,EQ031,2024-11-21,Overheating,Predictive,1.3,18594.0
+1364,EQ004,2024-11-21,Overheating,Preventive,4.3,5067.0
+1365,EQ036,2024-11-21,Lubrication failure,Preventive,0.4,3074.0
+1366,EQ005,2024-11-21,Bearing wear,Predictive,2.5,2332.0
+1367,EQ007,2024-11-22,Electrical fault,Corrective,11.7,84099.0
+1368,EQ013,2024-11-22,Overheating,Predictive,1.9,5241.0
+1369,EQ001,2024-11-22,Bearing wear,Preventive,0.9,11797.0
+1370,EQ004,2024-11-23,Bearing wear,Preventive,1.5,38699.0
+1371,EQ023,2024-11-23,Operator error,Preventive,2.3,7212.0
+1372,EQ033,2024-11-23,Bearing wear,Corrective,11.9,43966.0
+1373,EQ015,2024-11-23,Overheating,Corrective,3.0,23691.0
+1374,EQ005,2024-11-23,Bearing wear,Corrective,6.2,101721.0
+1375,EQ030,2024-11-23,Electrical fault,Predictive,1.6,11918.0
+1376,EQ032,2024-11-23,Bearing wear,Preventive,3.5,16659.0
+1377,EQ019,2024-11-23,Operator error,Predictive,4.2,20441.0
+1378,EQ009,2024-11-23,Bearing wear,Predictive,0.2,9106.0
+1379,EQ011,2024-11-24,Electrical fault,Corrective,2.6,13854.0
+1380,EQ008,2024-11-24,Seal leakage,Preventive,2.6,29713.0
+1381,EQ016,2024-11-25,Lubrication failure,Corrective,3.6,19786.0
+1382,EQ016,2024-11-25,Bearing wear,Preventive,2.0,7323.0
+1383,EQ015,2024-11-25,Lubrication failure,Predictive,0.7,9635.0
+1384,EQ027,2024-11-25,Bearing wear,Corrective,13.8,70726.0
+1385,EQ036,2024-11-25,Seal leakage,Corrective,17.8,29118.0
+1386,EQ013,2024-11-25,Seal leakage,Corrective,12.5,63748.0
+1387,EQ020,2024-11-25,Bearing wear,Preventive,5.6,15874.0
+1388,EQ031,2024-11-26,Sensor fault,Corrective,17.9,130691.0
+1389,EQ001,2024-11-26,Electrical fault,Corrective,2.9,81396.0
+1390,EQ034,2024-11-26,Lubrication failure,Preventive,0.6,12994.0
+1391,EQ005,2024-11-27,Lubrication failure,Corrective,1.1,43349.0
+1392,EQ023,2024-11-27,Bearing wear,Preventive,1.0,30624.0
+1393,EQ016,2024-11-27,Bearing wear,Corrective,8.4,44494.0
+1394,EQ006,2024-11-28,Seal leakage,Preventive,1.3,10619.0
+1395,EQ012,2024-11-28,Overheating,Corrective,4.0,37268.0
+1396,EQ009,2024-11-29,Misalignment,Corrective,6.3,67343.0
+1397,EQ005,2024-11-30,Bearing wear,Corrective,11.4,107920.0
+1398,EQ008,2024-11-30,Seal leakage,Predictive,1.0,6301.0
+1399,EQ010,2024-11-30,Overheating,Preventive,2.8,13329.0
+1400,EQ006,2024-11-30,Seal leakage,Corrective,12.8,106957.0
+1401,EQ005,2024-12-01,Bearing wear,Preventive,2.5,1313.0
+1402,EQ033,2024-12-01,Lubrication failure,Corrective,5.5,69867.0
+1403,EQ020,2024-12-01,Seal leakage,Corrective,6.2,41107.0
+1404,EQ003,2024-12-01,Operator error,Predictive,1.4,31154.0
+1405,EQ007,2024-12-02,Lubrication failure,Corrective,19.0,87194.0
+1406,EQ021,2024-12-02,Bearing wear,Preventive,3.0,23409.0
+1407,EQ008,2024-12-02,Bearing wear,Preventive,1.7,15245.0
+1408,EQ007,2024-12-02,Bearing wear,Predictive,1.0,22026.0
+1409,EQ021,2024-12-02,Overheating,Corrective,4.1,17470.0
+1410,EQ023,2024-12-04,Electrical fault,Corrective,6.4,27723.0
+1411,EQ031,2024-12-04,Lubrication failure,Corrective,1.7,10378.0
+1412,EQ014,2024-12-04,Lubrication failure,Preventive,0.7,9917.0
+1413,EQ003,2024-12-04,Bearing wear,Corrective,1.0,83542.0
+1414,EQ007,2024-12-05,Misalignment,Preventive,2.8,29145.0
+1415,EQ018,2024-12-05,Lubrication failure,Corrective,1.9,46047.0
+1416,EQ031,2024-12-05,Electrical fault,Corrective,6.3,32810.0
+1417,EQ005,2024-12-05,Bearing wear,Corrective,5.5,95430.0
+1418,EQ029,2024-12-06,Lubrication failure,Corrective,5.5,67793.0
+1419,EQ005,2024-12-06,Bearing wear,Corrective,6.6,47550.0
+1420,EQ007,2024-12-06,Electrical fault,Preventive,2.9,21528.0
+1421,EQ005,2024-12-06,Bearing wear,Corrective,6.0,71897.0
+1422,EQ004,2024-12-06,Electrical fault,Corrective,3.0,84238.0
+1423,EQ004,2024-12-07,Bearing wear,Preventive,4.5,18638.0
+1424,EQ027,2024-12-07,Operator error,Corrective,8.7,68114.0
+1425,EQ020,2024-12-07,Misalignment,Predictive,0.6,27267.0
+1426,EQ023,2024-12-07,Electrical fault,Preventive,7.2,12714.0
+1427,EQ028,2024-12-07,Lubrication failure,Corrective,3.0,32147.0
+1428,EQ030,2024-12-08,Electrical fault,Corrective,2.6,55558.0
+1429,EQ008,2024-12-08,Lubrication failure,Corrective,13.6,61386.0
+1430,EQ025,2024-12-08,Sensor fault,Preventive,3.3,33337.0
+1431,EQ002,2024-12-08,Electrical fault,Preventive,3.5,14059.0
+1432,EQ022,2024-12-09,Bearing wear,Corrective,8.2,64323.0
+1433,EQ022,2024-12-09,Bearing wear,Preventive,1.2,16728.0
+1434,EQ030,2024-12-09,Electrical fault,Corrective,7.5,69685.0
+1435,EQ007,2024-12-09,Overheating,Corrective,12.3,42245.0
+1436,EQ034,2024-12-09,Misalignment,Corrective,4.1,90716.0
+1437,EQ033,2024-12-10,Bearing wear,Corrective,0.7,79061.0
+1438,EQ005,2024-12-10,Bearing wear,Predictive,2.9,7674.0
+1439,EQ005,2024-12-10,Bearing wear,Preventive,0.8,2582.0
+1440,EQ004,2024-12-10,Bearing wear,Preventive,1.8,9377.0
+1441,EQ005,2024-12-10,Seal leakage,Corrective,13.9,47461.0
+1442,EQ036,2024-12-10,Overheating,Predictive,1.6,44121.0
+1443,EQ001,2024-12-10,Overheating,Predictive,0.5,6535.0
+1444,EQ036,2024-12-10,Seal leakage,Corrective,1.7,56230.0
+1445,EQ029,2024-12-11,Overheating,Corrective,4.5,48595.0
+1446,EQ001,2024-12-11,Lubrication failure,Preventive,1.5,13934.0
+1447,EQ021,2024-12-12,Overheating,Preventive,0.8,14617.0
+1448,EQ024,2024-12-12,Bearing wear,Corrective,4.6,67435.0
+1449,EQ002,2024-12-12,Electrical fault,Preventive,0.5,14794.0
+1450,EQ016,2024-12-12,Bearing wear,Preventive,1.9,4529.0
+1451,EQ033,2024-12-12,Operator error,Corrective,12.0,109928.0
+1452,EQ022,2024-12-12,Electrical fault,Preventive,2.1,10131.0
+1453,EQ005,2024-12-12,Bearing wear,Preventive,1.0,25207.0
+1454,EQ007,2024-12-12,Seal leakage,Predictive,1.6,31259.0
+1455,EQ005,2024-12-12,Overheating,Corrective,7.5,122159.0
+1456,EQ031,2024-12-12,Overheating,Preventive,0.7,23635.0
+1457,EQ005,2024-12-12,Bearing wear,Predictive,2.2,20418.0
+1458,EQ005,2024-12-12,Bearing wear,Corrective,1.2,31932.0
+1459,EQ021,2024-12-13,Bearing wear,Preventive,1.4,4342.0
+1460,EQ007,2024-12-13,Lubrication failure,Predictive,7.9,4399.0
+1461,EQ005,2024-12-13,Electrical fault,Preventive,2.8,4570.0
+1462,EQ021,2024-12-14,Electrical fault,Corrective,4.4,54352.0
+1463,EQ005,2024-12-14,Bearing wear,Corrective,7.1,26926.0
+1464,EQ011,2024-12-14,Bearing wear,Corrective,17.4,91315.0
+1465,EQ027,2024-12-14,Overheating,Predictive,1.3,9979.0
+1466,EQ030,2024-12-14,Bearing wear,Corrective,2.9,63525.0
+1467,EQ009,2024-12-15,Electrical fault,Predictive,3.3,6298.0
+1468,EQ009,2024-12-15,Overheating,Corrective,5.7,103409.0
+1469,EQ030,2024-12-15,Overheating,Corrective,1.3,13126.0
+1470,EQ007,2024-12-15,Operator error,Corrective,11.1,27703.0
+1471,EQ005,2024-12-15,Overheating,Corrective,6.6,17528.0
+1472,EQ009,2024-12-16,Bearing wear,Corrective,11.4,35860.0
+1473,EQ028,2024-12-16,Electrical fault,Corrective,3.1,36038.0
+1474,EQ021,2024-12-16,Lubrication failure,Corrective,11.6,34286.0
+1475,EQ014,2024-12-16,Overheating,Preventive,2.8,17411.0
+1476,EQ013,2024-12-17,Overheating,Corrective,2.2,29953.0
+1477,EQ008,2024-12-18,Bearing wear,Corrective,2.5,57045.0
+1478,EQ014,2024-12-18,Lubrication failure,Predictive,1.9,6629.0
+1479,EQ036,2024-12-18,Bearing wear,Corrective,5.4,22256.0
+1480,EQ029,2024-12-18,Seal leakage,Preventive,1.5,48953.0
+1481,EQ005,2024-12-18,Bearing wear,Corrective,3.9,17992.0
+1482,EQ009,2024-12-18,Overheating,Corrective,3.8,28365.0
+1483,EQ022,2024-12-18,Lubrication failure,Preventive,2.7,21089.0
+1484,EQ005,2024-12-18,Bearing wear,Preventive,1.6,19697.0
+1485,EQ022,2024-12-18,Electrical fault,Corrective,11.4,36326.0
+1486,EQ033,2024-12-18,Bearing wear,Corrective,2.7,38814.0
+1487,EQ001,2024-12-19,Seal leakage,Corrective,7.2,60084.0
+1488,EQ001,2024-12-19,Operator error,Corrective,9.2,8084.0
+1489,EQ023,2024-12-19,Overheating,Corrective,4.7,130758.0
+1490,EQ023,2024-12-19,Overheating,Corrective,6.7,91928.0
+1491,EQ030,2024-12-20,Bearing wear,Preventive,0.8,17411.0
+1492,EQ036,2024-12-20,Seal leakage,Predictive,0.4,10150.0
+1493,EQ032,2024-12-20,Electrical fault,Preventive,3.7,18281.0
+1494,EQ005,2024-12-21,Seal leakage,Predictive,2.3,12880.0
+1495,EQ009,2024-12-21,Lubrication failure,Corrective,3.7,75198.0
+1496,EQ022,2024-12-21,Electrical fault,Preventive,1.0,22385.0
+1497,EQ031,2024-12-21,Lubrication failure,Corrective,14.8,74375.0
+1498,EQ020,2024-12-22,Bearing wear,Preventive,0.6,20702.0
+1499,EQ001,2024-12-22,Electrical fault,Corrective,21.0,97450.0
+1500,EQ011,2024-12-23,Operator error,Corrective,2.8,61672.0
+1501,EQ005,2024-12-23,Bearing wear,Corrective,5.3,95075.0
+1502,EQ003,2024-12-23,Sensor fault,Corrective,3.5,69882.0
+1503,EQ018,2024-12-23,Misalignment,Corrective,15.3,50678.0
+1504,EQ018,2024-12-24,Overheating,Predictive,0.8,18186.0
+1505,EQ026,2024-12-24,Bearing wear,Preventive,1.0,12186.0
+1506,EQ015,2024-12-24,Overheating,Corrective,9.4,70739.0
+1507,EQ007,2024-12-24,Electrical fault,Corrective,1.0,26383.0
+1508,EQ005,2024-12-24,Bearing wear,Corrective,8.4,32953.0
+1509,EQ030,2024-12-24,Overheating,Preventive,1.1,53029.0
+1510,EQ026,2024-12-24,Misalignment,Preventive,2.5,7810.0
+1511,EQ003,2024-12-25,Misalignment,Preventive,2.8,17806.0
+1512,EQ034,2024-12-25,Overheating,Predictive,3.2,21920.0
+1513,EQ002,2024-12-26,Overheating,Corrective,12.2,17980.0
+1514,EQ002,2024-12-26,Misalignment,Corrective,8.3,64452.0
+1515,EQ007,2024-12-26,Bearing wear,Corrective,9.5,55440.0
+1516,EQ026,2024-12-26,Bearing wear,Corrective,11.5,62079.0
+1517,EQ033,2024-12-27,Electrical fault,Preventive,4.4,23635.0
+1518,EQ027,2024-12-27,Bearing wear,Corrective,2.2,86865.0
+1519,EQ010,2024-12-27,Bearing wear,Preventive,3.1,5039.0
+1520,EQ005,2024-12-27,Bearing wear,Preventive,1.6,11290.0
+1521,EQ033,2024-12-28,Misalignment,Corrective,4.1,140491.0
+1522,EQ013,2024-12-28,Bearing wear,Corrective,9.0,87019.0
+1523,EQ020,2024-12-28,Bearing wear,Corrective,8.8,19724.0
+1524,EQ030,2024-12-29,Lubrication failure,Corrective,1.4,80855.0
+1525,EQ005,2024-12-29,Bearing wear,Corrective,13.7,115154.0
+1526,EQ013,2024-12-29,Bearing wear,Preventive,3.3,8288.0
+1527,EQ007,2024-12-29,Lubrication failure,Corrective,0.7,68820.0
+1528,EQ011,2024-12-29,Electrical fault,Preventive,2.0,27206.0
+1529,EQ005,2024-12-29,Bearing wear,Preventive,1.7,9321.0
+1530,EQ009,2024-12-30,Bearing wear,Corrective,1.5,34401.0
+1531,EQ031,2024-12-30,Bearing wear,Preventive,3.0,14639.0
+1532,EQ022,2024-12-30,Lubrication failure,Preventive,1.0,31402.0
+1533,EQ003,2024-12-30,Sensor fault,Corrective,17.1,42905.0
+1534,EQ032,2024-12-31,Electrical fault,Preventive,1.1,5660.0
+1535,EQ036,2024-12-31,Bearing wear,Corrective,8.6,49552.0
+1536,EQ005,2024-12-31,Bearing wear,Preventive,0.3,25611.0
+1537,EQ009,2025-01-01,Seal leakage,Corrective,1.8,81459.0
+1538,EQ030,2025-01-01,Misalignment,Corrective,14.4,36338.0
+1539,EQ032,2025-01-01,Overheating,Preventive,0.3,14854.0
+1540,EQ005,2025-01-02,Bearing wear,Corrective,0.9,19345.0
+1541,EQ018,2025-01-02,Bearing wear,Corrective,4.0,33923.0
+1542,EQ020,2025-01-02,Overheating,Preventive,2.5,6916.0
+1543,EQ029,2025-01-02,Overheating,Corrective,5.6,63601.0
+1544,EQ002,2025-01-03,Bearing wear,Corrective,3.2,27148.0
+1545,EQ033,2025-01-03,Overheating,Predictive,3.2,12239.0
+1546,EQ026,2025-01-04,Seal leakage,Corrective,5.5,42260.0
+1547,EQ005,2025-01-04,Bearing wear,Preventive,1.0,8391.0
+1548,EQ008,2025-01-04,Lubrication failure,Corrective,4.8,14308.0
+1549,EQ033,2025-01-04,Bearing wear,Preventive,2.0,19669.0
+1550,EQ032,2025-01-04,Seal leakage,Corrective,4.8,62472.0
+1551,EQ005,2025-01-04,Bearing wear,Preventive,0.5,9731.0
+1552,EQ026,2025-01-04,Bearing wear,Corrective,9.6,33320.0
+1553,EQ014,2025-01-04,Lubrication failure,Predictive,3.6,21468.0
+1554,EQ036,2025-01-05,Lubrication failure,Corrective,8.1,44662.0
+1555,EQ035,2025-01-05,Bearing wear,Predictive,0.9,37531.0
+1556,EQ002,2025-01-05,Misalignment,Corrective,16.5,47857.0
+1557,EQ010,2025-01-05,Lubrication failure,Corrective,10.5,47366.0
+1558,EQ009,2025-01-06,Overheating,Corrective,5.3,55777.0
+1559,EQ029,2025-01-06,Bearing wear,Preventive,3.8,7299.0
+1560,EQ024,2025-01-06,Seal leakage,Preventive,0.8,7612.0
+1561,EQ005,2025-01-06,Bearing wear,Corrective,1.0,40551.0
+1562,EQ005,2025-01-07,Bearing wear,Corrective,2.1,26655.0
+1563,EQ018,2025-01-07,Bearing wear,Corrective,6.0,43461.0
+1564,EQ023,2025-01-07,Bearing wear,Corrective,8.2,114364.0
+1565,EQ022,2025-01-07,Electrical fault,Preventive,0.5,17948.0
+1566,EQ034,2025-01-07,Overheating,Corrective,6.9,61823.0
+1567,EQ009,2025-01-07,Electrical fault,Corrective,3.8,36575.0
+1568,EQ001,2025-01-08,Lubrication failure,Preventive,3.8,17862.0
+1569,EQ005,2025-01-08,Bearing wear,Corrective,7.9,23414.0
+1570,EQ032,2025-01-08,Overheating,Corrective,18.5,158707.0
+1571,EQ005,2025-01-08,Bearing wear,Preventive,1.0,2561.0
+1572,EQ031,2025-01-08,Misalignment,Predictive,0.3,4187.0
+1573,EQ005,2025-01-08,Bearing wear,Preventive,0.5,24356.0
+1574,EQ025,2025-01-08,Bearing wear,Corrective,18.8,49476.0
+1575,EQ004,2025-01-08,Electrical fault,Corrective,26.8,105454.0
+1576,EQ005,2025-01-08,Bearing wear,Preventive,1.0,15865.0
+1577,EQ002,2025-01-08,Lubrication failure,Preventive,1.6,2715.0
+1578,EQ022,2025-01-08,Lubrication failure,Corrective,4.3,42172.0
+1579,EQ029,2025-01-09,Electrical fault,Corrective,10.8,20128.0
+1580,EQ007,2025-01-09,Bearing wear,Preventive,7.4,15503.0
+1581,EQ032,2025-01-10,Lubrication failure,Preventive,4.7,16998.0
+1582,EQ009,2025-01-10,Bearing wear,Corrective,6.4,118568.0
+1583,EQ032,2025-01-10,Overheating,Preventive,0.9,18433.0
+1584,EQ015,2025-01-10,Operator error,Corrective,8.9,45482.0
+1585,EQ011,2025-01-10,Bearing wear,Corrective,6.7,13792.0
+1586,EQ002,2025-01-10,Bearing wear,Preventive,0.2,8683.0
+1587,EQ029,2025-01-11,Electrical fault,Preventive,5.1,66594.0
+1588,EQ009,2025-01-11,Overheating,Corrective,12.5,9926.0
+1589,EQ030,2025-01-11,Bearing wear,Corrective,1.5,37168.0
+1590,EQ004,2025-01-11,Seal leakage,Preventive,0.3,42677.0
+1591,EQ008,2025-01-11,Overheating,Corrective,15.1,45107.0
+1592,EQ032,2025-01-11,Lubrication failure,Preventive,1.2,28662.0
+1593,EQ021,2025-01-12,Bearing wear,Preventive,6.9,9153.0
+1594,EQ021,2025-01-12,Misalignment,Corrective,7.1,60689.0
+1595,EQ013,2025-01-12,Lubrication failure,Preventive,2.6,11180.0
+1596,EQ007,2025-01-12,Lubrication failure,Corrective,14.4,32902.0
+1597,EQ034,2025-01-13,Overheating,Corrective,6.8,41056.0
+1598,EQ018,2025-01-13,Overheating,Predictive,5.4,5256.0
+1599,EQ006,2025-01-13,Lubrication failure,Corrective,2.3,21416.0
+1600,EQ001,2025-01-13,Electrical fault,Corrective,10.9,100001.0
+1601,EQ021,2025-01-13,Seal leakage,Corrective,5.1,65730.0
+1602,EQ023,2025-01-13,Overheating,Corrective,12.9,71937.0
+1603,EQ005,2025-01-13,Bearing wear,Corrective,2.5,26695.0
+1604,EQ032,2025-01-13,Sensor fault,Corrective,4.8,182583.0
+1605,EQ009,2025-01-14,Lubrication failure,Preventive,4.6,13268.0
+1606,EQ027,2025-01-14,Bearing wear,Preventive,1.8,31585.0
+1607,EQ015,2025-01-14,Overheating,Preventive,3.3,31010.0
+1608,EQ026,2025-01-15,Lubrication failure,Corrective,4.1,21842.0
+1609,EQ030,2025-01-15,Misalignment,Corrective,14.5,110027.0
+1610,EQ018,2025-01-15,Electrical fault,Corrective,7.4,61515.0
+1611,EQ010,2025-01-15,Lubrication failure,Preventive,7.6,16956.0
+1612,EQ033,2025-01-15,Operator error,Corrective,13.3,29297.0
+1613,EQ007,2025-01-16,Electrical fault,Corrective,4.2,89423.0
+1614,EQ031,2025-01-16,Bearing wear,Preventive,2.9,29366.0
+1615,EQ026,2025-01-16,Bearing wear,Corrective,6.2,76295.0
+1616,EQ002,2025-01-16,Lubrication failure,Preventive,2.0,45128.0
+1617,EQ028,2025-01-16,Seal leakage,Corrective,14.3,89198.0
+1618,EQ017,2025-01-17,Lubrication failure,Preventive,6.5,17015.0
+1619,EQ009,2025-01-17,Overheating,Predictive,0.2,13472.0
+1620,EQ009,2025-01-18,Bearing wear,Predictive,4.6,9035.0
+1621,EQ021,2025-01-18,Misalignment,Preventive,0.6,23313.0
+1622,EQ022,2025-01-18,Bearing wear,Corrective,4.4,58699.0
+1623,EQ022,2025-01-18,Bearing wear,Corrective,7.3,50202.0
+1624,EQ014,2025-01-18,Overheating,Corrective,5.8,71121.0
+1625,EQ018,2025-01-19,Overheating,Preventive,3.9,34245.0
+1626,EQ011,2025-01-19,Lubrication failure,Preventive,3.5,48388.0
+1627,EQ005,2025-01-20,Bearing wear,Corrective,12.2,31801.0
+1628,EQ036,2025-01-20,Bearing wear,Corrective,10.6,34857.0
+1629,EQ036,2025-01-20,Bearing wear,Predictive,1.4,6967.0
+1630,EQ014,2025-01-20,Seal leakage,Preventive,2.6,9397.0
+1631,EQ019,2025-01-20,Bearing wear,Preventive,2.2,22125.0
+1632,EQ036,2025-01-20,Lubrication failure,Predictive,4.3,6731.0
+1633,EQ023,2025-01-20,Bearing wear,Corrective,25.8,61840.0
+1634,EQ021,2025-01-20,Bearing wear,Preventive,1.1,12982.0
+1635,EQ034,2025-01-20,Bearing wear,Preventive,6.6,33323.0
+1636,EQ005,2025-01-21,Bearing wear,Corrective,1.2,15444.0
+1637,EQ027,2025-01-21,Seal leakage,Corrective,7.9,53961.0
+1638,EQ019,2025-01-21,Overheating,Corrective,5.4,43967.0
+1639,EQ034,2025-01-22,Lubrication failure,Corrective,1.5,8595.0
+1640,EQ032,2025-01-22,Bearing wear,Corrective,0.6,19831.0
+1641,EQ002,2025-01-22,Bearing wear,Corrective,5.2,76174.0
+1642,EQ021,2025-01-22,Bearing wear,Corrective,14.7,45230.0
+1643,EQ004,2025-01-22,Misalignment,Corrective,4.5,24743.0
+1644,EQ005,2025-01-23,Bearing wear,Corrective,6.7,42262.0
+1645,EQ036,2025-01-24,Overheating,Preventive,4.9,26892.0
+1646,EQ005,2025-01-24,Bearing wear,Corrective,14.4,38140.0
+1647,EQ034,2025-01-24,Operator error,Preventive,1.4,27306.0
+1648,EQ011,2025-01-25,Misalignment,Corrective,5.4,48865.0
+1649,EQ019,2025-01-25,Bearing wear,Preventive,0.8,18515.0
+1650,EQ005,2025-01-26,Bearing wear,Preventive,2.3,21075.0
+1651,EQ016,2025-01-26,Lubrication failure,Predictive,3.0,8741.0
+1652,EQ033,2025-01-26,Operator error,Preventive,3.3,21824.0
+1653,EQ005,2025-01-26,Lubrication failure,Corrective,0.7,39674.0
+1654,EQ004,2025-01-26,Lubrication failure,Preventive,3.2,36165.0
+1655,EQ004,2025-01-27,Overheating,Preventive,1.0,25730.0
+1656,EQ005,2025-01-27,Bearing wear,Preventive,3.5,7228.0
+1657,EQ029,2025-01-27,Overheating,Corrective,18.5,39029.0
+1658,EQ004,2025-01-27,Overheating,Corrective,8.5,17664.0
+1659,EQ018,2025-01-27,Misalignment,Corrective,9.2,33304.0
+1660,EQ005,2025-01-27,Bearing wear,Preventive,0.8,64516.0
+1661,EQ021,2025-01-27,Overheating,Corrective,16.3,53779.0
+1662,EQ021,2025-01-28,Lubrication failure,Preventive,2.7,10259.0
+1663,EQ034,2025-01-28,Operator error,Preventive,3.8,6275.0
+1664,EQ005,2025-01-28,Bearing wear,Corrective,23.8,49615.0
+1665,EQ032,2025-01-28,Lubrication failure,Preventive,0.4,9974.0
+1666,EQ005,2025-01-28,Bearing wear,Corrective,3.3,75518.0
+1667,EQ023,2025-01-28,Electrical fault,Predictive,4.1,24746.0
+1668,EQ017,2025-01-28,Bearing wear,Corrective,9.6,27154.0
+1669,EQ014,2025-01-29,Seal leakage,Corrective,22.1,73399.0
+1670,EQ021,2025-01-29,Lubrication failure,Corrective,2.3,51031.0
+1671,EQ001,2025-01-29,Sensor fault,Preventive,3.6,24405.0
+1672,EQ011,2025-01-29,Electrical fault,Preventive,1.9,17426.0
+1673,EQ008,2025-01-29,Overheating,Predictive,0.7,12519.0
+1674,EQ025,2025-01-29,Sensor fault,Preventive,0.6,38284.0
+1675,EQ030,2025-01-30,Electrical fault,Corrective,12.1,38752.0
+1676,EQ015,2025-01-30,Lubrication failure,Corrective,3.3,60233.0
+1677,EQ014,2025-01-31,Overheating,Corrective,10.3,44745.0
+1678,EQ027,2025-01-31,Overheating,Predictive,1.2,14417.0
+1679,EQ009,2025-01-31,Bearing wear,Preventive,6.8,25791.0
+1680,EQ024,2025-01-31,Lubrication failure,Corrective,7.2,38664.0
+1681,EQ024,2025-02-01,Bearing wear,Corrective,3.8,66296.0
+1682,EQ036,2025-02-01,Bearing wear,Corrective,1.3,20285.0
+1683,EQ016,2025-02-01,Electrical fault,Corrective,11.2,27800.0
+1684,EQ005,2025-02-01,Bearing wear,Preventive,2.2,21866.0
+1685,EQ005,2025-02-01,Bearing wear,Corrective,4.9,65876.0
+1686,EQ005,2025-02-02,Bearing wear,Predictive,0.6,6072.0
+1687,EQ005,2025-02-02,Bearing wear,Preventive,1.7,17900.0
+1688,EQ009,2025-02-02,Bearing wear,Corrective,10.7,24044.0
+1689,EQ010,2025-02-02,Bearing wear,Corrective,6.6,48038.0
+1690,EQ028,2025-02-03,Bearing wear,Corrective,5.3,26030.0
+1691,EQ033,2025-02-03,Bearing wear,Preventive,2.3,43627.0
+1692,EQ022,2025-02-03,Operator error,Corrective,4.8,28565.0
+1693,EQ018,2025-02-03,Bearing wear,Predictive,3.1,4593.0
+1694,EQ010,2025-02-03,Operator error,Corrective,6.3,60082.0
+1695,EQ033,2025-02-04,Lubrication failure,Preventive,6.2,8967.0
+1696,EQ014,2025-02-04,Seal leakage,Preventive,2.5,15302.0
+1697,EQ005,2025-02-04,Bearing wear,Corrective,5.4,28603.0
+1698,EQ016,2025-02-04,Lubrication failure,Corrective,2.9,30412.0
+1699,EQ031,2025-02-05,Electrical fault,Corrective,1.5,79023.0
+1700,EQ005,2025-02-05,Bearing wear,Preventive,0.4,8534.0
+1701,EQ033,2025-02-05,Lubrication failure,Preventive,1.5,27120.0
+1702,EQ012,2025-02-06,Sensor fault,Corrective,15.8,19100.0
+1703,EQ022,2025-02-06,Lubrication failure,Preventive,1.1,20180.0
+1704,EQ005,2025-02-06,Bearing wear,Corrective,7.8,88641.0
+1705,EQ027,2025-02-07,Operator error,Corrective,3.7,35895.0
+1706,EQ012,2025-02-07,Lubrication failure,Corrective,12.3,64777.0
+1707,EQ010,2025-02-07,Lubrication failure,Corrective,5.1,34471.0
+1708,EQ012,2025-02-07,Bearing wear,Preventive,1.0,6971.0
+1709,EQ032,2025-02-07,Seal leakage,Corrective,7.7,78741.0
+1710,EQ033,2025-02-08,Bearing wear,Preventive,0.6,4714.0
+1711,EQ023,2025-02-08,Bearing wear,Corrective,4.3,79854.0
+1712,EQ001,2025-02-08,Lubrication failure,Corrective,13.4,55678.0
+1713,EQ036,2025-02-08,Lubrication failure,Corrective,6.5,68574.0
+1714,EQ018,2025-02-09,Bearing wear,Corrective,5.9,55441.0
+1715,EQ010,2025-02-09,Bearing wear,Corrective,3.9,15667.0
+1716,EQ005,2025-02-09,Bearing wear,Corrective,5.8,71126.0
+1717,EQ005,2025-02-09,Bearing wear,Preventive,3.5,12643.0
+1718,EQ032,2025-02-10,Bearing wear,Corrective,5.2,50552.0
+1719,EQ031,2025-02-10,Seal leakage,Corrective,6.0,51568.0
+1720,EQ005,2025-02-10,Overheating,Corrective,2.1,29516.0
+1721,EQ005,2025-02-10,Bearing wear,Corrective,12.1,142718.0
+1722,EQ005,2025-02-10,Electrical fault,Corrective,1.4,60753.0
+1723,EQ028,2025-02-10,Bearing wear,Preventive,0.6,30263.0
+1724,EQ022,2025-02-11,Bearing wear,Preventive,2.6,45345.0
+1725,EQ033,2025-02-11,Bearing wear,Corrective,6.5,62884.0
+1726,EQ005,2025-02-12,Bearing wear,Preventive,6.1,14130.0
+1727,EQ020,2025-02-12,Misalignment,Preventive,0.8,10278.0
+1728,EQ024,2025-02-12,Electrical fault,Corrective,2.9,66551.0
+1729,EQ010,2025-02-12,Seal leakage,Preventive,2.5,32101.0
+1730,EQ010,2025-02-12,Seal leakage,Corrective,3.8,91903.0
+1731,EQ022,2025-02-12,Seal leakage,Preventive,0.3,7722.0
+1732,EQ022,2025-02-13,Lubrication failure,Corrective,5.3,54487.0
+1733,EQ019,2025-02-13,Electrical fault,Corrective,1.9,74516.0
+1734,EQ023,2025-02-13,Misalignment,Corrective,15.8,40949.0
+1735,EQ018,2025-02-13,Sensor fault,Corrective,6.0,53570.0
+1736,EQ011,2025-02-14,Overheating,Corrective,6.7,44229.0
+1737,EQ030,2025-02-14,Lubrication failure,Corrective,3.7,49584.0
+1738,EQ009,2025-02-14,Lubrication failure,Preventive,1.9,16194.0
+1739,EQ025,2025-02-14,Bearing wear,Preventive,0.8,11585.0
+1740,EQ032,2025-02-14,Lubrication failure,Preventive,3.6,10263.0
+1741,EQ020,2025-02-14,Bearing wear,Corrective,12.9,51671.0
+1742,EQ033,2025-02-14,Electrical fault,Corrective,8.4,96448.0
+1743,EQ006,2025-02-14,Bearing wear,Preventive,2.5,26005.0
+1744,EQ029,2025-02-15,Bearing wear,Preventive,0.9,10467.0
+1745,EQ034,2025-02-15,Electrical fault,Corrective,2.6,48058.0
+1746,EQ031,2025-02-15,Seal leakage,Corrective,4.4,33684.0
+1747,EQ007,2025-02-15,Bearing wear,Corrective,13.4,16355.0
+1748,EQ023,2025-02-15,Seal leakage,Corrective,5.8,37256.0
+1749,EQ007,2025-02-16,Overheating,Corrective,5.7,76334.0
+1750,EQ010,2025-02-16,Lubrication failure,Predictive,0.7,14391.0
+1751,EQ018,2025-02-16,Overheating,Predictive,4.5,4194.0
+1752,EQ033,2025-02-16,Misalignment,Predictive,1.9,11397.0
+1753,EQ007,2025-02-16,Bearing wear,Corrective,14.7,76535.0
+1754,EQ010,2025-02-17,Overheating,Corrective,3.4,35730.0
+1755,EQ005,2025-02-17,Lubrication failure,Preventive,0.8,23522.0
+1756,EQ020,2025-02-17,Overheating,Corrective,3.3,80827.0
+1757,EQ033,2025-02-17,Misalignment,Corrective,13.8,56470.0
+1758,EQ009,2025-02-17,Seal leakage,Preventive,1.5,47087.0
+1759,EQ005,2025-02-18,Bearing wear,Corrective,1.8,52581.0
+1760,EQ036,2025-02-18,Overheating,Preventive,2.5,10045.0
+1761,EQ017,2025-02-18,Overheating,Corrective,4.3,34969.0
+1762,EQ009,2025-02-18,Overheating,Preventive,0.4,16446.0
+1763,EQ030,2025-02-18,Seal leakage,Preventive,1.4,17371.0
+1764,EQ019,2025-02-19,Bearing wear,Corrective,3.7,16311.0
+1765,EQ024,2025-02-19,Bearing wear,Corrective,3.8,66147.0
+1766,EQ023,2025-02-19,Electrical fault,Preventive,3.7,38430.0
+1767,EQ003,2025-02-19,Bearing wear,Preventive,6.0,21779.0
+1768,EQ018,2025-02-19,Bearing wear,Preventive,5.2,8623.0
+1769,EQ024,2025-02-20,Overheating,Corrective,9.6,49433.0
+1770,EQ033,2025-02-20,Misalignment,Preventive,2.3,14282.0
+1771,EQ005,2025-02-20,Bearing wear,Corrective,3.8,128157.0
+1772,EQ021,2025-02-21,Overheating,Preventive,2.5,15625.0
+1773,EQ005,2025-02-21,Operator error,Corrective,1.9,29305.0
+1774,EQ005,2025-02-22,Bearing wear,Preventive,1.9,9838.0
+1775,EQ018,2025-02-22,Electrical fault,Preventive,3.1,8631.0
+1776,EQ029,2025-02-23,Electrical fault,Preventive,3.1,8327.0
+1777,EQ020,2025-02-23,Sensor fault,Preventive,2.4,8301.0
+1778,EQ033,2025-02-23,Seal leakage,Predictive,0.7,18728.0
+1779,EQ008,2025-02-23,Bearing wear,Corrective,4.3,79353.0
+1780,EQ034,2025-02-24,Overheating,Preventive,2.8,18744.0
+1781,EQ015,2025-02-24,Seal leakage,Corrective,2.6,28061.0
+1782,EQ013,2025-02-24,Bearing wear,Corrective,5.0,43692.0
+1783,EQ032,2025-02-25,Lubrication failure,Corrective,6.5,22355.0
+1784,EQ023,2025-02-25,Sensor fault,Predictive,0.5,15131.0
+1785,EQ027,2025-02-26,Overheating,Corrective,5.8,111012.0
+1786,EQ010,2025-02-26,Misalignment,Preventive,1.6,4013.0
+1787,EQ015,2025-02-26,Overheating,Preventive,1.9,17245.0
+1788,EQ034,2025-02-26,Bearing wear,Preventive,5.1,15370.0
+1789,EQ005,2025-02-26,Electrical fault,Corrective,7.0,33223.0
+1790,EQ022,2025-02-26,Lubrication failure,Corrective,2.9,112142.0
+1791,EQ003,2025-02-26,Lubrication failure,Corrective,7.8,36761.0
+1792,EQ035,2025-02-27,Overheating,Corrective,7.1,43546.0
+1793,EQ012,2025-02-27,Overheating,Corrective,2.9,92890.0
+1794,EQ005,2025-02-27,Bearing wear,Corrective,4.7,42162.0
+1795,EQ034,2025-02-28,Lubrication failure,Corrective,21.3,90714.0
+1796,EQ026,2025-02-28,Lubrication failure,Corrective,14.5,72817.0
+1797,EQ034,2025-02-28,Misalignment,Corrective,17.6,105635.0
+1798,EQ033,2025-02-28,Seal leakage,Predictive,0.6,8791.0
+1799,EQ031,2025-03-01,Seal leakage,Corrective,0.3,30398.0
+1800,EQ031,2025-03-01,Overheating,Corrective,12.6,38939.0
+1801,EQ005,2025-03-02,Bearing wear,Corrective,1.7,84906.0
+1802,EQ022,2025-03-03,Electrical fault,Corrective,3.4,44923.0
+1803,EQ029,2025-03-03,Misalignment,Corrective,12.4,87846.0
+1804,EQ007,2025-03-03,Bearing wear,Corrective,1.4,27174.0
+1805,EQ005,2025-03-03,Bearing wear,Corrective,11.1,24227.0
+1806,EQ029,2025-03-04,Lubrication failure,Corrective,6.7,69674.0
+1807,EQ017,2025-03-04,Electrical fault,Corrective,11.1,137770.0
+1808,EQ005,2025-03-05,Bearing wear,Preventive,2.7,13201.0
+1809,EQ005,2025-03-05,Bearing wear,Corrective,0.6,46996.0
+1810,EQ027,2025-03-05,Lubrication failure,Preventive,0.5,30109.0
+1811,EQ036,2025-03-05,Electrical fault,Corrective,12.6,9469.0
+1812,EQ026,2025-03-05,Lubrication failure,Corrective,10.2,47091.0
+1813,EQ017,2025-03-06,Bearing wear,Corrective,5.4,62456.0
+1814,EQ036,2025-03-06,Electrical fault,Corrective,3.2,42425.0
+1815,EQ018,2025-03-06,Bearing wear,Corrective,24.0,93021.0
+1816,EQ017,2025-03-06,Lubrication failure,Corrective,8.8,73921.0
+1817,EQ007,2025-03-06,Electrical fault,Corrective,15.6,27025.0
+1818,EQ005,2025-03-06,Bearing wear,Corrective,10.8,10876.0
+1819,EQ004,2025-03-06,Seal leakage,Corrective,6.4,60566.0
+1820,EQ036,2025-03-06,Bearing wear,Corrective,18.6,30615.0
+1821,EQ032,2025-03-06,Sensor fault,Corrective,4.3,79748.0
+1822,EQ020,2025-03-07,Bearing wear,Corrective,2.3,53364.0
+1823,EQ008,2025-03-07,Bearing wear,Preventive,6.1,10002.0
+1824,EQ007,2025-03-07,Overheating,Corrective,2.5,39393.0
+1825,EQ014,2025-03-08,Misalignment,Preventive,4.2,8048.0
+1826,EQ005,2025-03-08,Bearing wear,Preventive,2.4,12132.0
+1827,EQ023,2025-03-08,Overheating,Preventive,3.7,43273.0
+1828,EQ015,2025-03-08,Electrical fault,Preventive,3.1,18716.0
+1829,EQ001,2025-03-09,Bearing wear,Corrective,5.9,78522.0
+1830,EQ015,2025-03-09,Electrical fault,Corrective,3.7,44382.0
+1831,EQ031,2025-03-10,Bearing wear,Preventive,10.4,36716.0
+1832,EQ026,2025-03-10,Bearing wear,Corrective,2.1,28961.0
+1833,EQ033,2025-03-10,Lubrication failure,Preventive,2.1,13295.0
+1834,EQ010,2025-03-10,Overheating,Corrective,2.7,28234.0
+1835,EQ027,2025-03-10,Operator error,Preventive,5.0,32562.0
+1836,EQ005,2025-03-10,Bearing wear,Corrective,5.9,16855.0
+1837,EQ027,2025-03-10,Electrical fault,Corrective,7.4,57127.0
+1838,EQ032,2025-03-10,Bearing wear,Corrective,4.2,18071.0
+1839,EQ036,2025-03-10,Bearing wear,Corrective,5.1,46746.0
+1840,EQ034,2025-03-11,Overheating,Corrective,9.9,15202.0
+1841,EQ016,2025-03-11,Bearing wear,Predictive,1.4,16024.0
+1842,EQ027,2025-03-11,Bearing wear,Predictive,1.1,17457.0
+1843,EQ012,2025-03-12,Misalignment,Predictive,0.9,10595.0
+1844,EQ036,2025-03-12,Electrical fault,Corrective,6.1,51849.0
+1845,EQ004,2025-03-12,Lubrication failure,Corrective,19.0,58390.0
+1846,EQ006,2025-03-12,Electrical fault,Corrective,8.3,86204.0
+1847,EQ005,2025-03-13,Bearing wear,Preventive,3.2,33140.0
+1848,EQ022,2025-03-13,Misalignment,Predictive,4.8,7861.0
+1849,EQ012,2025-03-14,Electrical fault,Corrective,12.2,21733.0
+1850,EQ018,2025-03-14,Lubrication failure,Corrective,3.1,20498.0
+1851,EQ021,2025-03-15,Overheating,Preventive,7.1,11572.0
+1852,EQ023,2025-03-15,Lubrication failure,Corrective,3.2,50266.0
+1853,EQ009,2025-03-15,Electrical fault,Corrective,2.9,55698.0
+1854,EQ031,2025-03-15,Overheating,Corrective,6.9,74274.0
+1855,EQ022,2025-03-15,Misalignment,Preventive,2.5,19053.0
+1856,EQ035,2025-03-16,Electrical fault,Corrective,5.5,128980.0
+1857,EQ033,2025-03-16,Bearing wear,Corrective,0.3,61105.0
+1858,EQ017,2025-03-16,Operator error,Corrective,0.3,22715.0
+1859,EQ031,2025-03-17,Bearing wear,Predictive,1.8,28288.0
+1860,EQ016,2025-03-17,Bearing wear,Corrective,5.8,48210.0
+1861,EQ023,2025-03-17,Bearing wear,Corrective,9.6,101903.0
+1862,EQ005,2025-03-17,Bearing wear,Preventive,1.2,15612.0
+1863,EQ001,2025-03-17,Overheating,Preventive,2.0,10761.0
+1864,EQ024,2025-03-18,Overheating,Corrective,3.2,98041.0
+1865,EQ005,2025-03-18,Bearing wear,Preventive,7.2,22193.0
+1866,EQ032,2025-03-19,Electrical fault,Corrective,10.0,21054.0
+1867,EQ023,2025-03-19,Electrical fault,Preventive,3.8,36188.0
+1868,EQ005,2025-03-19,Bearing wear,Corrective,19.8,31085.0
+1869,EQ007,2025-03-19,Electrical fault,Preventive,6.1,6274.0
+1870,EQ010,2025-03-19,Electrical fault,Corrective,9.0,19151.0
+1871,EQ005,2025-03-19,Bearing wear,Corrective,2.9,55408.0
+1872,EQ005,2025-03-20,Bearing wear,Corrective,10.1,61751.0
+1873,EQ031,2025-03-20,Electrical fault,Preventive,1.6,33971.0
+1874,EQ004,2025-03-20,Bearing wear,Corrective,16.5,21455.0
+1875,EQ005,2025-03-21,Overheating,Preventive,3.4,9992.0
+1876,EQ005,2025-03-21,Electrical fault,Preventive,2.5,40300.0
+1877,EQ005,2025-03-21,Bearing wear,Corrective,3.6,54123.0
+1878,EQ023,2025-03-21,Lubrication failure,Corrective,2.2,60431.0
+1879,EQ016,2025-03-21,Electrical fault,Predictive,2.2,9752.0
+1880,EQ032,2025-03-21,Bearing wear,Preventive,4.2,29881.0
+1881,EQ004,2025-03-22,Misalignment,Predictive,0.3,5344.0
+1882,EQ003,2025-03-22,Electrical fault,Preventive,4.3,15770.0
+1883,EQ009,2025-03-22,Lubrication failure,Preventive,1.2,22191.0
+1884,EQ024,2025-03-22,Bearing wear,Corrective,2.4,43323.0
+1885,EQ014,2025-03-22,Lubrication failure,Preventive,0.3,14267.0
+1886,EQ036,2025-03-22,Bearing wear,Corrective,4.8,38557.0
+1887,EQ005,2025-03-23,Bearing wear,Corrective,21.9,21447.0
+1888,EQ027,2025-03-23,Electrical fault,Corrective,3.2,139697.0
+1889,EQ022,2025-03-23,Seal leakage,Predictive,1.6,13467.0
+1890,EQ007,2025-03-23,Misalignment,Corrective,2.6,42043.0
+1891,EQ015,2025-03-24,Bearing wear,Corrective,11.5,104096.0
+1892,EQ025,2025-03-24,Overheating,Predictive,2.6,34339.0
+1893,EQ003,2025-03-24,Overheating,Predictive,2.3,12089.0
+1894,EQ017,2025-03-24,Seal leakage,Corrective,9.9,99866.0
+1895,EQ005,2025-03-25,Bearing wear,Corrective,2.9,44587.0
+1896,EQ005,2025-03-25,Bearing wear,Corrective,11.1,26648.0
+1897,EQ005,2025-03-25,Bearing wear,Preventive,1.3,28982.0
+1898,EQ029,2025-03-26,Electrical fault,Predictive,2.2,22114.0
+1899,EQ007,2025-03-26,Operator error,Corrective,16.0,78086.0
+1900,EQ018,2025-03-26,Electrical fault,Predictive,1.0,21827.0
+1901,EQ022,2025-03-26,Sensor fault,Preventive,0.1,16847.0
+1902,EQ036,2025-03-26,Lubrication failure,Corrective,6.0,137622.0
+1903,EQ030,2025-03-26,Electrical fault,Corrective,14.0,19399.0
+1904,EQ014,2025-03-26,Seal leakage,Preventive,3.0,14110.0
+1905,EQ009,2025-03-27,Lubrication failure,Predictive,2.1,4111.0
+1906,EQ009,2025-03-27,Lubrication failure,Corrective,2.1,108978.0
+1907,EQ033,2025-03-27,Bearing wear,Predictive,0.8,3668.0
+1908,EQ018,2025-03-27,Bearing wear,Corrective,6.1,22132.0
+1909,EQ029,2025-03-27,Misalignment,Predictive,1.8,3120.0
+1910,EQ023,2025-03-28,Misalignment,Predictive,4.6,20321.0
+1911,EQ033,2025-03-28,Lubrication failure,Corrective,5.7,63732.0
+1912,EQ032,2025-03-28,Bearing wear,Preventive,2.7,4513.0
+1913,EQ029,2025-03-28,Overheating,Preventive,4.3,6059.0
+1914,EQ035,2025-03-28,Lubrication failure,Preventive,2.2,21177.0
+1915,EQ031,2025-03-28,Lubrication failure,Corrective,1.9,80859.0
+1916,EQ031,2025-03-29,Misalignment,Preventive,2.4,10310.0
+1917,EQ023,2025-03-29,Misalignment,Preventive,3.0,17848.0
+1918,EQ015,2025-03-29,Electrical fault,Preventive,1.0,19274.0
+1919,EQ036,2025-03-29,Electrical fault,Preventive,3.4,33534.0
+1920,EQ005,2025-03-30,Lubrication failure,Corrective,2.3,22479.0
+1921,EQ004,2025-03-31,Bearing wear,Predictive,1.4,1617.0
+1922,EQ005,2025-03-31,Bearing wear,Corrective,2.3,40174.0
+1923,EQ001,2025-03-31,Bearing wear,Corrective,9.9,34361.0
+1924,EQ030,2025-04-01,Overheating,Corrective,21.7,68986.0
+1925,EQ012,2025-04-01,Overheating,Corrective,6.6,13865.0
+1926,EQ029,2025-04-01,Bearing wear,Corrective,5.2,55433.0
+1927,EQ027,2025-04-02,Overheating,Preventive,4.6,11208.0
+1928,EQ029,2025-04-02,Overheating,Predictive,1.4,39713.0
+1929,EQ005,2025-04-02,Bearing wear,Preventive,2.2,21382.0
+1930,EQ032,2025-04-02,Overheating,Corrective,3.0,88801.0
+1931,EQ024,2025-04-02,Lubrication failure,Preventive,9.0,7668.0
+1932,EQ027,2025-04-03,Lubrication failure,Predictive,3.9,11247.0
+1933,EQ002,2025-04-03,Lubrication failure,Corrective,11.7,56170.0
+1934,EQ005,2025-04-03,Bearing wear,Corrective,7.8,41217.0
+1935,EQ023,2025-04-03,Lubrication failure,Preventive,1.6,27439.0
+1936,EQ023,2025-04-03,Bearing wear,Preventive,4.3,19172.0
+1937,EQ016,2025-04-04,Electrical fault,Corrective,36.6,53482.0
+1938,EQ005,2025-04-04,Bearing wear,Corrective,16.6,68097.0
+1939,EQ018,2025-04-05,Misalignment,Predictive,2.6,8278.0
+1940,EQ003,2025-04-05,Overheating,Preventive,3.2,13414.0
+1941,EQ005,2025-04-06,Bearing wear,Preventive,2.5,4714.0
+1942,EQ030,2025-04-06,Overheating,Corrective,8.0,53426.0
+1943,EQ030,2025-04-07,Electrical fault,Preventive,2.9,32011.0
+1944,EQ015,2025-04-08,Misalignment,Preventive,2.6,7776.0
+1945,EQ015,2025-04-08,Bearing wear,Corrective,2.0,51510.0
+1946,EQ004,2025-04-08,Overheating,Corrective,2.7,40934.0
+1947,EQ006,2025-04-08,Sensor fault,Corrective,8.3,157785.0
+1948,EQ031,2025-04-08,Overheating,Preventive,2.6,46604.0
+1949,EQ012,2025-04-09,Electrical fault,Corrective,17.2,47231.0
+1950,EQ027,2025-04-09,Bearing wear,Corrective,2.5,19652.0
+1951,EQ010,2025-04-10,Bearing wear,Corrective,14.1,60205.0
+1952,EQ013,2025-04-10,Misalignment,Corrective,15.6,147210.0
+1953,EQ027,2025-04-10,Electrical fault,Corrective,3.1,50356.0
+1954,EQ010,2025-04-10,Lubrication failure,Corrective,4.2,100152.0
+1955,EQ004,2025-04-11,Overheating,Corrective,7.5,36736.0
+1956,EQ001,2025-04-11,Electrical fault,Preventive,1.0,7321.0
+1957,EQ021,2025-04-11,Lubrication failure,Predictive,1.0,15022.0
+1958,EQ033,2025-04-11,Overheating,Preventive,2.8,15418.0
+1959,EQ018,2025-04-12,Overheating,Preventive,2.3,10985.0
+1960,EQ013,2025-04-12,Bearing wear,Predictive,0.2,8257.0
+1961,EQ006,2025-04-12,Bearing wear,Corrective,6.9,52864.0
+1962,EQ011,2025-04-12,Bearing wear,Predictive,1.0,13763.0
+1963,EQ036,2025-04-13,Lubrication failure,Preventive,2.7,21646.0
+1964,EQ027,2025-04-13,Seal leakage,Corrective,4.0,30492.0
+1965,EQ005,2025-04-14,Bearing wear,Preventive,2.5,15606.0
+1966,EQ032,2025-04-14,Electrical fault,Corrective,10.7,59395.0
+1967,EQ036,2025-04-14,Electrical fault,Corrective,6.8,93049.0
+1968,EQ023,2025-04-14,Bearing wear,Corrective,10.6,29769.0
+1969,EQ030,2025-04-15,Overheating,Preventive,2.0,25220.0
+1970,EQ036,2025-04-15,Bearing wear,Corrective,8.7,82572.0
+1971,EQ009,2025-04-16,Overheating,Corrective,0.5,58553.0
+1972,EQ032,2025-04-16,Lubrication failure,Preventive,1.1,8070.0
+1973,EQ006,2025-04-16,Overheating,Predictive,2.0,11632.0
+1974,EQ032,2025-04-16,Misalignment,Predictive,3.0,11593.0
+1975,EQ007,2025-04-16,Electrical fault,Predictive,1.6,20234.0
+1976,EQ005,2025-04-16,Bearing wear,Preventive,2.1,14786.0
+1977,EQ007,2025-04-17,Misalignment,Corrective,4.8,125294.0
+1978,EQ005,2025-04-17,Overheating,Preventive,0.5,50180.0
+1979,EQ007,2025-04-17,Overheating,Corrective,8.9,72895.0
+1980,EQ005,2025-04-17,Bearing wear,Corrective,12.0,56556.0
+1981,EQ010,2025-04-17,Misalignment,Preventive,2.9,13376.0
+1982,EQ007,2025-04-17,Misalignment,Predictive,0.5,12374.0
+1983,EQ036,2025-04-17,Overheating,Preventive,1.0,21178.0
+1984,EQ020,2025-04-17,Bearing wear,Preventive,1.4,14660.0
+1985,EQ018,2025-04-18,Bearing wear,Corrective,0.7,41846.0
+1986,EQ022,2025-04-18,Bearing wear,Preventive,0.8,9375.0
+1987,EQ005,2025-04-18,Overheating,Corrective,3.9,55790.0
+1988,EQ033,2025-04-18,Lubrication failure,Corrective,3.2,20124.0
+1989,EQ007,2025-04-18,Overheating,Preventive,2.6,7898.0
+1990,EQ015,2025-04-18,Misalignment,Predictive,0.5,3288.0
+1991,EQ011,2025-04-18,Bearing wear,Corrective,10.7,60702.0
+1992,EQ005,2025-04-19,Misalignment,Preventive,3.7,39087.0
+1993,EQ032,2025-04-19,Overheating,Preventive,2.2,8254.0
+1994,EQ028,2025-04-20,Bearing wear,Corrective,2.1,26227.0
+1995,EQ023,2025-04-20,Bearing wear,Corrective,3.6,38877.0
+1996,EQ029,2025-04-20,Bearing wear,Corrective,7.7,38126.0
+1997,EQ014,2025-04-20,Misalignment,Predictive,1.5,10610.0
+1998,EQ005,2025-04-21,Misalignment,Preventive,0.4,19103.0
+1999,EQ031,2025-04-21,Bearing wear,Preventive,1.5,11961.0
+2000,EQ013,2025-04-21,Bearing wear,Corrective,12.6,98702.0
+2001,EQ005,2025-04-21,Bearing wear,Corrective,6.6,49151.0
+2002,EQ014,2025-04-21,Overheating,Preventive,4.3,17753.0
+2003,EQ036,2025-04-21,Lubrication failure,Corrective,8.5,19561.0
+2004,EQ016,2025-04-21,Overheating,Corrective,9.2,36525.0
+2005,EQ034,2025-04-21,Bearing wear,Preventive,2.1,11704.0
+2006,EQ010,2025-04-22,Bearing wear,Preventive,2.6,19752.0
+2007,EQ010,2025-04-22,Overheating,Corrective,13.0,57320.0
+2008,EQ032,2025-04-22,Overheating,Corrective,3.2,34116.0
+2009,EQ003,2025-04-22,Overheating,Predictive,1.7,23441.0
+2010,EQ026,2025-04-23,Seal leakage,Corrective,7.2,17985.0
+2011,EQ032,2025-04-23,Overheating,Predictive,1.2,10043.0
+2012,EQ023,2025-04-23,Bearing wear,Corrective,12.0,22921.0
+2013,EQ023,2025-04-23,Lubrication failure,Corrective,15.8,53791.0
+2014,EQ017,2025-04-24,Lubrication failure,Preventive,4.2,26481.0
+2015,EQ009,2025-04-24,Overheating,Corrective,19.7,10923.0
+2016,EQ001,2025-04-24,Overheating,Corrective,12.3,36757.0
+2017,EQ005,2025-04-25,Bearing wear,Predictive,1.2,1569.0
+2018,EQ032,2025-04-25,Misalignment,Corrective,4.6,41514.0
+2019,EQ021,2025-04-25,Electrical fault,Corrective,5.7,84931.0
+2020,EQ005,2025-04-25,Bearing wear,Corrective,4.9,61005.0
+2021,EQ034,2025-04-25,Overheating,Preventive,0.8,22416.0
+2022,EQ032,2025-04-25,Lubrication failure,Predictive,4.0,29217.0
+2023,EQ021,2025-04-25,Lubrication failure,Corrective,5.0,14139.0
+2024,EQ017,2025-04-25,Lubrication failure,Corrective,7.5,36098.0
+2025,EQ005,2025-04-26,Bearing wear,Corrective,5.2,78637.0
+2026,EQ022,2025-04-26,Lubrication failure,Corrective,3.8,27474.0
+2027,EQ018,2025-04-26,Bearing wear,Corrective,4.5,83433.0
+2028,EQ005,2025-04-26,Overheating,Corrective,1.9,44100.0
+2029,EQ005,2025-04-27,Bearing wear,Corrective,0.9,18834.0
+2030,EQ031,2025-04-27,Overheating,Corrective,9.6,44960.0
+2031,EQ022,2025-04-27,Overheating,Corrective,10.3,48087.0
+2032,EQ005,2025-04-27,Bearing wear,Corrective,7.2,26898.0
+2033,EQ010,2025-04-27,Lubrication failure,Corrective,4.7,18861.0
+2034,EQ010,2025-04-27,Seal leakage,Corrective,3.7,83459.0
+2035,EQ005,2025-04-28,Bearing wear,Preventive,1.5,23644.0
+2036,EQ001,2025-04-28,Overheating,Corrective,3.7,38648.0
+2037,EQ003,2025-04-29,Seal leakage,Preventive,4.8,33603.0
+2038,EQ023,2025-04-29,Lubrication failure,Corrective,8.1,35212.0
+2039,EQ029,2025-04-30,Overheating,Corrective,5.7,28446.0
+2040,EQ016,2025-04-30,Overheating,Preventive,2.7,15363.0
+2041,EQ036,2025-04-30,Overheating,Corrective,7.6,22652.0
+2042,EQ024,2025-05-01,Lubrication failure,Corrective,3.2,18874.0
+2043,EQ026,2025-05-01,Seal leakage,Corrective,15.4,51105.0
+2044,EQ009,2025-05-01,Bearing wear,Predictive,2.2,2544.0
+2045,EQ020,2025-05-02,Misalignment,Corrective,4.8,30142.0
+2046,EQ003,2025-05-02,Overheating,Preventive,1.1,5865.0
+2047,EQ007,2025-05-03,Bearing wear,Preventive,3.5,28654.0
+2048,EQ001,2025-05-03,Overheating,Predictive,1.5,16843.0
+2049,EQ024,2025-05-03,Sensor fault,Corrective,11.8,25482.0
+2050,EQ005,2025-05-03,Bearing wear,Corrective,1.5,74777.0
+2051,EQ033,2025-05-04,Overheating,Corrective,7.1,62738.0
+2052,EQ007,2025-05-05,Overheating,Corrective,11.5,21026.0
+2053,EQ014,2025-05-05,Lubrication failure,Corrective,3.8,68522.0
+2054,EQ036,2025-05-05,Overheating,Corrective,1.1,65880.0
+2055,EQ011,2025-05-05,Bearing wear,Preventive,2.8,5259.0
+2056,EQ025,2025-05-05,Bearing wear,Corrective,5.3,64841.0
+2057,EQ013,2025-05-05,Electrical fault,Corrective,7.8,46033.0
+2058,EQ005,2025-05-05,Bearing wear,Corrective,16.8,51014.0
+2059,EQ036,2025-05-05,Lubrication failure,Corrective,5.0,64189.0
+2060,EQ023,2025-05-05,Lubrication failure,Corrective,2.9,16810.0
+2061,EQ005,2025-05-06,Overheating,Preventive,6.4,15120.0
+2062,EQ003,2025-05-06,Overheating,Corrective,6.1,20510.0
+2063,EQ019,2025-05-06,Seal leakage,Corrective,4.7,132371.0
+2064,EQ023,2025-05-06,Bearing wear,Predictive,1.0,9598.0
+2065,EQ025,2025-05-07,Bearing wear,Corrective,10.8,15351.0
+2066,EQ026,2025-05-07,Misalignment,Preventive,2.1,19313.0
+2067,EQ026,2025-05-07,Electrical fault,Corrective,13.5,82795.0
+2068,EQ011,2025-05-08,Lubrication failure,Corrective,5.3,26165.0
+2069,EQ034,2025-05-08,Overheating,Corrective,15.6,66191.0
+2070,EQ033,2025-05-08,Overheating,Corrective,12.5,64630.0
+2071,EQ002,2025-05-08,Overheating,Corrective,2.7,45213.0
+2072,EQ031,2025-05-08,Misalignment,Corrective,1.5,93320.0
+2073,EQ004,2025-05-08,Overheating,Preventive,0.2,14891.0
+2074,EQ005,2025-05-09,Lubrication failure,Preventive,2.1,11582.0
+2075,EQ007,2025-05-09,Bearing wear,Preventive,1.1,18653.0
+2076,EQ008,2025-05-09,Overheating,Corrective,9.7,47265.0
+2077,EQ005,2025-05-09,Overheating,Corrective,2.1,49370.0
+2078,EQ027,2025-05-09,Lubrication failure,Corrective,7.5,88664.0
+2079,EQ034,2025-05-10,Seal leakage,Preventive,1.1,13337.0
+2080,EQ005,2025-05-10,Bearing wear,Corrective,11.7,54314.0
+2081,EQ005,2025-05-10,Overheating,Corrective,25.7,131849.0
+2082,EQ030,2025-05-10,Sensor fault,Corrective,14.1,37131.0
+2083,EQ001,2025-05-10,Overheating,Corrective,2.6,89324.0
+2084,EQ012,2025-05-10,Seal leakage,Preventive,0.6,20594.0
+2085,EQ033,2025-05-10,Electrical fault,Corrective,13.1,59854.0
+2086,EQ007,2025-05-11,Misalignment,Preventive,2.7,14768.0
+2087,EQ022,2025-05-11,Bearing wear,Corrective,10.0,53625.0
+2088,EQ019,2025-05-11,Overheating,Corrective,7.7,60199.0
+2089,EQ007,2025-05-11,Misalignment,Corrective,24.2,43740.0
+2090,EQ036,2025-05-11,Misalignment,Preventive,2.7,8225.0
+2091,EQ016,2025-05-11,Bearing wear,Preventive,0.4,19372.0
+2092,EQ001,2025-05-12,Bearing wear,Corrective,5.2,20242.0
+2093,EQ007,2025-05-12,Overheating,Corrective,13.0,18582.0
+2094,EQ004,2025-05-12,Overheating,Preventive,0.7,19410.0
+2095,EQ005,2025-05-13,Bearing wear,Corrective,3.0,20247.0
+2096,EQ036,2025-05-13,Lubrication failure,Corrective,15.4,77808.0
+2097,EQ033,2025-05-13,Electrical fault,Predictive,3.5,8839.0
+2098,EQ005,2025-05-13,Bearing wear,Preventive,1.7,1580.0
+2099,EQ002,2025-05-14,Bearing wear,Corrective,7.9,49146.0
+2100,EQ005,2025-05-14,Bearing wear,Preventive,1.8,15508.0
+2101,EQ005,2025-05-14,Bearing wear,Corrective,16.7,54963.0
+2102,EQ012,2025-05-15,Sensor fault,Corrective,5.4,51487.0
+2103,EQ011,2025-05-15,Bearing wear,Predictive,0.7,28920.0
+2104,EQ016,2025-05-15,Seal leakage,Preventive,1.1,8601.0
+2105,EQ001,2025-05-15,Overheating,Preventive,2.6,24588.0
+2106,EQ022,2025-05-15,Electrical fault,Preventive,2.5,31763.0
+2107,EQ029,2025-05-16,Overheating,Corrective,3.5,87563.0
+2108,EQ036,2025-05-16,Lubrication failure,Corrective,13.2,52184.0
+2109,EQ006,2025-05-16,Misalignment,Corrective,2.5,61216.0
+2110,EQ008,2025-05-17,Overheating,Predictive,0.8,13562.0
+2111,EQ011,2025-05-17,Electrical fault,Preventive,1.1,24321.0
+2112,EQ005,2025-05-17,Electrical fault,Corrective,5.1,91215.0
+2113,EQ031,2025-05-17,Seal leakage,Corrective,7.6,57002.0
+2114,EQ016,2025-05-18,Lubrication failure,Corrective,4.9,34372.0
+2115,EQ029,2025-05-18,Overheating,Predictive,0.7,26999.0
+2116,EQ005,2025-05-18,Overheating,Preventive,2.3,27214.0
+2117,EQ030,2025-05-18,Operator error,Preventive,1.8,3354.0
+2118,EQ010,2025-05-19,Operator error,Corrective,4.2,44023.0
+2119,EQ036,2025-05-19,Overheating,Corrective,3.7,60215.0
+2120,EQ015,2025-05-20,Bearing wear,Corrective,15.8,15051.0
+2121,EQ010,2025-05-20,Misalignment,Corrective,7.7,72420.0
+2122,EQ021,2025-05-20,Bearing wear,Preventive,0.7,49988.0
+2123,EQ032,2025-05-20,Electrical fault,Corrective,3.6,58155.0
+2124,EQ012,2025-05-20,Seal leakage,Corrective,35.1,3861.0
+2125,EQ001,2025-05-21,Overheating,Corrective,21.1,35191.0
+2126,EQ005,2025-05-21,Bearing wear,Corrective,10.0,99735.0
+2127,EQ003,2025-05-22,Bearing wear,Corrective,1.6,68324.0
+2128,EQ005,2025-05-22,Bearing wear,Corrective,7.4,10150.0
+2129,EQ001,2025-05-22,Misalignment,Corrective,10.0,49406.0
+2130,EQ010,2025-05-22,Electrical fault,Preventive,1.8,7817.0
+2131,EQ030,2025-05-22,Overheating,Preventive,0.7,9689.0
+2132,EQ017,2025-05-22,Overheating,Corrective,2.4,70986.0
+2133,EQ030,2025-05-23,Lubrication failure,Preventive,2.3,42592.0
+2134,EQ004,2025-05-24,Overheating,Preventive,0.4,18685.0
+2135,EQ034,2025-05-24,Bearing wear,Preventive,2.7,7692.0
+2136,EQ021,2025-05-24,Lubrication failure,Predictive,0.7,10279.0
+2137,EQ006,2025-05-25,Overheating,Corrective,4.6,39445.0
+2138,EQ001,2025-05-25,Bearing wear,Predictive,0.7,9656.0
+2139,EQ033,2025-05-25,Overheating,Corrective,7.9,86734.0
+2140,EQ011,2025-05-25,Electrical fault,Preventive,3.7,10848.0
+2141,EQ011,2025-05-25,Bearing wear,Preventive,2.2,31510.0
+2142,EQ033,2025-05-25,Overheating,Preventive,3.1,7418.0
+2143,EQ005,2025-05-25,Bearing wear,Predictive,3.1,14580.0
+2144,EQ031,2025-05-25,Overheating,Corrective,2.1,31505.0
+2145,EQ032,2025-05-26,Overheating,Corrective,6.1,101042.0
+2146,EQ013,2025-05-26,Bearing wear,Corrective,5.2,73893.0
+2147,EQ012,2025-05-27,Lubrication failure,Corrective,12.6,20444.0
+2148,EQ031,2025-05-27,Overheating,Preventive,1.0,20433.0
+2149,EQ026,2025-05-28,Bearing wear,Predictive,0.5,12794.0
+2150,EQ011,2025-05-28,Overheating,Preventive,5.0,20296.0
+2151,EQ024,2025-05-29,Operator error,Corrective,9.1,10402.0
+2152,EQ016,2025-05-29,Misalignment,Corrective,17.3,27731.0
+2153,EQ010,2025-05-29,Overheating,Predictive,1.5,8666.0
+2154,EQ005,2025-05-29,Bearing wear,Preventive,3.7,9189.0
+2155,EQ026,2025-05-29,Misalignment,Corrective,2.5,49097.0
+2156,EQ014,2025-05-29,Lubrication failure,Corrective,20.0,43698.0
+2157,EQ006,2025-05-29,Overheating,Corrective,2.0,62295.0
+2158,EQ005,2025-05-30,Bearing wear,Corrective,19.2,49389.0
+2159,EQ036,2025-05-30,Overheating,Corrective,9.3,109336.0
+2160,EQ027,2025-05-30,Misalignment,Corrective,10.9,13972.0
+2161,EQ023,2025-05-30,Electrical fault,Corrective,14.4,43585.0
+2162,EQ026,2025-05-30,Sensor fault,Corrective,9.0,57200.0
+2163,EQ023,2025-05-31,Overheating,Corrective,14.7,29472.0
+2164,EQ004,2025-05-31,Bearing wear,Preventive,1.1,10105.0
+2165,EQ011,2025-05-31,Lubrication failure,Corrective,4.6,36338.0
+2166,EQ013,2025-06-01,Bearing wear,Corrective,1.3,123314.0
+2167,EQ010,2025-06-02,Bearing wear,Corrective,13.7,27683.0
+2168,EQ018,2025-06-02,Lubrication failure,Corrective,9.0,53765.0
+2169,EQ021,2025-06-02,Lubrication failure,Corrective,2.6,55889.0
+2170,EQ036,2025-06-02,Overheating,Predictive,3.6,30078.0
+2171,EQ008,2025-06-02,Overheating,Corrective,28.0,38254.0
+2172,EQ017,2025-06-03,Bearing wear,Preventive,2.0,24086.0
+2173,EQ023,2025-06-03,Lubrication failure,Corrective,13.9,50527.0
+2174,EQ030,2025-06-03,Bearing wear,Corrective,5.0,80836.0
+2175,EQ031,2025-06-03,Misalignment,Predictive,2.1,3204.0
+2176,EQ005,2025-06-03,Overheating,Predictive,2.3,21942.0
+2177,EQ010,2025-06-04,Overheating,Predictive,3.6,11249.0
+2178,EQ025,2025-06-04,Electrical fault,Preventive,0.9,24401.0
+2179,EQ018,2025-06-04,Operator error,Corrective,2.6,36662.0
+2180,EQ035,2025-06-04,Lubrication failure,Corrective,13.3,26007.0
+2181,EQ034,2025-06-04,Lubrication failure,Corrective,6.7,31334.0
+2182,EQ020,2025-06-04,Lubrication failure,Corrective,8.5,98574.0
+2183,EQ023,2025-06-04,Lubrication failure,Corrective,8.8,54333.0
+2184,EQ033,2025-06-04,Lubrication failure,Preventive,1.1,40240.0
+2185,EQ014,2025-06-05,Bearing wear,Corrective,4.5,16742.0
+2186,EQ020,2025-06-05,Overheating,Preventive,1.1,26809.0
+2187,EQ009,2025-06-05,Overheating,Corrective,3.7,116847.0
+2188,EQ014,2025-06-05,Seal leakage,Preventive,3.0,26886.0
+2189,EQ005,2025-06-05,Bearing wear,Corrective,9.0,54866.0
+2190,EQ006,2025-06-06,Electrical fault,Preventive,3.7,10664.0
+2191,EQ018,2025-06-06,Bearing wear,Preventive,1.3,14998.0
+2192,EQ022,2025-06-06,Lubrication failure,Corrective,13.3,81853.0
+2193,EQ036,2025-06-06,Bearing wear,Preventive,2.8,10795.0
+2194,EQ036,2025-06-07,Lubrication failure,Corrective,3.3,77975.0
+2195,EQ021,2025-06-07,Bearing wear,Corrective,3.1,55718.0
+2196,EQ017,2025-06-07,Sensor fault,Corrective,16.8,18014.0
+2197,EQ005,2025-06-07,Bearing wear,Corrective,3.3,187136.0
+2198,EQ036,2025-06-07,Seal leakage,Corrective,3.9,19385.0
+2199,EQ020,2025-06-07,Bearing wear,Corrective,5.5,20283.0
+2200,EQ026,2025-06-07,Bearing wear,Preventive,1.4,6680.0
+2201,EQ001,2025-06-07,Overheating,Preventive,1.8,10976.0
+2202,EQ014,2025-06-08,Seal leakage,Corrective,0.4,103388.0
+2203,EQ027,2025-06-08,Electrical fault,Predictive,1.5,30104.0
+2204,EQ032,2025-06-08,Lubrication failure,Corrective,5.3,146573.0
+2205,EQ027,2025-06-08,Bearing wear,Corrective,5.1,32962.0
+2206,EQ023,2025-06-09,Overheating,Corrective,3.6,48837.0
+2207,EQ007,2025-06-09,Bearing wear,Predictive,1.4,13343.0
+2208,EQ018,2025-06-09,Bearing wear,Predictive,1.3,14172.0
+2209,EQ027,2025-06-09,Bearing wear,Corrective,3.1,27237.0
+2210,EQ032,2025-06-10,Overheating,Corrective,1.7,57041.0
+2211,EQ005,2025-06-10,Bearing wear,Preventive,1.2,22276.0
+2212,EQ034,2025-06-11,Overheating,Preventive,2.5,13671.0
+2213,EQ033,2025-06-11,Overheating,Preventive,3.2,6838.0
+2214,EQ032,2025-06-11,Overheating,Preventive,0.4,728.0
+2215,EQ027,2025-06-12,Overheating,Preventive,3.7,22678.0
+2216,EQ024,2025-06-12,Lubrication failure,Corrective,4.4,103279.0
+2217,EQ015,2025-06-12,Seal leakage,Corrective,6.7,28279.0
+2218,EQ020,2025-06-12,Bearing wear,Preventive,3.1,24100.0
+2219,EQ026,2025-06-13,Overheating,Corrective,21.4,40946.0
+2220,EQ007,2025-06-13,Lubrication failure,Preventive,1.1,32486.0
+2221,EQ013,2025-06-13,Bearing wear,Preventive,1.2,25624.0
+2222,EQ005,2025-06-13,Bearing wear,Predictive,1.5,12715.0
+2223,EQ018,2025-06-14,Operator error,Preventive,2.4,20843.0
+2224,EQ028,2025-06-14,Lubrication failure,Preventive,0.9,16348.0
+2225,EQ018,2025-06-14,Misalignment,Preventive,1.9,6482.0
+2226,EQ018,2025-06-15,Bearing wear,Corrective,9.3,42719.0
+2227,EQ028,2025-06-15,Overheating,Corrective,8.8,50179.0
+2228,EQ027,2025-06-15,Misalignment,Corrective,2.0,55754.0
+2229,EQ015,2025-06-15,Electrical fault,Predictive,5.9,21137.0
+2230,EQ002,2025-06-15,Bearing wear,Corrective,9.8,66247.0
+2231,EQ012,2025-06-15,Bearing wear,Preventive,2.8,14079.0
+2232,EQ007,2025-06-16,Misalignment,Corrective,12.0,4381.0
+2233,EQ005,2025-06-16,Bearing wear,Corrective,2.8,17421.0
+2234,EQ032,2025-06-16,Overheating,Corrective,5.9,73788.0
+2235,EQ022,2025-06-16,Overheating,Corrective,1.8,43176.0
+2236,EQ036,2025-06-16,Bearing wear,Corrective,8.8,45412.0
+2237,EQ005,2025-06-17,Bearing wear,Preventive,1.3,22441.0
+2238,EQ007,2025-06-17,Overheating,Preventive,2.9,37189.0
+2239,EQ030,2025-06-17,Overheating,Corrective,1.5,69051.0
+2240,EQ014,2025-06-17,Overheating,Corrective,1.3,90279.0
+2241,EQ028,2025-06-17,Bearing wear,Preventive,2.4,17000.0
+2242,EQ022,2025-06-18,Overheating,Preventive,1.4,10063.0
+2243,EQ001,2025-06-18,Bearing wear,Corrective,8.0,44834.0
+2244,EQ034,2025-06-18,Sensor fault,Predictive,3.4,16420.0
+2245,EQ009,2025-06-18,Operator error,Corrective,7.7,80243.0
+2246,EQ011,2025-06-18,Electrical fault,Corrective,3.7,187950.0
+2247,EQ005,2025-06-19,Bearing wear,Preventive,1.4,20679.0
+2248,EQ003,2025-06-19,Overheating,Predictive,6.3,7211.0
+2249,EQ031,2025-06-19,Bearing wear,Corrective,3.6,125941.0
+2250,EQ006,2025-06-20,Overheating,Corrective,8.8,57366.0
+2251,EQ011,2025-06-20,Bearing wear,Corrective,6.6,35688.0
+2252,EQ007,2025-06-22,Lubrication failure,Corrective,2.0,14855.0
+2253,EQ004,2025-06-22,Overheating,Corrective,11.6,82617.0
+2254,EQ020,2025-06-22,Overheating,Corrective,9.0,21413.0
+2255,EQ027,2025-06-22,Misalignment,Predictive,0.5,20601.0
+2256,EQ010,2025-06-23,Electrical fault,Preventive,2.0,11602.0
+2257,EQ020,2025-06-24,Misalignment,Corrective,4.9,9442.0
+2258,EQ021,2025-06-24,Electrical fault,Corrective,12.1,28962.0
+2259,EQ009,2025-06-25,Electrical fault,Corrective,2.5,31606.0
+2260,EQ018,2025-06-25,Lubrication failure,Preventive,2.0,10784.0
+2261,EQ005,2025-06-25,Overheating,Corrective,21.0,27675.0
+2262,EQ005,2025-06-25,Overheating,Preventive,0.4,24115.0
+2263,EQ005,2025-06-25,Lubrication failure,Preventive,3.0,34836.0
+2264,EQ027,2025-06-26,Seal leakage,Corrective,8.8,44733.0
+2265,EQ015,2025-06-26,Bearing wear,Preventive,1.9,28604.0
+2266,EQ007,2025-06-26,Lubrication failure,Predictive,0.2,10427.0
+2267,EQ033,2025-06-26,Misalignment,Preventive,5.7,29688.0
+2268,EQ022,2025-06-26,Bearing wear,Preventive,3.2,10547.0
+2269,EQ022,2025-06-27,Electrical fault,Corrective,9.3,35236.0
+2270,EQ005,2025-06-27,Overheating,Preventive,5.2,18632.0
+2271,EQ006,2025-06-27,Overheating,Corrective,4.8,39309.0
+2272,EQ021,2025-06-27,Lubrication failure,Corrective,2.5,42567.0
+2273,EQ023,2025-06-28,Overheating,Corrective,5.1,36726.0
+2274,EQ020,2025-06-28,Seal leakage,Corrective,6.7,38736.0
+2275,EQ028,2025-06-28,Overheating,Corrective,4.9,43160.0
+2276,EQ027,2025-06-28,Overheating,Corrective,5.7,14231.0
+2277,EQ032,2025-06-28,Bearing wear,Corrective,24.9,77659.0
+2278,EQ018,2025-06-28,Seal leakage,Preventive,1.6,52080.0
+2279,EQ018,2025-06-28,Electrical fault,Preventive,2.5,34224.0
+2280,EQ010,2025-06-28,Bearing wear,Corrective,3.9,48355.0
+2281,EQ013,2025-06-28,Bearing wear,Corrective,13.2,16429.0
+2282,EQ025,2025-06-29,Misalignment,Corrective,4.7,24381.0
+2283,EQ001,2025-06-29,Overheating,Corrective,1.4,90784.0
+2284,EQ005,2025-06-29,Misalignment,Predictive,1.3,10257.0
+2285,EQ003,2025-06-29,Bearing wear,Preventive,5.2,23561.0
+2286,EQ033,2025-06-29,Overheating,Preventive,9.3,16848.0
+2287,EQ015,2025-06-30,Bearing wear,Preventive,1.7,29770.0
+2288,EQ005,2025-07-01,Bearing wear,Predictive,1.5,14918.0
+2289,EQ011,2025-07-01,Misalignment,Predictive,3.3,33049.0
+2290,EQ034,2025-07-02,Lubrication failure,Preventive,1.7,9807.0
+2291,EQ032,2025-07-02,Electrical fault,Corrective,11.1,141163.0
+2292,EQ032,2025-07-02,Seal leakage,Corrective,13.3,10897.0
+2293,EQ032,2025-07-02,Sensor fault,Corrective,7.6,73109.0
+2294,EQ006,2025-07-02,Bearing wear,Corrective,13.7,37789.0
+2295,EQ016,2025-07-02,Overheating,Corrective,15.1,91426.0
+2296,EQ001,2025-07-02,Bearing wear,Preventive,1.7,4103.0
+2297,EQ026,2025-07-03,Misalignment,Corrective,21.0,56686.0
+2298,EQ010,2025-07-04,Electrical fault,Corrective,5.6,17419.0
+2299,EQ026,2025-07-04,Bearing wear,Corrective,10.5,96535.0
+2300,EQ034,2025-07-04,Electrical fault,Corrective,16.0,17398.0
+2301,EQ020,2025-07-05,Overheating,Preventive,4.2,5030.0
+2302,EQ032,2025-07-05,Lubrication failure,Corrective,9.0,110513.0
+2303,EQ026,2025-07-05,Overheating,Preventive,1.2,23703.0
+2304,EQ035,2025-07-05,Lubrication failure,Predictive,1.7,1950.0
+2305,EQ018,2025-07-06,Electrical fault,Corrective,6.7,50054.0
+2306,EQ009,2025-07-06,Electrical fault,Preventive,1.1,17898.0
+2307,EQ002,2025-07-06,Overheating,Corrective,10.3,39098.0
+2308,EQ036,2025-07-06,Bearing wear,Corrective,12.0,42685.0
+2309,EQ017,2025-07-06,Bearing wear,Corrective,6.5,50481.0
+2310,EQ004,2025-07-06,Bearing wear,Preventive,5.9,29693.0
+2311,EQ036,2025-07-06,Lubrication failure,Corrective,8.8,46765.0
+2312,EQ020,2025-07-06,Sensor fault,Corrective,6.0,58419.0
+2313,EQ007,2025-07-07,Misalignment,Corrective,7.6,63640.0
+2314,EQ003,2025-07-07,Lubrication failure,Corrective,15.8,33731.0
+2315,EQ009,2025-07-07,Overheating,Preventive,3.0,2428.0
+2316,EQ011,2025-07-07,Lubrication failure,Corrective,2.9,49316.0
+2317,EQ014,2025-07-07,Lubrication failure,Corrective,4.8,34937.0
+2318,EQ010,2025-07-08,Electrical fault,Corrective,10.5,64261.0
+2319,EQ029,2025-07-08,Lubrication failure,Corrective,2.6,24299.0
+2320,EQ032,2025-07-08,Overheating,Corrective,8.4,107207.0
+2321,EQ007,2025-07-09,Electrical fault,Corrective,15.6,65946.0
+2322,EQ016,2025-07-09,Lubrication failure,Preventive,7.6,33891.0
+2323,EQ006,2025-07-09,Overheating,Preventive,1.8,14713.0
+2324,EQ005,2025-07-09,Bearing wear,Corrective,6.6,120018.0
+2325,EQ011,2025-07-09,Bearing wear,Corrective,11.5,12169.0
+2326,EQ033,2025-07-09,Seal leakage,Corrective,14.0,112618.0
+2327,EQ034,2025-07-09,Bearing wear,Corrective,12.7,118690.0
+2328,EQ007,2025-07-09,Bearing wear,Corrective,13.0,105602.0
+2329,EQ015,2025-07-10,Seal leakage,Preventive,3.6,12115.0
+2330,EQ005,2025-07-10,Bearing wear,Preventive,2.7,18332.0
+2331,EQ023,2025-07-10,Lubrication failure,Corrective,2.3,20977.0
+2332,EQ013,2025-07-10,Lubrication failure,Predictive,3.5,10043.0
+2333,EQ005,2025-07-10,Bearing wear,Corrective,10.9,83935.0
+2334,EQ027,2025-07-10,Electrical fault,Preventive,1.3,9187.0
+2335,EQ027,2025-07-11,Overheating,Preventive,3.3,4483.0
+2336,EQ017,2025-07-11,Bearing wear,Preventive,1.1,13721.0
+2337,EQ006,2025-07-12,Bearing wear,Corrective,2.2,75133.0
+2338,EQ031,2025-07-12,Lubrication failure,Corrective,1.1,16629.0
+2339,EQ027,2025-07-12,Bearing wear,Corrective,7.0,63989.0
+2340,EQ007,2025-07-12,Electrical fault,Preventive,1.4,34357.0
+2341,EQ030,2025-07-12,Overheating,Predictive,4.5,14115.0
+2342,EQ008,2025-07-12,Bearing wear,Preventive,2.9,12506.0
+2343,EQ017,2025-07-13,Bearing wear,Preventive,4.6,6658.0
+2344,EQ015,2025-07-14,Misalignment,Corrective,9.5,50445.0
+2345,EQ007,2025-07-15,Bearing wear,Predictive,1.4,25840.0
+2346,EQ004,2025-07-15,Lubrication failure,Corrective,11.6,31098.0
+2347,EQ014,2025-07-16,Overheating,Predictive,1.5,17147.0
+2348,EQ007,2025-07-16,Misalignment,Corrective,6.5,47351.0
+2349,EQ032,2025-07-17,Overheating,Corrective,11.9,75340.0
+2350,EQ026,2025-07-17,Overheating,Corrective,10.3,92701.0
+2351,EQ014,2025-07-17,Bearing wear,Preventive,2.0,11296.0
+2352,EQ034,2025-07-17,Bearing wear,Corrective,7.7,19457.0
+2353,EQ003,2025-07-17,Bearing wear,Corrective,4.9,86168.0
+2354,EQ034,2025-07-18,Bearing wear,Preventive,0.9,11436.0
+2355,EQ017,2025-07-18,Bearing wear,Corrective,2.4,45508.0
+2356,EQ020,2025-07-18,Misalignment,Corrective,3.5,110824.0
+2357,EQ033,2025-07-18,Operator error,Preventive,1.3,13376.0
+2358,EQ010,2025-07-18,Overheating,Corrective,9.9,54178.0
+2359,EQ031,2025-07-18,Lubrication failure,Corrective,4.7,45072.0
+2360,EQ001,2025-07-19,Overheating,Predictive,5.6,10204.0
+2361,EQ010,2025-07-20,Lubrication failure,Corrective,12.6,29198.0
+2362,EQ009,2025-07-20,Overheating,Preventive,0.8,17651.0
+2363,EQ005,2025-07-20,Bearing wear,Preventive,3.0,12918.0
+2364,EQ018,2025-07-20,Bearing wear,Corrective,0.5,58906.0
+2365,EQ021,2025-07-21,Operator error,Corrective,19.1,44233.0
+2366,EQ004,2025-07-21,Overheating,Preventive,5.1,29977.0
+2367,EQ005,2025-07-22,Bearing wear,Corrective,3.1,88092.0
+2368,EQ005,2025-07-22,Bearing wear,Preventive,3.5,6902.0
+2369,EQ029,2025-07-22,Electrical fault,Corrective,8.8,55942.0
+2370,EQ001,2025-07-22,Lubrication failure,Corrective,3.9,49063.0
+2371,EQ032,2025-07-22,Lubrication failure,Preventive,7.1,13317.0
+2372,EQ017,2025-07-23,Electrical fault,Preventive,7.5,14635.0
+2373,EQ009,2025-07-24,Overheating,Predictive,0.1,5841.0
+2374,EQ001,2025-07-24,Lubrication failure,Preventive,4.5,2521.0
+2375,EQ010,2025-07-24,Bearing wear,Preventive,3.1,28263.0
+2376,EQ004,2025-07-25,Lubrication failure,Preventive,2.0,12283.0
+2377,EQ029,2025-07-25,Seal leakage,Corrective,3.2,20630.0
+2378,EQ023,2025-07-25,Lubrication failure,Preventive,2.2,10995.0
+2379,EQ017,2025-07-25,Misalignment,Corrective,9.2,69391.0
+2380,EQ021,2025-07-25,Lubrication failure,Predictive,2.4,9173.0
+2381,EQ018,2025-07-26,Lubrication failure,Corrective,7.8,74497.0
+2382,EQ007,2025-07-26,Seal leakage,Corrective,4.2,141876.0
+2383,EQ027,2025-07-27,Overheating,Preventive,6.2,35147.0
+2384,EQ032,2025-07-27,Lubrication failure,Preventive,3.3,18778.0
+2385,EQ036,2025-07-27,Overheating,Corrective,11.6,65055.0
+2386,EQ018,2025-07-28,Misalignment,Preventive,1.1,7005.0
+2387,EQ005,2025-07-28,Bearing wear,Corrective,11.4,36218.0
+2388,EQ005,2025-07-28,Bearing wear,Predictive,0.9,24507.0
+2389,EQ025,2025-07-29,Seal leakage,Corrective,6.7,50550.0
+2390,EQ032,2025-07-29,Electrical fault,Corrective,22.2,108743.0
+2391,EQ005,2025-07-29,Bearing wear,Corrective,4.0,31667.0
+2392,EQ005,2025-07-29,Bearing wear,Corrective,8.1,24429.0
+2393,EQ033,2025-07-29,Electrical fault,Corrective,3.6,67563.0
+2394,EQ027,2025-07-30,Overheating,Corrective,15.6,31932.0
+2395,EQ023,2025-07-30,Electrical fault,Preventive,1.2,12239.0
+2396,EQ021,2025-07-30,Bearing wear,Corrective,8.3,36981.0
+2397,EQ010,2025-07-30,Overheating,Corrective,13.5,65102.0
+2398,EQ009,2025-07-30,Overheating,Predictive,1.1,16687.0
+2399,EQ023,2025-07-30,Electrical fault,Corrective,1.8,65075.0
+2400,EQ017,2025-07-31,Bearing wear,Preventive,4.2,15907.0
+2401,EQ030,2025-07-31,Lubrication failure,Corrective,3.1,86033.0
+2402,EQ031,2025-07-31,Bearing wear,Preventive,0.1,19662.0
+2403,EQ017,2025-07-31,Lubrication failure,Corrective,3.0,38720.0
+2404,EQ029,2025-07-31,Overheating,Corrective,0.3,81245.0
+2405,EQ005,2025-07-31,Lubrication failure,Preventive,6.8,8414.0
+2406,EQ022,2025-07-31,Overheating,Preventive,1.5,23335.0
+2407,EQ009,2025-08-01,Bearing wear,Corrective,3.9,79980.0
+2408,EQ005,2025-08-01,Bearing wear,Preventive,3.9,6490.0
+2409,EQ005,2025-08-01,Bearing wear,Predictive,2.4,14074.0
+2410,EQ036,2025-08-01,Bearing wear,Corrective,0.4,20181.0
+2411,EQ007,2025-08-01,Bearing wear,Corrective,4.8,96424.0
+2412,EQ004,2025-08-02,Lubrication failure,Corrective,6.2,36010.0
+2413,EQ029,2025-08-02,Bearing wear,Corrective,11.1,12993.0
+2414,EQ005,2025-08-02,Operator error,Preventive,8.3,7945.0
+2415,EQ020,2025-08-02,Misalignment,Predictive,2.1,3583.0
+2416,EQ011,2025-08-03,Bearing wear,Preventive,0.5,3819.0
+2417,EQ005,2025-08-03,Bearing wear,Corrective,5.2,85388.0
+2418,EQ001,2025-08-03,Operator error,Corrective,28.1,40891.0
+2419,EQ010,2025-08-03,Lubrication failure,Preventive,1.3,19522.0
+2420,EQ036,2025-08-03,Overheating,Corrective,14.5,31885.0
+2421,EQ005,2025-08-03,Bearing wear,Preventive,4.5,53680.0
+2422,EQ027,2025-08-04,Seal leakage,Corrective,2.4,52459.0
+2423,EQ018,2025-08-04,Sensor fault,Preventive,3.3,11870.0
+2424,EQ018,2025-08-05,Lubrication failure,Preventive,4.6,14786.0
+2425,EQ010,2025-08-05,Bearing wear,Predictive,3.2,13240.0
+2426,EQ005,2025-08-05,Bearing wear,Corrective,4.4,32646.0
+2427,EQ020,2025-08-05,Lubrication failure,Corrective,20.9,49066.0
+2428,EQ007,2025-08-05,Lubrication failure,Preventive,8.2,16602.0
+2429,EQ005,2025-08-05,Bearing wear,Corrective,5.7,47162.0
+2430,EQ007,2025-08-05,Lubrication failure,Corrective,5.1,61636.0
+2431,EQ030,2025-08-05,Lubrication failure,Corrective,19.6,28035.0
+2432,EQ007,2025-08-06,Bearing wear,Corrective,7.4,41333.0
+2433,EQ005,2025-08-06,Bearing wear,Predictive,0.9,26735.0
+2434,EQ020,2025-08-06,Lubrication failure,Preventive,1.8,18660.0
+2435,EQ005,2025-08-06,Bearing wear,Corrective,6.5,51606.0
+2436,EQ005,2025-08-07,Lubrication failure,Corrective,2.9,110490.0
+2437,EQ005,2025-08-07,Bearing wear,Corrective,3.0,62069.0
+2438,EQ005,2025-08-07,Bearing wear,Corrective,15.1,139506.0
+2439,EQ005,2025-08-07,Bearing wear,Corrective,5.0,72407.0
+2440,EQ030,2025-08-07,Sensor fault,Corrective,19.9,78237.0
+2441,EQ005,2025-08-07,Bearing wear,Preventive,3.3,7396.0
+2442,EQ029,2025-08-08,Electrical fault,Preventive,4.7,21580.0
+2443,EQ033,2025-08-08,Electrical fault,Preventive,7.1,18998.0
+2444,EQ021,2025-08-08,Bearing wear,Predictive,1.2,46078.0
+2445,EQ001,2025-08-08,Seal leakage,Corrective,6.5,29946.0
+2446,EQ018,2025-08-08,Seal leakage,Corrective,1.9,24167.0
+2447,EQ005,2025-08-09,Bearing wear,Predictive,2.8,3341.0
+2448,EQ005,2025-08-09,Bearing wear,Corrective,3.0,23440.0
+2449,EQ009,2025-08-09,Lubrication failure,Preventive,0.7,10005.0
+2450,EQ006,2025-08-09,Bearing wear,Corrective,6.1,9464.0
+2451,EQ026,2025-08-10,Overheating,Predictive,1.0,15716.0
+2452,EQ005,2025-08-10,Lubrication failure,Corrective,6.3,46619.0
+2453,EQ028,2025-08-10,Overheating,Corrective,9.8,8724.0
+2454,EQ036,2025-08-10,Bearing wear,Corrective,15.7,21609.0
+2455,EQ018,2025-08-10,Lubrication failure,Corrective,8.8,53452.0
+2456,EQ018,2025-08-11,Lubrication failure,Corrective,1.3,100548.0
+2457,EQ029,2025-08-11,Electrical fault,Preventive,0.4,11481.0
+2458,EQ005,2025-08-11,Bearing wear,Corrective,15.7,46692.0
+2459,EQ028,2025-08-11,Operator error,Preventive,5.0,21648.0
+2460,EQ036,2025-08-11,Seal leakage,Preventive,3.3,4157.0
+2461,EQ018,2025-08-11,Misalignment,Preventive,0.8,21994.0
+2462,EQ021,2025-08-11,Lubrication failure,Corrective,8.9,65577.0
+2463,EQ018,2025-08-12,Bearing wear,Corrective,1.6,102583.0
+2464,EQ033,2025-08-12,Bearing wear,Corrective,13.5,57247.0
+2465,EQ031,2025-08-12,Bearing wear,Corrective,2.0,55961.0
+2466,EQ021,2025-08-12,Lubrication failure,Preventive,3.2,16517.0
+2467,EQ019,2025-08-13,Bearing wear,Predictive,2.1,23404.0
+2468,EQ030,2025-08-13,Bearing wear,Corrective,9.9,25550.0
+2469,EQ013,2025-08-14,Bearing wear,Corrective,11.0,37215.0
+2470,EQ033,2025-08-14,Misalignment,Preventive,4.4,52289.0
+2471,EQ031,2025-08-14,Overheating,Corrective,4.0,82458.0
+2472,EQ016,2025-08-14,Bearing wear,Corrective,5.4,46470.0
+2473,EQ033,2025-08-14,Lubrication failure,Preventive,0.6,10626.0
+2474,EQ001,2025-08-14,Lubrication failure,Predictive,3.4,29231.0
+2475,EQ018,2025-08-15,Electrical fault,Corrective,6.8,19850.0
+2476,EQ030,2025-08-15,Lubrication failure,Corrective,13.8,31789.0
+2477,EQ034,2025-08-15,Overheating,Preventive,0.7,12561.0
+2478,EQ036,2025-08-15,Misalignment,Predictive,1.7,17144.0
+2479,EQ034,2025-08-15,Electrical fault,Corrective,8.1,33101.0
+2480,EQ011,2025-08-15,Lubrication failure,Corrective,1.7,31181.0
+2481,EQ005,2025-08-16,Bearing wear,Corrective,13.5,85112.0
+2482,EQ026,2025-08-16,Bearing wear,Corrective,8.6,66847.0
+2483,EQ008,2025-08-16,Seal leakage,Corrective,22.8,12759.0
+2484,EQ004,2025-08-16,Electrical fault,Corrective,8.8,17982.0
+2485,EQ007,2025-08-16,Electrical fault,Preventive,1.4,9802.0
+2486,EQ005,2025-08-16,Bearing wear,Predictive,0.9,4577.0
+2487,EQ004,2025-08-16,Electrical fault,Preventive,4.6,24178.0
+2488,EQ036,2025-08-17,Misalignment,Corrective,5.0,56903.0
+2489,EQ033,2025-08-18,Bearing wear,Corrective,2.8,21898.0
+2490,EQ006,2025-08-18,Electrical fault,Corrective,0.3,41766.0
+2491,EQ005,2025-08-18,Bearing wear,Preventive,6.4,21858.0
+2492,EQ009,2025-08-18,Misalignment,Corrective,3.9,81684.0
+2493,EQ022,2025-08-18,Seal leakage,Preventive,1.9,10765.0
+2494,EQ020,2025-08-18,Overheating,Corrective,4.2,34599.0
+2495,EQ005,2025-08-18,Bearing wear,Predictive,1.0,43344.0
+2496,EQ034,2025-08-18,Bearing wear,Corrective,2.2,23184.0
+2497,EQ036,2025-08-18,Overheating,Predictive,1.0,10539.0
+2498,EQ004,2025-08-19,Lubrication failure,Preventive,0.7,13564.0
+2499,EQ001,2025-08-19,Lubrication failure,Preventive,2.1,12798.0
+2500,EQ022,2025-08-19,Overheating,Corrective,4.1,13041.0
+2501,EQ005,2025-08-19,Bearing wear,Corrective,16.5,16711.0
+2502,EQ005,2025-08-20,Misalignment,Predictive,3.7,22206.0
+2503,EQ007,2025-08-20,Bearing wear,Corrective,5.7,79485.0
+2504,EQ004,2025-08-21,Seal leakage,Corrective,8.1,118557.0
+2505,EQ031,2025-08-21,Seal leakage,Preventive,0.6,25224.0
+2506,EQ021,2025-08-21,Bearing wear,Corrective,2.1,21031.0
+2507,EQ022,2025-08-21,Overheating,Corrective,6.8,19371.0
+2508,EQ009,2025-08-21,Electrical fault,Corrective,1.5,161795.0
+2509,EQ022,2025-08-21,Overheating,Corrective,1.0,36707.0
+2510,EQ010,2025-08-21,Bearing wear,Corrective,16.6,30068.0
+2511,EQ034,2025-08-21,Lubrication failure,Preventive,2.5,6930.0
+2512,EQ026,2025-08-22,Electrical fault,Preventive,0.6,12614.0
+2513,EQ036,2025-08-22,Misalignment,Corrective,3.4,40572.0
+2514,EQ021,2025-08-22,Electrical fault,Corrective,16.2,21181.0
+2515,EQ030,2025-08-22,Bearing wear,Corrective,16.6,14197.0
+2516,EQ007,2025-08-22,Lubrication failure,Corrective,5.3,29972.0
+2517,EQ032,2025-08-23,Overheating,Corrective,5.8,69255.0
+2518,EQ031,2025-08-24,Bearing wear,Corrective,12.5,38095.0
+2519,EQ034,2025-08-24,Bearing wear,Corrective,3.4,62763.0
+2520,EQ034,2025-08-24,Misalignment,Corrective,9.7,19787.0
+2521,EQ023,2025-08-24,Electrical fault,Corrective,7.4,27943.0
+2522,EQ026,2025-08-25,Overheating,Corrective,1.3,66744.0
+2523,EQ005,2025-08-26,Bearing wear,Preventive,2.3,29967.0
+2524,EQ016,2025-08-26,Lubrication failure,Preventive,3.7,28864.0
+2525,EQ021,2025-08-26,Bearing wear,Corrective,10.2,43558.0
+2526,EQ005,2025-08-26,Lubrication failure,Corrective,4.7,27531.0
+2527,EQ001,2025-08-27,Misalignment,Corrective,6.5,40405.0
+2528,EQ021,2025-08-27,Bearing wear,Corrective,7.2,38908.0
+2529,EQ027,2025-08-27,Overheating,Corrective,2.6,33927.0
+2530,EQ013,2025-08-27,Lubrication failure,Corrective,1.2,46452.0
+2531,EQ020,2025-08-27,Overheating,Corrective,1.6,36480.0
+2532,EQ034,2025-08-27,Lubrication failure,Preventive,1.5,64318.0
+2533,EQ032,2025-08-27,Electrical fault,Corrective,8.4,80903.0
+2534,EQ033,2025-08-29,Overheating,Corrective,4.4,35503.0
+2535,EQ008,2025-08-29,Misalignment,Preventive,2.8,16715.0
+2536,EQ003,2025-08-29,Lubrication failure,Corrective,5.4,27503.0
+2537,EQ034,2025-08-30,Bearing wear,Corrective,12.1,65112.0
+2538,EQ032,2025-08-30,Lubrication failure,Preventive,3.2,12451.0
+2539,EQ033,2025-08-31,Bearing wear,Predictive,3.1,18753.0
+2540,EQ003,2025-09-01,Lubrication failure,Corrective,5.9,72443.0
+2541,EQ010,2025-09-01,Bearing wear,Corrective,19.1,38330.0
+2542,EQ001,2025-09-02,Bearing wear,Preventive,1.6,23166.0
+2543,EQ013,2025-09-02,Lubrication failure,Predictive,2.2,34777.0
+2544,EQ018,2025-09-02,Overheating,Predictive,2.5,8899.0
+2545,EQ011,2025-09-02,Lubrication failure,Corrective,12.8,13319.0
+2546,EQ032,2025-09-03,Lubrication failure,Preventive,1.9,19005.0
+2547,EQ005,2025-09-03,Bearing wear,Corrective,3.2,58781.0
+2548,EQ033,2025-09-03,Bearing wear,Preventive,8.7,19147.0
+2549,EQ005,2025-09-04,Bearing wear,Predictive,1.2,16290.0
+2550,EQ018,2025-09-05,Lubrication failure,Predictive,1.5,15651.0
+2551,EQ020,2025-09-05,Lubrication failure,Corrective,1.0,47858.0
+2552,EQ016,2025-09-05,Operator error,Corrective,1.4,43718.0
+2553,EQ012,2025-09-05,Electrical fault,Preventive,1.1,4506.0
+2554,EQ005,2025-09-05,Lubrication failure,Preventive,0.2,13863.0
+2555,EQ003,2025-09-05,Bearing wear,Predictive,3.0,18785.0
+2556,EQ005,2025-09-05,Bearing wear,Corrective,10.7,36195.0
+2557,EQ026,2025-09-06,Overheating,Predictive,2.1,13059.0
+2558,EQ009,2025-09-06,Bearing wear,Preventive,1.1,18629.0
+2559,EQ023,2025-09-06,Bearing wear,Corrective,19.7,68077.0
+2560,EQ034,2025-09-06,Lubrication failure,Preventive,2.6,13126.0
+2561,EQ017,2025-09-07,Overheating,Corrective,12.0,23858.0
+2562,EQ005,2025-09-07,Lubrication failure,Corrective,14.1,48804.0
+2563,EQ005,2025-09-07,Bearing wear,Corrective,8.2,38772.0
+2564,EQ032,2025-09-07,Seal leakage,Corrective,8.3,22259.0
+2565,EQ027,2025-09-07,Overheating,Predictive,1.4,3025.0
+2566,EQ020,2025-09-09,Overheating,Preventive,1.8,8250.0
+2567,EQ011,2025-09-09,Bearing wear,Corrective,23.1,18397.0
+2568,EQ009,2025-09-09,Lubrication failure,Preventive,3.5,16162.0
+2569,EQ015,2025-09-10,Seal leakage,Corrective,2.6,76613.0
+2570,EQ016,2025-09-10,Bearing wear,Preventive,1.9,20057.0
+2571,EQ005,2025-09-10,Bearing wear,Preventive,1.6,66702.0
+2572,EQ036,2025-09-10,Lubrication failure,Preventive,6.9,24414.0
+2573,EQ010,2025-09-10,Lubrication failure,Preventive,2.0,33182.0
+2574,EQ023,2025-09-11,Bearing wear,Predictive,2.3,12273.0
+2575,EQ020,2025-09-11,Lubrication failure,Corrective,2.0,69741.0
+2576,EQ026,2025-09-11,Bearing wear,Corrective,7.2,33756.0
+2577,EQ005,2025-09-12,Bearing wear,Preventive,1.7,12343.0
+2578,EQ030,2025-09-12,Lubrication failure,Corrective,3.0,75608.0
+2579,EQ018,2025-09-12,Bearing wear,Preventive,1.5,2648.0
+2580,EQ021,2025-09-12,Electrical fault,Corrective,4.2,78721.0
+2581,EQ005,2025-09-12,Electrical fault,Corrective,3.2,125559.0
+2582,EQ036,2025-09-12,Bearing wear,Predictive,0.4,15185.0
+2583,EQ014,2025-09-13,Sensor fault,Corrective,8.2,44308.0
+2584,EQ025,2025-09-13,Electrical fault,Corrective,5.6,41107.0
+2585,EQ001,2025-09-13,Lubrication failure,Corrective,15.2,73351.0
+2586,EQ004,2025-09-13,Seal leakage,Predictive,2.1,19972.0
+2587,EQ033,2025-09-13,Lubrication failure,Corrective,3.0,17653.0
+2588,EQ036,2025-09-14,Bearing wear,Corrective,8.7,83038.0
+2589,EQ004,2025-09-14,Lubrication failure,Corrective,6.2,74457.0
+2590,EQ036,2025-09-14,Bearing wear,Corrective,4.3,100119.0
+2591,EQ030,2025-09-15,Bearing wear,Corrective,1.7,101235.0
+2592,EQ002,2025-09-15,Bearing wear,Corrective,1.0,10128.0
+2593,EQ033,2025-09-15,Electrical fault,Corrective,3.1,17501.0
+2594,EQ030,2025-09-16,Misalignment,Corrective,4.9,67308.0
+2595,EQ003,2025-09-16,Bearing wear,Corrective,3.8,26476.0
+2596,EQ005,2025-09-16,Bearing wear,Corrective,10.6,38519.0
+2597,EQ005,2025-09-16,Bearing wear,Preventive,1.5,49832.0
+2598,EQ010,2025-09-17,Electrical fault,Preventive,2.9,13044.0
+2599,EQ032,2025-09-17,Misalignment,Preventive,2.5,7507.0
+2600,EQ017,2025-09-17,Electrical fault,Corrective,7.8,30814.0
+2601,EQ005,2025-09-17,Bearing wear,Corrective,17.7,89528.0
+2602,EQ032,2025-09-18,Electrical fault,Preventive,4.6,23885.0
+2603,EQ032,2025-09-18,Seal leakage,Corrective,9.1,60809.0
+2604,EQ021,2025-09-18,Seal leakage,Preventive,1.1,32487.0
+2605,EQ013,2025-09-19,Operator error,Corrective,2.4,52128.0
+2606,EQ016,2025-09-19,Misalignment,Preventive,0.4,14026.0
+2607,EQ023,2025-09-19,Lubrication failure,Corrective,2.9,36602.0
+2608,EQ011,2025-09-19,Sensor fault,Corrective,3.5,58587.0
+2609,EQ021,2025-09-19,Operator error,Corrective,10.2,36917.0
+2610,EQ003,2025-09-20,Bearing wear,Preventive,0.8,37033.0
+2611,EQ023,2025-09-20,Bearing wear,Predictive,5.7,11545.0
+2612,EQ013,2025-09-20,Seal leakage,Corrective,6.0,30712.0
+2613,EQ033,2025-09-21,Misalignment,Corrective,14.0,32600.0
+2614,EQ005,2025-09-21,Bearing wear,Corrective,4.6,55433.0
+2615,EQ022,2025-09-21,Misalignment,Preventive,7.9,5908.0
+2616,EQ032,2025-09-21,Lubrication failure,Predictive,1.8,10385.0
+2617,EQ031,2025-09-22,Electrical fault,Corrective,7.4,92891.0
+2618,EQ013,2025-09-22,Bearing wear,Preventive,7.7,5565.0
+2619,EQ030,2025-09-22,Electrical fault,Corrective,9.9,63450.0
+2620,EQ021,2025-09-22,Seal leakage,Predictive,1.4,3621.0
+2621,EQ014,2025-09-23,Seal leakage,Predictive,3.0,4621.0
+2622,EQ034,2025-09-23,Misalignment,Corrective,7.2,26515.0
+2623,EQ034,2025-09-23,Seal leakage,Corrective,11.9,10755.0
+2624,EQ027,2025-09-23,Overheating,Corrective,22.9,10416.0
+2625,EQ029,2025-09-23,Lubrication failure,Preventive,1.9,20697.0
+2626,EQ018,2025-09-23,Bearing wear,Corrective,6.0,20363.0
+2627,EQ014,2025-09-23,Electrical fault,Preventive,0.3,22067.0
+2628,EQ017,2025-09-24,Electrical fault,Corrective,5.0,77965.0
+2629,EQ018,2025-09-24,Lubrication failure,Corrective,27.4,38885.0
+2630,EQ003,2025-09-24,Bearing wear,Corrective,8.0,73747.0
+2631,EQ022,2025-09-24,Seal leakage,Corrective,2.4,85711.0
+2632,EQ033,2025-09-25,Overheating,Corrective,2.8,57840.0
+2633,EQ008,2025-09-25,Misalignment,Preventive,4.5,14028.0
+2634,EQ004,2025-09-25,Overheating,Corrective,13.2,48216.0
+2635,EQ027,2025-09-25,Overheating,Corrective,5.6,30447.0
+2636,EQ006,2025-09-25,Bearing wear,Preventive,3.8,39633.0
+2637,EQ008,2025-09-25,Seal leakage,Corrective,2.1,31387.0
+2638,EQ007,2025-09-25,Operator error,Corrective,10.1,51040.0
+2639,EQ033,2025-09-26,Lubrication failure,Preventive,3.3,13812.0
+2640,EQ009,2025-09-26,Electrical fault,Preventive,2.2,21511.0
+2641,EQ027,2025-09-26,Misalignment,Preventive,2.2,10845.0
+2642,EQ005,2025-09-27,Operator error,Corrective,13.2,78818.0
+2643,EQ009,2025-09-28,Electrical fault,Corrective,14.7,78328.0
+2644,EQ028,2025-09-28,Electrical fault,Preventive,2.2,15806.0
+2645,EQ019,2025-09-28,Bearing wear,Corrective,17.6,48630.0
+2646,EQ009,2025-09-29,Electrical fault,Corrective,5.7,33094.0
+2647,EQ001,2025-09-30,Bearing wear,Predictive,0.1,10361.0
+2648,EQ029,2025-09-30,Electrical fault,Predictive,1.2,13911.0
+2649,EQ019,2025-10-01,Lubrication failure,Corrective,14.9,58002.0
+2650,EQ027,2025-10-01,Bearing wear,Corrective,5.9,18618.0
+2651,EQ036,2025-10-01,Lubrication failure,Predictive,2.2,7212.0
+2652,EQ023,2025-10-01,Electrical fault,Corrective,5.5,36463.0
+2653,EQ004,2025-10-02,Lubrication failure,Corrective,6.4,92460.0
+2654,EQ030,2025-10-02,Sensor fault,Preventive,4.2,21214.0
+2655,EQ011,2025-10-02,Lubrication failure,Predictive,1.4,16085.0
+2656,EQ019,2025-10-02,Seal leakage,Corrective,8.9,58795.0
+2657,EQ005,2025-10-02,Bearing wear,Corrective,10.1,40477.0
+2658,EQ024,2025-10-02,Bearing wear,Preventive,2.1,14841.0
+2659,EQ016,2025-10-03,Overheating,Preventive,1.1,3839.0
+2660,EQ036,2025-10-03,Sensor fault,Corrective,5.0,21449.0
+2661,EQ036,2025-10-03,Electrical fault,Corrective,10.6,36045.0
+2662,EQ011,2025-10-03,Misalignment,Corrective,0.2,37470.0
+2663,EQ002,2025-10-03,Bearing wear,Preventive,3.1,19274.0
+2664,EQ036,2025-10-03,Electrical fault,Corrective,14.4,57028.0
+2665,EQ001,2025-10-03,Sensor fault,Corrective,8.5,38829.0
+2666,EQ001,2025-10-04,Bearing wear,Preventive,2.8,32191.0
+2667,EQ010,2025-10-04,Lubrication failure,Corrective,3.9,64612.0
+2668,EQ005,2025-10-04,Bearing wear,Preventive,3.4,13696.0
+2669,EQ029,2025-10-04,Electrical fault,Corrective,6.3,38105.0
+2670,EQ036,2025-10-05,Electrical fault,Predictive,1.0,19522.0
+2671,EQ014,2025-10-05,Seal leakage,Corrective,1.9,64191.0
+2672,EQ005,2025-10-05,Bearing wear,Corrective,17.2,37589.0
+2673,EQ007,2025-10-05,Electrical fault,Predictive,5.0,4995.0
+2674,EQ004,2025-10-05,Seal leakage,Corrective,7.1,51153.0
+2675,EQ020,2025-10-05,Electrical fault,Corrective,12.1,55924.0
+2676,EQ032,2025-10-05,Bearing wear,Preventive,0.8,18483.0
+2677,EQ033,2025-10-06,Sensor fault,Preventive,1.1,9316.0
+2678,EQ036,2025-10-06,Operator error,Corrective,0.7,66965.0
+2679,EQ010,2025-10-06,Overheating,Preventive,0.1,31514.0
+2680,EQ001,2025-10-06,Electrical fault,Preventive,1.1,51908.0
+2681,EQ005,2025-10-06,Bearing wear,Corrective,8.5,52446.0
+2682,EQ007,2025-10-06,Seal leakage,Corrective,3.3,51516.0
+2683,EQ008,2025-10-06,Overheating,Corrective,14.4,34939.0
+2684,EQ007,2025-10-07,Bearing wear,Corrective,14.0,124742.0
+2685,EQ021,2025-10-07,Lubrication failure,Preventive,3.6,14296.0
+2686,EQ011,2025-10-07,Overheating,Corrective,9.0,54447.0
+2687,EQ004,2025-10-08,Operator error,Corrective,8.4,91646.0
+2688,EQ024,2025-10-08,Bearing wear,Corrective,7.1,70604.0
+2689,EQ003,2025-10-09,Bearing wear,Corrective,5.0,66014.0
+2690,EQ005,2025-10-09,Sensor fault,Preventive,0.7,4443.0
+2691,EQ029,2025-10-09,Bearing wear,Preventive,0.6,15244.0
+2692,EQ004,2025-10-09,Lubrication failure,Preventive,2.2,12494.0
+2693,EQ002,2025-10-10,Lubrication failure,Corrective,13.5,44860.0
+2694,EQ031,2025-10-10,Operator error,Corrective,2.6,60839.0
+2695,EQ020,2025-10-10,Misalignment,Corrective,1.9,98679.0
+2696,EQ004,2025-10-10,Overheating,Corrective,13.1,56184.0
+2697,EQ036,2025-10-10,Lubrication failure,Corrective,15.2,19772.0
+2698,EQ023,2025-10-10,Bearing wear,Corrective,9.1,64311.0
+2699,EQ022,2025-10-10,Bearing wear,Corrective,2.2,133104.0
+2700,EQ001,2025-10-11,Bearing wear,Corrective,3.0,43707.0
+2701,EQ023,2025-10-11,Seal leakage,Preventive,2.0,8522.0
+2702,EQ012,2025-10-11,Overheating,Corrective,2.8,18132.0
+2703,EQ028,2025-10-11,Lubrication failure,Corrective,6.8,16175.0
+2704,EQ026,2025-10-12,Bearing wear,Preventive,4.2,28606.0
+2705,EQ033,2025-10-12,Bearing wear,Corrective,3.9,24677.0
+2706,EQ005,2025-10-13,Bearing wear,Corrective,16.5,35466.0
+2707,EQ036,2025-10-13,Bearing wear,Predictive,1.5,15501.0
+2708,EQ010,2025-10-13,Bearing wear,Corrective,2.8,70858.0
+2709,EQ016,2025-10-13,Lubrication failure,Corrective,11.9,68338.0
+2710,EQ001,2025-10-15,Bearing wear,Corrective,8.2,43189.0
+2711,EQ012,2025-10-15,Bearing wear,Corrective,7.7,81465.0
+2712,EQ017,2025-10-15,Bearing wear,Corrective,0.7,15511.0
+2713,EQ011,2025-10-15,Overheating,Corrective,7.0,28096.0
+2714,EQ032,2025-10-15,Bearing wear,Corrective,9.7,178160.0
+2715,EQ036,2025-10-15,Bearing wear,Corrective,10.8,87918.0
+2716,EQ020,2025-10-16,Seal leakage,Corrective,13.4,46105.0
+2717,EQ001,2025-10-16,Misalignment,Corrective,10.7,19329.0
+2718,EQ017,2025-10-16,Bearing wear,Corrective,5.7,43023.0
+2719,EQ031,2025-10-17,Overheating,Preventive,2.0,18895.0
+2720,EQ020,2025-10-17,Bearing wear,Corrective,19.8,177242.0
+2721,EQ008,2025-10-17,Bearing wear,Preventive,2.7,10555.0
+2722,EQ003,2025-10-18,Sensor fault,Corrective,6.5,17851.0
+2723,EQ005,2025-10-18,Bearing wear,Corrective,3.5,43343.0
+2724,EQ009,2025-10-18,Bearing wear,Corrective,15.2,47440.0
+2725,EQ004,2025-10-18,Overheating,Predictive,0.3,3262.0
+2726,EQ032,2025-10-19,Bearing wear,Corrective,1.3,74517.0
+2727,EQ027,2025-10-19,Lubrication failure,Preventive,0.8,18483.0
+2728,EQ011,2025-10-19,Electrical fault,Preventive,0.7,15526.0
+2729,EQ021,2025-10-20,Bearing wear,Corrective,3.4,71021.0
+2730,EQ020,2025-10-20,Overheating,Preventive,3.8,21521.0
+2731,EQ015,2025-10-20,Electrical fault,Corrective,6.9,60704.0
+2732,EQ007,2025-10-20,Sensor fault,Corrective,4.2,37843.0
+2733,EQ005,2025-10-20,Lubrication failure,Preventive,4.7,6339.0
+2734,EQ007,2025-10-20,Bearing wear,Predictive,1.7,14040.0
+2735,EQ022,2025-10-20,Bearing wear,Preventive,1.7,34550.0
+2736,EQ030,2025-10-21,Lubrication failure,Corrective,4.5,90333.0
+2737,EQ032,2025-10-21,Overheating,Corrective,10.1,99966.0
+2738,EQ007,2025-10-21,Bearing wear,Preventive,3.7,17024.0
+2739,EQ001,2025-10-22,Overheating,Corrective,5.2,42520.0
+2740,EQ036,2025-10-22,Misalignment,Corrective,10.6,47947.0
+2741,EQ027,2025-10-22,Seal leakage,Preventive,2.4,12282.0
+2742,EQ010,2025-10-22,Overheating,Preventive,2.7,13347.0
+2743,EQ029,2025-10-22,Bearing wear,Predictive,0.2,17550.0
+2744,EQ020,2025-10-23,Lubrication failure,Corrective,4.0,99910.0
+2745,EQ023,2025-10-23,Overheating,Corrective,17.2,34973.0
+2746,EQ009,2025-10-23,Bearing wear,Corrective,3.9,35688.0
+2747,EQ001,2025-10-24,Overheating,Preventive,3.1,9816.0
+2748,EQ021,2025-10-24,Overheating,Corrective,9.4,23556.0
+2749,EQ020,2025-10-24,Bearing wear,Corrective,2.8,92149.0
+2750,EQ020,2025-10-24,Bearing wear,Preventive,1.7,13656.0
+2751,EQ026,2025-10-25,Overheating,Preventive,0.5,54777.0
+2752,EQ005,2025-10-25,Bearing wear,Preventive,1.9,29416.0
+2753,EQ003,2025-10-25,Lubrication failure,Corrective,6.4,34852.0
+2754,EQ034,2025-10-25,Electrical fault,Corrective,6.9,16527.0
+2755,EQ011,2025-10-26,Misalignment,Preventive,1.6,21538.0
+2756,EQ025,2025-10-26,Lubrication failure,Corrective,6.2,15379.0
+2757,EQ020,2025-10-26,Misalignment,Corrective,12.7,15060.0
+2758,EQ006,2025-10-26,Bearing wear,Preventive,1.0,17009.0
+2759,EQ001,2025-10-27,Misalignment,Predictive,0.5,21523.0
+2760,EQ015,2025-10-27,Seal leakage,Corrective,3.3,77752.0
+2761,EQ022,2025-10-29,Bearing wear,Corrective,1.3,35339.0
+2762,EQ031,2025-10-29,Overheating,Preventive,1.3,30861.0
+2763,EQ017,2025-10-29,Bearing wear,Preventive,2.6,27110.0
+2764,EQ005,2025-10-29,Bearing wear,Corrective,4.9,43717.0
+2765,EQ005,2025-10-29,Bearing wear,Preventive,1.2,12740.0
+2766,EQ032,2025-10-30,Lubrication failure,Predictive,6.6,5387.0
+2767,EQ023,2025-10-30,Overheating,Corrective,3.4,66289.0
+2768,EQ022,2025-10-30,Seal leakage,Corrective,6.1,83409.0
+2769,EQ010,2025-10-30,Lubrication failure,Corrective,6.8,66873.0
+2770,EQ008,2025-10-30,Bearing wear,Corrective,5.8,32621.0
+2771,EQ010,2025-10-30,Bearing wear,Corrective,10.0,82760.0
+2772,EQ009,2025-10-30,Bearing wear,Corrective,14.5,45441.0
+2773,EQ028,2025-10-30,Seal leakage,Preventive,0.9,21733.0
+2774,EQ004,2025-10-30,Overheating,Corrective,0.9,60817.0
+2775,EQ035,2025-10-31,Electrical fault,Corrective,1.9,12345.0
+2776,EQ021,2025-11-01,Overheating,Corrective,3.4,62690.0
+2777,EQ034,2025-11-01,Lubrication failure,Preventive,0.6,17667.0
+2778,EQ029,2025-11-01,Bearing wear,Corrective,4.4,47821.0
+2779,EQ032,2025-11-01,Lubrication failure,Preventive,0.8,50369.0
+2780,EQ007,2025-11-01,Bearing wear,Preventive,0.6,23234.0
+2781,EQ033,2025-11-01,Misalignment,Predictive,1.5,7990.0
+2782,EQ028,2025-11-02,Electrical fault,Preventive,0.5,16032.0
+2783,EQ020,2025-11-02,Sensor fault,Preventive,1.3,17847.0
+2784,EQ028,2025-11-03,Overheating,Preventive,5.3,27950.0
+2785,EQ036,2025-11-04,Seal leakage,Corrective,6.6,51818.0
+2786,EQ001,2025-11-04,Sensor fault,Corrective,8.5,48933.0
+2787,EQ030,2025-11-04,Overheating,Preventive,1.1,22232.0
+2788,EQ003,2025-11-04,Electrical fault,Preventive,2.2,47658.0
+2789,EQ017,2025-11-04,Bearing wear,Preventive,1.1,19373.0
+2790,EQ013,2025-11-04,Bearing wear,Corrective,5.1,35860.0
+2791,EQ017,2025-11-05,Misalignment,Preventive,3.7,8852.0
+2792,EQ019,2025-11-05,Electrical fault,Preventive,0.2,31506.0
+2793,EQ018,2025-11-05,Bearing wear,Preventive,0.6,8321.0
+2794,EQ029,2025-11-05,Bearing wear,Preventive,1.6,17833.0
+2795,EQ029,2025-11-05,Electrical fault,Corrective,3.7,92430.0
+2796,EQ005,2025-11-06,Bearing wear,Preventive,1.2,16366.0
+2797,EQ030,2025-11-06,Lubrication failure,Preventive,3.5,9371.0
+2798,EQ032,2025-11-07,Misalignment,Preventive,6.1,9490.0
+2799,EQ022,2025-11-07,Seal leakage,Corrective,4.7,8486.0
+2800,EQ001,2025-11-07,Electrical fault,Preventive,3.5,17454.0
+2801,EQ022,2025-11-07,Misalignment,Preventive,2.3,22250.0
+2802,EQ023,2025-11-08,Seal leakage,Preventive,3.6,11833.0
+2803,EQ005,2025-11-08,Bearing wear,Predictive,2.5,12428.0
+2804,EQ010,2025-11-08,Bearing wear,Preventive,4.9,10620.0
+2805,EQ005,2025-11-09,Lubrication failure,Corrective,4.9,47003.0
+2806,EQ005,2025-11-09,Bearing wear,Corrective,8.0,64254.0
+2807,EQ033,2025-11-09,Bearing wear,Corrective,3.8,38878.0
+2808,EQ015,2025-11-09,Bearing wear,Preventive,1.0,18199.0
+2809,EQ033,2025-11-10,Overheating,Corrective,5.2,50819.0
+2810,EQ010,2025-11-10,Bearing wear,Corrective,10.4,63717.0
+2811,EQ034,2025-11-11,Overheating,Corrective,0.7,65160.0
+2812,EQ001,2025-11-11,Bearing wear,Corrective,15.7,17994.0
+2813,EQ002,2025-11-11,Misalignment,Corrective,11.5,66625.0
+2814,EQ009,2025-11-11,Lubrication failure,Corrective,22.4,42146.0
+2815,EQ033,2025-11-11,Bearing wear,Preventive,2.6,27625.0
+2816,EQ004,2025-11-11,Bearing wear,Corrective,7.9,48394.0
+2817,EQ020,2025-11-12,Sensor fault,Preventive,1.7,11994.0
+2818,EQ026,2025-11-12,Overheating,Preventive,0.7,14281.0
+2819,EQ022,2025-11-12,Lubrication failure,Preventive,1.5,4895.0
+2820,EQ027,2025-11-12,Bearing wear,Corrective,8.2,67037.0
+2821,EQ011,2025-11-13,Bearing wear,Corrective,1.0,30733.0
+2822,EQ036,2025-11-13,Lubrication failure,Preventive,1.4,5589.0
+2823,EQ017,2025-11-13,Misalignment,Corrective,4.6,26369.0
+2824,EQ027,2025-11-13,Lubrication failure,Preventive,4.6,22593.0
+2825,EQ027,2025-11-13,Lubrication failure,Corrective,11.8,62555.0
+2826,EQ007,2025-11-14,Bearing wear,Predictive,1.8,13258.0
+2827,EQ029,2025-11-14,Lubrication failure,Corrective,8.6,14795.0
+2828,EQ023,2025-11-14,Seal leakage,Corrective,7.5,110086.0
+2829,EQ003,2025-11-14,Seal leakage,Preventive,0.6,10119.0
+2830,EQ032,2025-11-15,Lubrication failure,Corrective,5.7,29307.0
+2831,EQ021,2025-11-15,Lubrication failure,Corrective,5.6,44263.0
+2832,EQ011,2025-11-15,Bearing wear,Corrective,9.5,50352.0
+2833,EQ017,2025-11-15,Electrical fault,Preventive,1.3,20899.0
+2834,EQ036,2025-11-15,Lubrication failure,Corrective,9.8,24726.0
+2835,EQ005,2025-11-15,Bearing wear,Predictive,4.0,3008.0
+2836,EQ021,2025-11-15,Seal leakage,Corrective,10.2,30208.0
+2837,EQ007,2025-11-16,Misalignment,Corrective,4.2,41988.0
+2838,EQ029,2025-11-16,Bearing wear,Preventive,5.9,5820.0
+2839,EQ020,2025-11-16,Overheating,Corrective,2.5,35573.0
+2840,EQ015,2025-11-16,Bearing wear,Corrective,6.1,40317.0
+2841,EQ009,2025-11-16,Overheating,Preventive,2.2,17458.0
+2842,EQ032,2025-11-16,Electrical fault,Predictive,3.6,10416.0
+2843,EQ018,2025-11-16,Seal leakage,Corrective,1.4,15002.0
+2844,EQ035,2025-11-17,Bearing wear,Corrective,5.7,26517.0
+2845,EQ028,2025-11-17,Misalignment,Corrective,1.2,65356.0
+2846,EQ001,2025-11-17,Lubrication failure,Corrective,16.4,86315.0
+2847,EQ025,2025-11-18,Lubrication failure,Corrective,5.7,40239.0
+2848,EQ020,2025-11-18,Seal leakage,Corrective,4.1,82195.0
+2849,EQ011,2025-11-19,Bearing wear,Corrective,8.1,147188.0
+2850,EQ034,2025-11-19,Bearing wear,Preventive,1.8,9765.0
+2851,EQ010,2025-11-19,Lubrication failure,Preventive,1.7,15297.0
+2852,EQ034,2025-11-20,Lubrication failure,Corrective,7.5,67611.0
+2853,EQ005,2025-11-20,Misalignment,Corrective,5.3,28037.0
+2854,EQ030,2025-11-20,Bearing wear,Corrective,12.4,71452.0
+2855,EQ007,2025-11-20,Bearing wear,Preventive,0.9,19213.0
+2856,EQ005,2025-11-20,Bearing wear,Preventive,2.1,24385.0
+2857,EQ020,2025-11-21,Bearing wear,Corrective,3.1,70982.0
+2858,EQ012,2025-11-22,Bearing wear,Corrective,3.4,66289.0
+2859,EQ007,2025-11-22,Bearing wear,Preventive,4.4,8557.0
+2860,EQ031,2025-11-22,Bearing wear,Corrective,8.1,86256.0
+2861,EQ020,2025-11-23,Misalignment,Preventive,0.6,18158.0
+2862,EQ010,2025-11-23,Electrical fault,Corrective,2.0,72927.0
+2863,EQ022,2025-11-24,Overheating,Predictive,1.9,8447.0
+2864,EQ005,2025-11-24,Bearing wear,Preventive,6.2,4134.0
+2865,EQ016,2025-11-24,Electrical fault,Corrective,11.4,49283.0
+2866,EQ031,2025-11-25,Lubrication failure,Preventive,3.9,3676.0
+2867,EQ005,2025-11-25,Bearing wear,Corrective,9.1,16330.0
+2868,EQ005,2025-11-25,Bearing wear,Preventive,2.3,18644.0
+2869,EQ017,2025-11-26,Bearing wear,Corrective,3.2,99228.0
+2870,EQ009,2025-11-26,Electrical fault,Preventive,5.5,11780.0
+2871,EQ005,2025-11-26,Electrical fault,Preventive,3.2,27624.0
+2872,EQ005,2025-11-26,Operator error,Predictive,0.6,7091.0
+2873,EQ015,2025-11-26,Overheating,Predictive,1.0,11465.0
+2874,EQ036,2025-11-27,Bearing wear,Corrective,1.4,106377.0
+2875,EQ005,2025-11-27,Lubrication failure,Predictive,3.5,15686.0
+2876,EQ005,2025-11-27,Bearing wear,Preventive,4.3,16072.0
+2877,EQ010,2025-11-27,Seal leakage,Corrective,17.7,51604.0
+2878,EQ001,2025-11-28,Lubrication failure,Preventive,2.6,36078.0
+2879,EQ011,2025-11-28,Misalignment,Corrective,10.8,29522.0
+2880,EQ017,2025-11-29,Electrical fault,Corrective,2.3,24622.0
+2881,EQ035,2025-11-29,Seal leakage,Corrective,7.6,16896.0
+2882,EQ033,2025-11-29,Overheating,Corrective,6.2,56402.0
+2883,EQ036,2025-11-30,Electrical fault,Corrective,12.9,39375.0
+2884,EQ005,2025-11-30,Bearing wear,Corrective,2.7,50553.0
+2885,EQ009,2025-12-01,Misalignment,Corrective,7.9,9981.0
+2886,EQ004,2025-12-01,Lubrication failure,Preventive,0.3,1503.0
+2887,EQ021,2025-12-01,Overheating,Corrective,5.1,19968.0
+2888,EQ005,2025-12-01,Bearing wear,Corrective,7.3,33703.0
+2889,EQ028,2025-12-01,Bearing wear,Predictive,3.4,17323.0
+2890,EQ031,2025-12-01,Overheating,Corrective,9.2,59956.0
+2891,EQ034,2025-12-01,Electrical fault,Corrective,7.0,72973.0
+2892,EQ022,2025-12-01,Lubrication failure,Preventive,2.0,20052.0
+2893,EQ005,2025-12-02,Bearing wear,Corrective,4.7,23796.0
+2894,EQ013,2025-12-02,Misalignment,Corrective,2.7,71730.0
+2895,EQ021,2025-12-03,Lubrication failure,Corrective,11.9,34260.0
+2896,EQ034,2025-12-03,Overheating,Preventive,4.4,8908.0
+2897,EQ036,2025-12-03,Overheating,Predictive,2.0,4034.0
+2898,EQ004,2025-12-03,Bearing wear,Corrective,7.6,80777.0
+2899,EQ006,2025-12-03,Bearing wear,Corrective,1.8,20666.0
+2900,EQ017,2025-12-04,Overheating,Corrective,13.1,94627.0
+2901,EQ013,2025-12-04,Bearing wear,Preventive,6.5,15699.0
+2902,EQ022,2025-12-04,Bearing wear,Corrective,5.2,15674.0
+2903,EQ005,2025-12-04,Bearing wear,Corrective,10.0,55451.0
+2904,EQ015,2025-12-04,Electrical fault,Preventive,2.7,9110.0
+2905,EQ035,2025-12-05,Bearing wear,Corrective,6.8,92496.0
+2906,EQ007,2025-12-05,Bearing wear,Corrective,2.3,26522.0
+2907,EQ024,2025-12-05,Seal leakage,Preventive,1.9,33080.0
+2908,EQ034,2025-12-06,Bearing wear,Corrective,12.8,17684.0
+2909,EQ031,2025-12-06,Overheating,Preventive,0.7,12703.0
+2910,EQ028,2025-12-06,Overheating,Corrective,19.2,57456.0
+2911,EQ022,2025-12-07,Lubrication failure,Corrective,3.4,55529.0
+2912,EQ004,2025-12-07,Operator error,Corrective,18.8,113159.0
+2913,EQ009,2025-12-07,Bearing wear,Preventive,2.7,24407.0
+2914,EQ005,2025-12-07,Bearing wear,Corrective,11.3,24236.0
+2915,EQ027,2025-12-08,Lubrication failure,Preventive,4.9,8290.0
+2916,EQ020,2025-12-08,Bearing wear,Corrective,7.4,26375.0
+2917,EQ005,2025-12-08,Bearing wear,Corrective,4.3,90760.0
+2918,EQ005,2025-12-09,Bearing wear,Preventive,2.9,22380.0
+2919,EQ007,2025-12-09,Misalignment,Preventive,5.8,22383.0
+2920,EQ005,2025-12-09,Bearing wear,Corrective,4.3,27763.0
+2921,EQ015,2025-12-10,Overheating,Preventive,2.3,25664.0
+2922,EQ036,2025-12-10,Overheating,Predictive,1.7,6112.0
+2923,EQ009,2025-12-10,Bearing wear,Predictive,5.8,19796.0
+2924,EQ005,2025-12-11,Seal leakage,Corrective,7.5,25602.0
+2925,EQ013,2025-12-11,Electrical fault,Preventive,7.7,5807.0
+2926,EQ005,2025-12-12,Bearing wear,Corrective,6.2,70970.0
+2927,EQ034,2025-12-12,Bearing wear,Predictive,1.3,8084.0
+2928,EQ004,2025-12-12,Overheating,Corrective,1.0,78759.0
+2929,EQ005,2025-12-12,Bearing wear,Corrective,13.0,24775.0
+2930,EQ018,2025-12-12,Sensor fault,Corrective,6.6,60472.0
+2931,EQ001,2025-12-12,Misalignment,Corrective,2.7,29066.0
+2932,EQ005,2025-12-13,Bearing wear,Corrective,1.1,104064.0
+2933,EQ018,2025-12-13,Overheating,Corrective,8.9,33169.0
+2934,EQ010,2025-12-13,Seal leakage,Corrective,1.1,101796.0
+2935,EQ034,2025-12-13,Overheating,Preventive,2.1,6964.0
+2936,EQ018,2025-12-14,Operator error,Corrective,9.1,34966.0
+2937,EQ001,2025-12-15,Overheating,Corrective,4.4,97203.0
+2938,EQ009,2025-12-15,Overheating,Preventive,0.5,10085.0
+2939,EQ022,2025-12-15,Overheating,Corrective,4.3,102382.0
+2940,EQ005,2025-12-16,Bearing wear,Corrective,7.4,44927.0
+2941,EQ015,2025-12-16,Lubrication failure,Corrective,1.1,26496.0
+2942,EQ005,2025-12-17,Bearing wear,Corrective,5.8,32076.0
+2943,EQ008,2025-12-17,Overheating,Corrective,6.7,27472.0
+2944,EQ001,2025-12-17,Electrical fault,Preventive,3.3,21444.0
+2945,EQ018,2025-12-18,Lubrication failure,Corrective,12.8,22519.0
+2946,EQ007,2025-12-19,Misalignment,Corrective,8.2,36158.0
+2947,EQ024,2025-12-19,Electrical fault,Corrective,4.7,12136.0
+2948,EQ010,2025-12-20,Electrical fault,Corrective,5.0,18882.0
+2949,EQ005,2025-12-20,Bearing wear,Corrective,9.1,44571.0
+2950,EQ009,2025-12-20,Overheating,Preventive,1.7,20833.0
+2951,EQ001,2025-12-20,Electrical fault,Preventive,2.5,20282.0
+2952,EQ005,2025-12-21,Bearing wear,Corrective,9.9,137036.0
+2953,EQ018,2025-12-21,Electrical fault,Corrective,2.8,59441.0
+2954,EQ033,2025-12-21,Seal leakage,Preventive,5.6,21160.0
+2955,EQ020,2025-12-21,Misalignment,Corrective,8.3,42479.0
+2956,EQ013,2025-12-22,Bearing wear,Corrective,3.4,65686.0
+2957,EQ009,2025-12-22,Lubrication failure,Corrective,4.5,73412.0
+2958,EQ005,2025-12-23,Bearing wear,Corrective,4.5,104381.0
+2959,EQ030,2025-12-23,Electrical fault,Preventive,1.1,6331.0
+2960,EQ005,2025-12-23,Bearing wear,Preventive,0.6,19736.0
+2961,EQ005,2025-12-23,Electrical fault,Corrective,5.3,103704.0
+2962,EQ035,2025-12-24,Lubrication failure,Corrective,21.3,48637.0
+2963,EQ013,2025-12-24,Operator error,Preventive,2.9,19514.0
+2964,EQ017,2025-12-24,Overheating,Corrective,19.9,105028.0
+2965,EQ011,2025-12-24,Bearing wear,Corrective,14.4,55171.0
+2966,EQ010,2025-12-24,Bearing wear,Corrective,2.7,37029.0
+2967,EQ020,2025-12-24,Seal leakage,Corrective,7.1,47165.0
+2968,EQ031,2025-12-24,Lubrication failure,Corrective,17.4,10764.0
+2969,EQ021,2025-12-24,Electrical fault,Predictive,1.0,5782.0
+2970,EQ026,2025-12-25,Bearing wear,Preventive,1.4,8670.0
+2971,EQ018,2025-12-25,Lubrication failure,Corrective,1.0,79407.0
+2972,EQ035,2025-12-25,Bearing wear,Preventive,2.5,25379.0
+2973,EQ008,2025-12-25,Lubrication failure,Preventive,2.3,28097.0
+2974,EQ020,2025-12-25,Lubrication failure,Corrective,6.9,67311.0
+2975,EQ004,2025-12-25,Overheating,Preventive,5.5,13482.0
+2976,EQ001,2025-12-26,Lubrication failure,Predictive,2.3,14489.0
+2977,EQ036,2025-12-26,Overheating,Corrective,12.1,30675.0
+2978,EQ007,2025-12-27,Overheating,Corrective,15.5,48881.0
+2979,EQ005,2025-12-27,Bearing wear,Corrective,8.2,36508.0
+2980,EQ005,2025-12-27,Bearing wear,Corrective,2.1,101719.0
+2981,EQ007,2025-12-28,Bearing wear,Corrective,10.6,42920.0
+2982,EQ012,2025-12-28,Electrical fault,Corrective,4.5,70378.0
+2983,EQ023,2025-12-28,Overheating,Corrective,2.1,187698.0
+2984,EQ005,2025-12-28,Overheating,Corrective,15.8,71441.0
+2985,EQ017,2025-12-28,Lubrication failure,Corrective,9.1,55878.0
+2986,EQ022,2025-12-29,Overheating,Predictive,3.5,9115.0
+2987,EQ005,2025-12-29,Bearing wear,Preventive,0.1,21766.0
+2988,EQ005,2025-12-29,Bearing wear,Preventive,1.7,13025.0
+2989,EQ017,2025-12-29,Electrical fault,Corrective,4.2,44495.0
+2990,EQ005,2025-12-29,Bearing wear,Preventive,0.8,26921.0
+2991,EQ001,2025-12-29,Misalignment,Corrective,5.7,20458.0
+2992,EQ027,2025-12-29,Overheating,Corrective,7.0,65104.0
+2993,EQ004,2025-12-29,Bearing wear,Corrective,11.6,48535.0
+2994,EQ008,2025-12-29,Lubrication failure,Corrective,6.4,27417.0
+2995,EQ001,2025-12-30,Lubrication failure,Corrective,6.4,83003.0
+2996,EQ001,2025-12-30,Lubrication failure,Corrective,6.0,40320.0
+2997,EQ013,2025-12-30,Bearing wear,Corrective,3.5,35076.0
+2998,EQ007,2025-12-30,Bearing wear,Corrective,13.9,7552.0
+2999,EQ002,2025-12-30,Overheating,Preventive,2.0,14128.0
+3000,EQ004,2025-12-30,Bearing wear,Predictive,0.3,12553.0
